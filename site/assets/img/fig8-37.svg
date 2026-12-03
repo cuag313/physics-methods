@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="360" fill="#fff"/>
+<line x1="270" y1="60" x2="270" y2="320" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="330" y1="60" x2="330" y2="320" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="270" y1="320" x2="330" y2="320" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="272" y="120" width="56" height="50" fill="#9ca3af" fill-opacity="0.5"/>
+<rect x="272" y="100" width="56" height="20" fill="#9ca3af" fill-opacity="0.3"/>
+<text x="340" y="135" font-size="12" fill="#6b7280" text-anchor="start">h+Δh</text>
+<rect x="272" y="170" width="56" height="148" fill="#dbeafe" fill-opacity="0.3"/>
+<text x="340" y="250" font-size="13" fill="#6b7280" font-style="italic" text-anchor="start">l</text>
+<text x="220" y="95" font-size="11" fill="#6b7280" text-anchor="start">倒入水银</text>
+<text x="120" y="135" font-size="13" fill="#1f2937" text-anchor="start">p₁ = H + h</text>
+<text x="120" y="160" font-size="13" fill="#1f2937" text-anchor="start">V₁ = lS</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-37</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-22 trajectory -->
+  <rect x="60" y="60" width="520" height="16" fill="#4b5563" opacity="0.5"/>
+  <rect x="60" y="200" width="520" height="16" fill="#4b5563" opacity="0.5"/>
+  <path d="M 80 148 L 220 148 A 28 28 0 1 1 306 148  L 380 148 A 28 28 0 1 1 436 148  L 510 148 A 28 28 0 1 1 566 148" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="80" cy="148" r="6" fill="#dc2626"/>
+  <text x="70" y="135" font-size="12" fill="#dc2626" text-anchor="start">入射</text>
+</svg>

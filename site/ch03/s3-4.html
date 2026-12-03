@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>四、用功能原理求解变力做功问题 | 第三章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用功能原理求解变力做功问题：外力功等于机械能增量。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第三章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第三章 求解变力做功问题的八种特殊方法</a><span class="sep">/</span>
+      四、用功能原理求解变力做功问题
+    </nav>
+
+    <article>
+      <h1>四、用功能原理求解变力做功问题</h1>
+
+      <p>功能原理的内容是：系统所受的外力和内力（除重力和弹力外）所做功的代数和等于系统的机械能的增量，如果这些力中只有一个变力，或只有一个变力做功，且其他力所做的功及系统机械能的增量都比较容易求解时，就可用功能原理求解变力做功的问题。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>矩形物体竖立起来——求最小功</h3>
+        <p class="problem-statement">
+          将一个质量为 \( m \)，长为 \( a \)，宽为 \( b \) 的矩形物体竖立起来的过程中，如图 3-12 所示，人最少需做多少功？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig3-12.svg" alt="例1 矩形物体">
+          <figcaption>图 3-12　矩形物体由平放到竖立</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>在人把物体竖立起来的过程中，人对物体的作用力的大小和方向均为未知量，也不知道其大小和方向是否不变。故本题也应作为变力做功问题处理。由功能原理可知，外力对物体做的功等于物体机械能的增量。只要求出物体机械能的增量就可以知道外力做的功。</p>
+          <p>在人把物体竖立起来的过程中，物体要经历图 3-13 所示的状态。重心升高的高度为</p>
+          <div class="formula">\[ \Delta h = \frac{1}{2}\!\left(\sqrt{a^2 + b^2} - b\right) \]</div>
+          <figure class="figure">
+            <img src="../assets/img/fig3-13.svg" alt="例1 竖立过程">
+            <figcaption>图 3-13　竖立过程中重心升高 \( \Delta h \)</figcaption>
+          </figure>
+          <p>故机械能的增量为</p>
+          <div class="formula">\[ \Delta E = \Delta E_p + \Delta E_k \]</div>
+          <p>由功能原理可知</p>
+          <div class="formula">\[ W_{\text{外}} = \Delta E = \Delta E_p + \Delta E_k \]</div>
+          <p>当 \( \Delta E_k = 0 \) 时，\( W_{\text{外}} \) 最小，且此时外力做的最小功为</p>
+          <div class="formula">\[ W_{\text{外}} = \Delta E_p = mg\Delta h = \frac{1}{2}mg\!\left(\sqrt{a^2 + b^2} - b\right) \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          人在把此矩形物体竖立起来的过程中，最少要做的功为 \( \dfrac{1}{2}mg\!\left(\sqrt{a^2 + b^2} - b\right) \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>沿圆柱面缓慢拉动物体——求拉力的功</h3>
+        <p class="problem-statement">
+          如图 3-14 所示，原长为 \( L_0 \)，倔强系数为 \( k \) 的弹簧，质量不计，一端固定在 \( A \) 点，另一端拴一个质量为 \( m \) 的物体，用变力 \( F \)，沿着光滑的圆柱面的切线方向将物体慢慢地从原长位置 \( B \) 拉到位置 \( C \)，试计算拉力 \( F \) 做的功。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig3-14.svg" alt="例2 圆柱面弹簧">
+          <figcaption>图 3-14　沿光滑圆柱面缓慢拉动物体</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>由于不计摩擦，故拉力 \( F \) 做的功全部转化为物体机械能的增量，故可用功能原理求解。</p>
+          <p>设 \( BC \) 弧长为 \( x \)，则</p>
+          <div class="formula">\[ x = R\theta \quad (\theta \text{用弧度表示}) \]</div>
+          <p>以 \( B \) 点为零势能位置，由功能原理得</p>
+          <div class="formula">\[ W_F = \Delta E = \Delta E_p = mgh + \frac{1}{2}kx^2 = mgR\sin\theta + \frac{1}{2}kR^2\theta^2 \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>拉力 \( F \) 做的功为 \( mgR\sin\theta + \dfrac{1}{2}kR^2\theta^2 \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>定滑轮吊起重物（绳有质量）——求最小功</h3>
+        <p class="problem-statement">
+          如图 3-15 所示，一人用定滑轮吊起一个质量为 \( M \) 的物体，绳子长为 \( L \)，每单位长的质量为 \( \rho \)，试求人将物体从地面吊起高度为 \( L \) 的过程中所做的最小功。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig3-15.svg" alt="例3 定滑轮吊物">
+          <figcaption>图 3-15　定滑轮吊起重物，绳长 \( L \)</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>人的拉力为</p>
+          <div class="formula">\[ T = Mg + \rho xg \]</div>
+          <p>当物体上升时，\( x \) 减小，\( T \) 减小，因而 \( T \) 是变力。故本题属于变力做功问题，可用功能原理求解。设绳子的重全部集中在它的重心上，重心升高的高度为 \( \dfrac{L}{2} \)，物体升高的高度为 \( L \)，则系统的机械能的增量为</p>
+          <div class="formula">\[ \Delta E = \Delta E_{p1} + \Delta E_{p2} + \Delta E_k \]</div>
+          <p>由功能原理可知，人做的功为</p>
+          <div class="formula">\[ W_{\text{外}} = \Delta E = \Delta E_{p1} + \Delta E_{p2} + \Delta E_k \]</div>
+          <p>当 \( \Delta E_k = 0 \) 时，\( W_{\text{外}} \) 最小，且最小功为</p>
+          <div class="formula">\[ W_{\text{外}} = \Delta E_{p1} + \Delta E_{p2} = MgL + \rho Lg\cdot\frac{L}{2} = \left(M + \frac{1}{2}\rho L\right)gL \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>人做的最小功为 \( \left(M + \dfrac{1}{2}\rho L\right)gL \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4（隐藏） ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>车通过滑轮提升井中物体——求绳拉力的功</h3>
+        <p class="problem-statement">
+          一辆车通过一根跨过定滑轮的绳 \( PQ \) 提升井中质量为 \( m \) 的物体，如图 3-16 所示。绳的 \( P \) 端拴在车的挂钩上，\( Q \) 端拴在物体上，设绳的伸长、绳的质量、定滑轮的质量、滑轮上的摩擦忽略不计。开始时，车在 \( A \) 点，左右两侧绳都已绷紧，并且是竖直的，左侧绳长为 \( H \)，提升时，车加速向左运动，沿水平方向从 \( A \) 经过 \( B \) 驶向 \( C \)。设 \( A \) 到 \( B \) 的距离也为 \( H \)，车在 \( B \) 点时的速度为 \( v_B \)，求在车由 \( A \) 到 \( B \) 过程中，\( Q \) 端绳的拉力对物体做的功。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig3-16.svg" alt="例4 车拉绳提升物体">
+          <figcaption>图 3-16　车通过定滑轮绳 \( PQ \) 提升井中物体</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>\( Q \) 端绳子对物体的拉力等于汽车对 \( P \) 端绳子的拉力，这个力是变力，故本题是属于变力做功的问题，可用功能原理求解。</p>
+          <p>设绳的 \( P \) 端到达 \( B \) 处时，左边绳与水平地面所成的夹角为 \( \theta \)，物体从井底上升的高度为 \( h \)，速度为 \( v \)，所求的功为 \( W \)，则由功能原理有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ W = \Delta E = \Delta E_p + \Delta E_k = mgh + \frac{1}{2}mv^2 \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>因绳的总长不变，故有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ h = \frac{H}{\sin\theta} - H \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>将 \( v_B \) 分解成垂直于绳的速度 \( v_1 \) 和沿绳的方向的速度 \( v_2 \)，则有</p>
+          <div class="formula">\[ v_2 = v = v_B\cos\theta \]</div>
+          <p>又</p>
+          <div class="formula">\[ \theta = \frac{\pi}{4} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ \cos\theta = \frac{\sqrt{2}}{2},\quad \sin\theta = \frac{\sqrt{2}}{2} \]</div>
+          <div class="formula-row">
+            <div class="f-body">\[ v = v_B\cos\theta = \frac{\sqrt{2}}{2}\,v_B \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>将②、③式代入①式得</p>
+          <div class="formula">\[ W = \frac{1}{2}m\!\left(\frac{\sqrt{2}}{2}\,v_B\right)^{\!2} + mgH\!\left(\frac{1}{\frac{\sqrt{2}}{2}} - 1\right) = \frac{1}{4}mv_B^2 + (\sqrt{2} - 1)\,mgH \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          \( Q \) 端绳的拉力对物体做的功为 \( \dfrac{1}{4}mv_B^2 + (\sqrt{2} - 1)\,mgH \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <!-- ================= 例 5（隐藏） ================= -->
+      <section class="example" id="ex5">
+        <h3><span class="tag">例 5</span>滑轮组台板上的人——求人做的功</h3>
+        <p class="problem-statement">
+          体重为 \( 600\,\mathrm{N} \) 的人，站在用滑轮组悬挂的台板上，用力拉绳使自己由静止出发上升 \( 1\,\mathrm{m} \) 时速度为 \( 5\,\mathrm{m/s} \)。不计滑轮质量、台板的质量和摩擦力，\( g \) 取 \( 10\,\mathrm{m/s^2} \)，如图 3-17 所示。求人做了多少功。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig3-17.svg" alt="例5 滑轮组台板">
+          <figcaption>图 3-17　人站在滑轮组悬挂的台板上拉绳</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>以整体（滑轮、吊篮、台板及人）为研究对象，由功能原理有</p>
+          <div class="formula">\[ W_{\text{人}} = \Delta E = \Delta E_k + \Delta E_p = \frac{1}{2}mv^2 + mgh = \frac{1}{2}\times 60\times 5^2 + 60\times 10\times 1 = 1350\,\mathrm{J} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>人做的功为 \( 1350\,\mathrm{J} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <div class="summary" id="summary">
+        <span class="label">归纳</span>
+        <p>由以上几例可知：在涉及变力做功的问题中，当物体的机械能的增量比较容易求解时，用功能原理来求解变力对物体所做的功比较方便。</p>
+      </div>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s3-3.html">
+        <span class="dir-label">上一节</span>
+        三、用机械能守恒定律求解变力做功问题
+      </a>
+      <a class="next" href="s3-5.html">
+        <span class="dir-label">下一节</span>
+        五、利用 \(W = Pt\) 求解变力做功问题
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

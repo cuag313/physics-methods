@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图1-8 例1：三力平移至共点 O 的正交坐标系（精确角度标注） -->
+  <!-- θ=25°, 2θ=50° -->
+  <!-- x 轴 -->
+  <line x1="180" y1="220" x2="520" y2="220" stroke="#4b5563" stroke-width="1.6"/>
+  <polygon points="530,220 514,213 514,227" fill="#4b5563"/>
+  <text x="538" y="225" font-size="14" fill="#4b5563" font-style="italic">x</text>
+  <!-- y 轴 -->
+  <line x1="340" y1="340" x2="340" y2="60" stroke="#4b5563" stroke-width="1.6"/>
+  <polygon points="340,50 333,66 347,66" fill="#4b5563"/>
+  <text x="348" y="56" font-size="14" fill="#4b5563" font-style="italic">y</text>
+  <!-- 原点 O -->
+  <circle cx="340" cy="220" r="3.5" fill="#1f2937"/>
+  <text x="318" y="240" font-size="15" fill="#1f2937" font-style="italic">O</text>
+  <!-- N₁：与 x 轴成 2θ=50°（右上方） -->
+  <line x1="340" y1="220" x2="436" y2="105" stroke="#dc2626" stroke-width="3"/>
+  <polygon points="442,93 424,105 438,115" fill="#dc2626"/>
+  <text x="452" y="92" font-size="15" fill="#dc2626" font-style="italic">N₁</text>
+  <!-- N₂：与 y 轴成 θ=25°（左上方） -->
+  <line x1="340" y1="220" x2="277" y2="84" stroke="#dc2626" stroke-width="3"/>
+  <polygon points="270,73 276,91 289,83" fill="#dc2626"/>
+  <text x="232" y="72" font-size="15" fill="#dc2626" font-style="italic">N₂</text>
+  <!-- G：竖直向下 -->
+  <line x1="340" y1="220" x2="340" y2="325" stroke="#dc2626" stroke-width="3"/>
+  <polygon points="340,335 332,319 348,319" fill="#dc2626"/>
+  <text x="348" y="338" font-size="15" fill="#dc2626" font-style="italic">G</text>
+  <!-- 2θ 角弧：从 x 轴正向到 N₁ 方向（精确） -->
+  <!-- x 轴上 55 长处: (395, 220)；N₁ 方向 55 长处: (375.4, 177.9) -->
+  <path d="M 395 220 A 55 55 0 0 0 375.4 177.9" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="410" y="196" font-size="14" fill="#dc2626" font-style="italic">2θ</text>
+  <!-- θ 角弧：从 y 轴正向到 N₂ 方向（精确） -->
+  <!-- y 轴上 55 长处: (340, 165)；N₂ 方向 55 长处: (316.8, 170.2) -->
+  <path d="M 340 165 A 55 55 0 0 0 316.8 170.2" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="322" y="135" font-size="14" fill="#dc2626" font-style="italic" text-anchor="middle">θ</text>
+  <text x="310" y="352" font-size="14" fill="#6b7280">图 1-8</text>
+</svg>

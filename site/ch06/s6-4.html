@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>四、对称性在电磁学中的应用 | 第六章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="对称性在电磁学中的应用：带电绝缘棒的电势、匀强磁场中转动金属棒的电势差、圆筒内离子的弹性碰撞。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第六章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第六章 对称法解题技巧</a><span class="sep">/</span>
+      四、对称性在电磁学中的应用
+    </nav>
+
+    <article>
+      <h1>四、对称性在电磁学中的应用</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>带电绝缘棒的电势</h3>
+        <p class="problem-statement">
+          如图 6-18 所示，三根等长的细绝缘棒，连接成等边三角形 \( ABC \)，\( P \) 点为三角形的内心，\( Q \) 点与三角形共面，且与 \( P \) 点相对棒 \( AC \) 对称。三棒都带有电荷，电荷的分布与假设三棒皆为导体棒时的电荷分布完全相同，此时，测得 \( P \)、\( Q \) 两点电势分别为 \( U_P \)、\( U_Q \)。现将绝缘棒 \( BC \) 取走，且设不影响 \( AB \)、\( AC \) 棒上原有电荷的分布，求这时 \( P \)、\( Q \) 两点的电势 \( U_P' \)、\( U_Q' \)。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-18.svg" alt="例1 等边三角形带电绝缘棒">
+          <figcaption>图 6-18　等边三角形带电绝缘棒与 P、Q 两点</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>根据静电场中某点的电势等于各个带电体在该点产生电势的代数和的特点，可以由带电体的电荷分布的对称性求解。</p>
+          <p>在没有取走 \( BC \) 棒时，根据对称性，各棒在 \( P \) 点电势必相等。且用 \( U_x \) 表示各棒在 \( P \) 点产生的电势，则有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ U_P = 3U_x \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>因为 \( P \)、\( Q \) 两点相对 \( AC \) 棒对称，所以 \( AC \) 棒在 \( Q \) 点产生的电势也为 \( U_x \)。由对称性可知 \( AB \) 棒、\( BC \) 棒在 \( Q \) 点产生的电势也相等，用 \( U_y \) 表示 \( AB \) 棒、\( BC \) 棒在 \( Q \) 点产生的电势，则有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ U_Q = U_x + 2U_y \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>将 \( BC \) 取走后，则 \( P \) 点电势为</p>
+          <div class="formula-row">
+            <div class="f-body">\[ U_P' = 2U_x \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>\( Q \) 点电势为</p>
+          <div class="formula-row">
+            <div class="f-body">\[ U_Q' = U_x + U_y \]</div>
+            <div class="f-tag">④</div>
+          </div>
+          <p>由①、②、③、④得</p>
+          <div class="formula">\[ U_P' = \frac{2}{3}U_P \]</div>
+          <div class="formula">\[ U_Q' = \frac{1}{6}U_P + \frac{1}{2}U_Q \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          取走 \( BC \) 棒后 \( P \) 点电势为 \( U_P' = \dfrac{2}{3}U_P \)，\( Q \) 点电势为 \( U_Q' = \dfrac{1}{6}U_P + \dfrac{1}{2}U_Q \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>匀强磁场中转动金属棒的电势差</h3>
+        <p class="problem-statement">
+          如图 6-19 所示，有一匀强磁场，磁感应强度为 \( B \)，方向垂直纸面向外。现有一长为 \( L \) 的金属棒 \( ab \)，在纸平面内绕 \( O \) 点逆时针方向匀速转动，角速度为 \( \omega \)，\( O \) 点与 \( a \) 点相距为 \( \dfrac{1}{3}L \)，求金属棒两端的电势差 \( U_{ab} \)。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-19.svg" alt="例2 匀强磁场中转动的金属棒">
+          <figcaption>图 6-19　金属棒在匀强磁场中绕 O 点转动</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>根据对称法，在金属棒 \( ab \) 上取 \( a \) 对轴 \( O \) 的对称点 \( c \)，即 \( cO = aO = \dfrac{1}{3}L \)，不难得到 \( U_c = U_a \)，\( U_{ab} = U_{cb} \)。根据电磁感应定律 \( \varepsilon = BLv \)，可得</p>
+          <div class="formula">\[ \varepsilon_{cb} = B \cdot \frac{1}{3}L \cdot \bar{v} = B \cdot \frac{1}{3}L \cdot \frac{1}{2}\left(\frac{2}{3}\omega L + \frac{1}{3}\omega L\right) = \frac{1}{6}B\omega L^2 \]</div>
+          <p>再根据右手定则可知</p>
+          <div class="formula">\[ U_b &gt; U_c \]</div>
+          <p>所以</p>
+          <div class="formula">\[ U_{ab} = U_{cb} = -\frac{1}{6}B\omega L^2 \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          金属棒两端的电势差 \( U_{ab} = -\dfrac{1}{6}B\omega L^2 \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>圆筒内离子的弹性碰撞</h3>
+        <p class="problem-statement">
+          质量为 \( m \)、电量为 \( q \) 的正离子，以速度 \( v_0 \) 从 \( C \) 点对着圆心 \( O \) 进入一半径为 \( R \) 的非金属圆筒中。筒内有一磁感应强度为 \( B \) 的匀强磁场，方向垂直纸面向里，如图 6-20 所示。欲使该离子与圆筒壁发生 2 次弹性碰撞后仍能从 \( C \) 处射出，问：需要多长时间（设每次碰撞电荷无迁移）？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-20.svg" alt="例3 离子射入圆筒">
+          <figcaption>图 6-20　正离子对着圆心射入圆筒</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>由于离子与圆筒壁发生弹性碰撞，动能、电量均无损失，每次碰撞后的速度方向都指向圆心，因此可知离子运动的轨迹是对称的。如图 6-21 所示，每相邻两次碰撞点对应的圆心角为 \( \theta = 120^\circ \)，由几何关系得离子在磁场中沿圆弧运动的轨道半径为 \( r = R\tan 60^\circ = \sqrt{3}R \)，设离子从 \( C \) 点到 \( A \) 点的时间为 \( T' \)，有</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig6-21.svg" alt="例3 离子轨迹的对称性">
+            <figcaption>图 6-21　离子轨迹与碰撞点的对称分布</figcaption>
+          </figure>
+
+          <div class="formula">\[ r = \frac{mv_0}{qB} = \sqrt{3}R \]</div>
+          <p>得</p>
+          <div class="formula">\[ qB = \frac{mv_0}{\sqrt{3}R} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ T' = \frac{1}{6} \cdot \frac{2\pi m}{qB} = \frac{\sqrt{3}R\pi}{3v_0} \]</div>
+          <p>根据离子轨迹的对称性从 \( C \) 点射入到射出的时间为</p>
+          <div class="formula">\[ t = 3T' = \frac{\sqrt{3}R\pi}{v_0} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          欲使该离子与圆筒壁发生 2 次弹性碰撞后仍能从 \( C \) 处射出，需要时间为 \( \dfrac{\sqrt{3}\pi R}{v_0} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s6-3.html">
+        <span class="dir-label">上一节</span>
+        三、巧用对称性求电阻
+      </a>
+      <a class="next" href="s6-5.html">
+        <span class="dir-label">下一节</span>
+        五、对称性在光学中的应用
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

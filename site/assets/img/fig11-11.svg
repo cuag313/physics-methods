@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <polyline points="236.41479238361052,212.56661298173833 333.5390275980925,160.92474107529034 363.5852076163895,217.43338701826167 266.4609724019075,269.07525892470966 236.41479238361052,212.56661298173833" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <line x1="110" y1="315" x2="500" y2="115" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <line x1="236.41479238361052" y1="212.56661298173833" x2="202.2" y2="193.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="194.4,188.6 200.4,196.3 204.1,189.7" fill="#dc2626"/>
+  <text x="174.41479238361052" y="182.56661298173833" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">N</text>
+  <line x1="312.02529310374786" y1="195.01519762997506" x2="379.1" y2="159.3" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="387.1,155.1 377.4,156.0 380.9,162.7" fill="#dc2626"/>
+  <text x="381.2741931451874" y="137.808643433356" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">G_B</text>
+  <line x1="300" y1="215" x2="300.0" y2="284.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="300.0,293.0 303.8,284.0 296.2,284.0" fill="#dc2626"/>
+  <text x="308" y="305" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">G_A</text>
+  <line x1="290.7915362729675" y1="240.2824879271785" x2="357.9" y2="204.6" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="365.8,200.4 356.1,201.3 359.7,207.9" fill="#dc2626"/>
+  <text x="376.8294215092734" y="210.3913135764733" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">f</text>
+  <line x1="300" y1="215" x2="395" y2="215" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M 333.6 197.2 A 38 38 0 0 0 338.0 215.0" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="344" y="209" font-size="13" fill="#2563eb" text-anchor="start" font-style="italic">30°</text>
+  <text x="320" y="378" font-size="14" fill="#6b7280" text-anchor="middle">图 11-11</text>
+</svg>

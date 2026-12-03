@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- wall -->
+  <line x1="180" y1="40" x2="180" y2="290" stroke="#4b5563" stroke-width="2.2"/>
+  <line x1="180" y1="55" x2="170" y2="60" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="180" y1="85" x2="170" y2="90" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="180" y1="115" x2="170" y2="120" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="180" y1="145" x2="170" y2="150" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="180" y1="175" x2="170" y2="180" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="180" y1="205" x2="170" y2="210" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="180" y1="235" x2="170" y2="240" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="180" y1="265" x2="170" y2="270" stroke="#9ca3af" stroke-width="1.1"/>
+  <!-- points -->
+  <circle cx="192" cy="230" r="3.5" fill="#1f2937"/>
+  <text x="176" y="242" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">A</text>
+  <circle cx="192" cy="60" r="3.5" fill="#1f2937"/>
+  <text x="176" y="52" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">C</text>
+  <circle cx="350" cy="270" r="3.5" fill="#1f2937"/>
+  <text x="360" y="278" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">B</text>
+  <!-- rod AB hollow rectangle -->
+  <polygon points="189,226.1 347,266.1 353,273.9 195,233.9" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- string CB -->
+  <line x1="192" y1="60" x2="350" y2="270" stroke="#4b5563" stroke-width="1.8"/>
+  <!-- labels a (right of string) and l (above rod) -->
+  <text x="305" y="145" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">a</text>
+  <text x="262" y="238" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">l</text>
+  <text x="340" y="315" font-size="14" fill="#6b7280" text-anchor="middle">图 1-37</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="320" fill="#fff"/>
+<line x1="80" y1="40" x2="80" y2="280" stroke="#4b5563" stroke-width="3"/>
+<line x1="80" y1="40" x2="66" y2="58" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="72" x2="66" y2="90" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="104" x2="66" y2="122" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="136" x2="66" y2="154" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="168" x2="66" y2="186" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="200" x2="66" y2="218" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="232" x2="66" y2="250" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="264" x2="66" y2="282" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="280" x2="600" y2="280" stroke="#4b5563" stroke-width="2"/>
+<line x1="150" y1="280" x2="150" y2="80" stroke="#1f2937" stroke-width="5"/>
+<text x="130" y="272" font-size="14" fill="#1f2937" text-anchor="start">A</text>
+<text x="128" y="72" font-size="14" fill="#1f2937" text-anchor="start">B</text>
+<path d="M 220.0 280.0 A 70 70 0 0 0 213.4 250.4" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<text x="215" y="260" font-size="13" fill="#2563eb" font-style="italic" text-anchor="start">θ</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-69</text>
+</svg>

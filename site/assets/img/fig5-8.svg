@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <circle cx="120" cy="280" r="5" fill="#1f2937"/>
+  <text x="95" y="300" font-size="15" fill="#1f2937" font-style="italic">O</text>
+  <circle cx="420" cy="120" r="5" fill="#1f2937"/>
+  <text x="430" y="112" font-size="15" fill="#1f2937" font-style="italic">O'</text>
+  <line x1="120" y1="280" x2="420" y2="120" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="255" y="185" font-size="14" fill="#1f2937" font-style="italic">L</text>
+  <line x1="120" y1="280" x2="270" y2="280" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="270,280 261,284 261,276" fill="#dc2626"/>
+  <text x="278" y="285" font-size="15" fill="#dc2626" font-style="italic">v</text>
+  <line x1="420" y1="120" x2="560" y2="120" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="560,120 551,124 551,116" fill="#dc2626"/>
+  <text x="568" y="125" font-size="15" fill="#dc2626" font-style="italic">v</text>
+  <line x1="120" y1="280" x2="320" y2="280" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="420" y1="120" x2="560" y2="120" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="330" y="230" font-size="15" fill="#2563eb" font-style="italic">α</text>
+  <path d="M 200.0 280.0 A 80 80 0 0 0 184.7 233.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="310" y="378" font-size="14" fill="#6b7280">图 5-8</text>
+</svg>

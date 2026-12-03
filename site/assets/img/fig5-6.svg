@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <circle cx="340" cy="200" r="18" stroke="#1f2937" stroke-width="2" fill="#e5e7eb"/>
+  <text x="365" y="205" font-size="13" fill="#1f2937" font-style="italic">m, +q</text>
+  <line x1="340" y1="218" x2="340" y2="320" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="340,320 336,311 344,311" fill="#dc2626"/>
+  <text x="348" y="335" font-size="15" fill="#dc2626" font-style="italic">mg</text>
+  <line x1="340" y1="200" x2="240" y2="130" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="240,130 250,132 245,138" fill="#dc2626"/>
+  <text x="215" y="122" font-size="15" fill="#dc2626" font-style="italic">N</text>
+  <line x1="340" y1="200" x2="470" y2="200" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="470,200 461,204 461,196" fill="#2563eb"/>
+  <text x="478" y="205" font-size="14" fill="#2563eb" font-style="italic">f=qvB</text>
+  <line x1="340" y1="200" x2="340" y2="80" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M 340.0 145.0 A 55 55 0 0 0 304.6 157.9" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="335" y="148" font-size="14" fill="#2563eb" font-style="italic">θ</text>
+  <line x1="140" y1="200" x2="540" y2="200" stroke="#9ca3af" stroke-width="1.2"/>
+  <polygon points="540,200 531,204 531,196" fill="#9ca3af"/>
+  <text x="548" y="205" font-size="12" fill="#9ca3af" font-style="italic">x</text>
+  <line x1="340" y1="340" x2="340" y2="60" stroke="#9ca3af" stroke-width="1.2"/>
+  <polygon points="340,60 344,69 336,69" fill="#9ca3af"/>
+  <text x="348" y="55" font-size="12" fill="#9ca3af" font-style="italic">y</text>
+  <text x="310" y="378" font-size="14" fill="#6b7280">图 5-6</text>
+</svg>

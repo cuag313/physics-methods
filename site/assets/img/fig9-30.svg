@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图9-30 例2 电容器 Q-U 图象 -->
+  <line x1="110" y1="300" x2="430" y2="300" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="438,300 428,295 428,305" fill="#1f2937"/>
+  <line x1="110" y1="300" x2="110" y2="80" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="110,72 105,82 115,82" fill="#1f2937"/>
+  <text x="444" y="305" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">Q</text>
+  <text x="96" y="68" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">U</text>
+  <line x1="110" y1="300" x2="290" y2="150" stroke="#1f2937" stroke-width="2.3"/>
+  <circle cx="290" cy="150" r="4" fill="#dc2626"/>
+  <text x="298" y="144" font-size="13" fill="#1f2937" text-anchor="start">(Q, U)</text>
+  <text x="292" y="172" font-size="13" fill="#6b7280" text-anchor="middle" font-style="italic">Q</text>
+  <text x="100" y="142" font-size="13" fill="#6b7280" text-anchor="end" font-style="italic">U</text>
+  <line x1="290" y1="150" x2="290" y2="300" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="290" y1="150" x2="110" y2="150" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <rect x="194.0" y="230.0" width="30" height="24" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+  <text x="202.0" y="224.0" font-size="12" fill="#6b7280" text-anchor="start">Δq·u</text>
+  <text x="88" y="305" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <text x="320" y="375" font-size="14" fill="#6b7280" text-anchor="middle">图 9-30</text>
+</svg>

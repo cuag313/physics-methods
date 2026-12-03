@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>四、用定和求积原理求解物理极值 | 第五章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用定和求积原理求解物理极值：当 A+B 为定和时，A·B 在 A=B 时取极大值。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第五章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第五章 求解物理极值问题的十二种方法</a><span class="sep">/</span>
+      四、用定和求积原理求解物理极值
+    </nav>
+
+    <article>
+      <h1>四、用定和求积原理求解物理极值</h1>
+
+      <p><b>定和求积原理：</b>设有变量 \( A \)、\( B \)，且 \( A &gt; 0,\; B &gt; 0 \)，则一定有 \( AB \leqslant \left(\dfrac{A + B}{2}\right)^2 \)。如果 \( A + B = P \)（定和），且当 \( A = B \) 时，则 \( AB \) 有极大值，且</p>
+      <div class="formula">\[ (AB)_{\max} = \left(\frac{P}{2}\right)^2 \]</div>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>弹簧压缩量最大时的速度</h3>
+        <p class="problem-statement">
+          如图 5-15 所示，物体 \( Q \) 与一质量可忽略的弹簧相连接，静止在光滑的水平面上。物体 \( P \) 以某一速度 \( v \) 与弹簧和物体 \( Q \) 发生正碰。已知碰撞是完全弹性的，且两物体的质量相等。在碰撞过程中，当弹簧的压缩量最大时，物体 \( P \) 的速度大小为多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-15.svg" alt="例1 弹簧碰撞">
+          <figcaption>图 5-15　物体 P 与弹簧和物体 Q 碰撞</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>设 \( P \) 和 \( Q \) 发生弹性正碰后的速度分别为 \( v_P \) 和 \( v_Q \)，由动量守恒与能量守恒分别列出方程如下：</p>
+          <div class="formula-row">
+            <div class="f-body">\[ m v = m v_P + m v_Q \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ \frac{1}{2} m v^2 = \frac{1}{2} m v_P^2 + \frac{1}{2} m v_Q^2 + \frac{1}{2} k x^2 \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>由 ① 式得</p>
+          <div class="formula">\[ v = v_P + v_Q \]</div>
+          <p>当弹簧压缩量最大时，两物体速度相同，设为 \( v' \)。此时由动量守恒：</p>
+          <div class="formula">\[ m v = 2 m v' \]</div>
+          <p>所以</p>
+          <div class="formula">\[ v' = \frac{v}{2} \]</div>
+          <p>此时弹簧的压缩量最大。由于 \( v_P + v_Q = v \)（定值），且 \( v_P^2 + v_Q^2 \) 在 \( v_P = v_Q = \dfrac{v}{2} \) 时有特定关系。</p>
+          <p>当弹簧压缩量最大时，两物体相对速度为零，即 \( v_P = v_Q = \dfrac{v}{2} \)。</p>
+          <p>由能量守恒可得最大压缩量满足：</p>
+          <div class="formula">\[ \frac{1}{2} m v^2 = \frac{1}{2} (2m) \left(\frac{v}{2}\right)^2 + \frac{1}{2} k x_{\max}^2 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ x_{\max} = \frac{v}{2}\sqrt{\frac{m}{k}} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>当物体的速度为 \( \dfrac{v}{2} \) 时，弹簧的压缩量最大，且最大压缩量为 \( \dfrac{v}{2}\sqrt{\dfrac{m}{k}} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>水银全部溢出的最低温度</h3>
+        <p class="problem-statement">
+          一竖直放置、下端封闭的直玻璃管长 \( L = 100\,\mathrm{cm} \)，内有一段水银柱高 \( h = 20\,\mathrm{cm} \)，大气压强 \( p_0 = 76\,\mathrm{cm} \) 汞柱。当温度为 \( T_0 = 300\,\mathrm{K} \) 时，下端被封闭的空气柱长为 \( a = 50\,\mathrm{cm} \)，求温度至少多高后，管中水银可能全部溢出？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>当温度升高时，如果压强不变，气体体积膨胀，水银柱将上移。温度随体积正比变化，水银柱升到管口后，气体体积继续增大，水银被排出，管内气体压强将会减小。对于一定质量的理想气体，其温度与 \( pV \) 的乘积有关，\( pV \) 乘积越大，对应的温度越高。所以要想求出水银全部溢出过程中气体的最高温度，必须求出在水银溢出过程中 \( pV \) 乘积的最大值。</p>
+          <p>现假定玻璃管中还有 \( x\,\mathrm{cm} \) 高水银柱，并设玻璃管的横截面积为 \( S \)，则由气态方程有</p>
+          <div class="formula">\[ \frac{p_0 V_0}{T_0} = \frac{pV}{T} \]</div>
+          <p>得</p>
+          <div class="formula">\[ T = \frac{pV \cdot T_0}{p_0 V_0} \]</div>
+          <p>在上式中，因 \( p_0 \)、\( V_0 \)、\( T_0 \) 均为定值，故可知，要使温度 \( T \) 最高，则应使 \( pV \) 值最大，而</p>
+          <div class="formula">\[ pV = (p_0 + x)(L - x) S \]</div>
+          <p>根据定和求积原理，因为</p>
+          <div class="formula">\[ (p_0 + x) + (L - x) = p_0 + L \]</div>
+          <p>为定值，所以当</p>
+          <div class="formula">\[ p_0 + x = L - x \]</div>
+          <p>即当 \( x = \dfrac{L - p_0}{2} = \dfrac{100 - 76}{2} = 12\,\mathrm{cm} \) 时，\( pV \) 有极大值，且</p>
+          <div class="formula">\[ (pV)_{\max} = (76 + 12)(100 - 12) S = 88 \times 88\, S \]</div>
+          <p>所以当 \( x = 12\,\mathrm{cm} \) 时，对应的温度 \( T \) 最高，其值为</p>
+          <div class="formula">\[ T = \frac{(pV)_{\max} \cdot T_0}{p_0 V_0} \]</div>
+          <p>将 \( p_0 = 76 + 20 = 96\,\mathrm{cm} \) 汞柱，\( V_0 = 50 S \)，\( T_0 = 300\,\mathrm{K} \) 代入上式可解得</p>
+          <div class="formula">\[ T \approx 484\,\mathrm{K} \]</div>
+
+        <div class="answer">
+          <span class="label">答</span>要使管中水银全部溢出，则温度至少要达到 \( 484\,\mathrm{K} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        </div>
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>两球间库仑力的最大值</h3>
+        <p class="problem-statement">
+          把电量为 \( Q \) 的电荷分配给两个相距为 \( R \) 的绝缘金属小球上。问电量如何分配时，两球之间的库仑力最大？其最大值为多少？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>设分配给两个绝缘金属小球的电量分别为 \( Q_1 \)、\( Q_2 \)，根据库仑定律有</p>
+          <div class="formula">\[ F = k \frac{Q_1 Q_2}{R^2} \]</div>
+          <p>在上式中，因 \( k \)、\( R \) 均为定值，故可知要使两金属小球之间的库仑力 \( F \) 最大，则应使 \( Q_1 Q_2 \) 的乘积最大。</p>
+          <p>根据定和求积原理，因为</p>
+          <div class="formula">\[ Q_1 + Q_2 = Q \]</div>
+          <p>为定值，所以当 \( Q_1 = Q_2 = \dfrac{Q}{2} \) 时，\( Q_1 Q_2 \) 有极大值，且</p>
+          <div class="formula">\[ (Q_1 Q_2)_{\max} = \frac{Q^2}{4} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ F_{\max} = k \frac{Q^2}{4 R^2} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>当两绝缘金属小球所带电量相等时，两球之间的库仑力最大，且最大值为 \( k \dfrac{Q^2}{4 R^2} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s5-3.html">
+        <span class="dir-label">上一节</span>
+        三、用定积求和原理求解物理极值
+      </a>
+      <a class="next" href="s5-5.html">
+        <span class="dir-label">下一节</span>
+        五、用三角函数求解物理极值
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

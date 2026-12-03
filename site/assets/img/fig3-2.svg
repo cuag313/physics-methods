@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-2 撬杠 -->
+  <circle cx="340" cy="220" r="5" fill="#1f2937"/>
+  <text x="330" y="245" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">O</text>
+  <line x1="300" y1="220" x2="380" y2="220" stroke="#4b5563" stroke-width="2"/>
+  <line x1="306.6666666666667" y1="220" x2="300.6666666666667" y2="228" stroke="#4b5563" stroke-width="1"/>
+  <line x1="320.0" y1="220" x2="314.0" y2="228" stroke="#4b5563" stroke-width="1"/>
+  <line x1="333.3333333333333" y1="220" x2="327.3333333333333" y2="228" stroke="#4b5563" stroke-width="1"/>
+  <line x1="346.6666666666667" y1="220" x2="340.6666666666667" y2="228" stroke="#4b5563" stroke-width="1"/>
+  <line x1="360.0" y1="220" x2="354.0" y2="228" stroke="#4b5563" stroke-width="1"/>
+  <line x1="373.33333333333337" y1="220" x2="367.33333333333337" y2="228" stroke="#4b5563" stroke-width="1"/>
+  <line x1="160" y1="220" x2="540" y2="220" stroke="#1f2937" stroke-width="5"/>
+  <line x1="170" y1="310" x2="530" y2="120" stroke="#1f2937" stroke-width="5" stroke-dasharray="7 5"/>
+  <line x1="340" y1="220" x2="440" y2="220" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M 380.0 220.0 A 40 40 0 0 1 375.6 238.2" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="385" y="205" font-size="13" fill="#2563eb" font-style="italic" text-anchor="start">30°</text>
+  <text x="150" y="212" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">A</text>
+  <text x="545" y="212" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">B'</text>
+  <text x="535" y="112" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">B</text>
+  <line x1="160" y1="225" x2="160.0" y2="279.5" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="160.0,285.0 155.0,279.5 165.0,279.5" fill="#dc2626"/>
+  <text x="148" y="300" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">G</text>
+  <line x1="170" y1="315" x2="170.0" y2="365.6" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="170.0,370.0 166.0,365.6 174.0,365.6" fill="#dc2626"/>
+  <text x="155" y="385" font-size="13" fill="#dc2626" font-style="italic" text-anchor="start">G</text>
+  <line x1="540" y1="225" x2="540.0" y2="279.5" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="540.0,285.0 535.0,279.5 545.0,279.5" fill="#dc2626"/>
+  <text x="548" y="300" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">F'</text>
+  <line x1="530" y1="120" x2="556.4" y2="89.2" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="560.0,85.0 560.2,92.4 552.6,85.9" fill="#dc2626"/>
+  <text x="562" y="82" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">F</text>
+  <text x="340" y="380" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-2</text>
+</svg>

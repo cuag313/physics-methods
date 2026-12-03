@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>七、等效长度 | 第十章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="等效长度：双线吊灯的等效摆长、带电圆弧棒的等效场强，配合两道例题。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十章 等效法解题技巧</a><span class="sep">/</span>
+      七、等效长度
+    </nav>
+
+    <article>
+      <h1>七、等效长度</h1>
+          <p>在单摆、振动以及电场等问题中，有时可以把某一几何长度等效为另一个长度，从而使问题的计算大为简化。</p>
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>双线吊灯的小振动频率</h3>
+                  <p class="problem-statement">
+          如图 10-29 所示的一只吊灯 \( A \)，如果灯的大小和线的长度相比是很小的，\( B \)、\( C \) 两点在水平的天花板上，\( OB \) 与竖直方向的夹角为 \( \alpha \)，而且 \( OB = OA = l \)，当吊灯在垂直于纸面平面内做小振幅的振动，振动的频率应为多大？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-29.svg" alt="例1 双线吊灯">
+          <figcaption>图 10-29　双线悬挂的吊灯</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>当吊灯静止时，作用于 \( O \) 点的三个力平衡，线 \( OB \) 与线 \( OC \) 作用在 \( O \) 点的合力沿着 \( OO′ \) 的方向，因此可用等效的线段 \( OO′ \) 来代替 \( OB \) 和 \( OC \)。这样吊灯做小振幅振动时，具有等效摆长，应等于 \( AO + OO′ \)。因为</p>
+          <div class="formula">\\[ OO\u2032 = l\sin\alpha \]</div>
+          <p>所以等效摆长为</p>
+          <div class="formula">\\[ L = AO + OO\u2032 = l(1 + \sin\alpha) \]</div>
+          <p>又因为 \( T = 2\pi\sqrt{\dfrac{L}{g}} \)，所以</p>
+          <div class="formula">\\[ T = 2\pi\sqrt{\frac{l(1+\sin\alpha)}{g}} \]</div>
+          <p>故吊灯的振动频率为</p>
+          <div class="formula">\\[ f = \frac{1}{T} = \frac{1}{2\pi}\sqrt{\frac{g}{l(1+\sin\alpha)}} \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          吊灯的振动频率为 \( f = \dfrac{1}{2\pi}\sqrt{\dfrac{g}{l(1+\sin\alpha)}} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>带电圆弧棒圆心处的场强</h3>
+                  <p class="problem-statement">
+          用一根不导电的细塑料棒弯成半径为 \( 50\,\mathrm{cm} \) 的圆弧，两端空隙为 \( 1.0\,\mathrm{cm} \)，电量为 \( 3.13 \times 10^{-9}\,\mathrm{C} \) 的正电荷均匀分布在棒上，求圆心处电场的大小和方向。
+        </p>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>如果为一闭合线圈，圆心处电场为零。现在有一空隙，根据叠加原理，圆弧带电棒在圆心处的场强等于零减去 \( 1.0\,\mathrm{cm} \) 长带电棒在该处的场强，即等于 \( 1.0\,\mathrm{cm} \) 长带电棒在该处的场强，但方向相反。这样只需计算 \( 1.0\,\mathrm{cm} \) 长带电棒在圆心处的场强，它的效果与该圆弧棒在圆心处的电场大小等效。</p>
+          <p>由于空隙长度远小于半径，可以把它看作点电荷看待。棒长</p>
+          <div class="formula">\\[ L = 2\pi R - 1.0 \times 10^{-2} = 3.13\\,\\mathrm{m} \]</div>
+          <p>电荷线密度</p>
+          <div class="formula">\\[ \lambda = \frac{q}{L} = 1.0 \times 10^{-9}\\,\\mathrm{C/m} \]</div>
+          <p>所以 \( 1.0\,\mathrm{cm} \) 长的带电棒电荷 \( \Delta q = \lambda \Delta l = 1.0 \times 10^{-11}\,\mathrm{C} \)，</p>
+          <div class="formula">\\[ E = \frac{k\Delta q}{R^2} = 0.36\\,\\mathrm{N/C} \]</div>
+          <p>圆心处场强大小为 \( 0.36\,\mathrm{N/C} \)，方向指向空隙。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          圆心处场强大小为 \( 0.36\,\mathrm{N/C} \)，方向指向空隙。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s10-6.html">
+        <span class="dir-label">上一节</span>
+        六、状态的等效
+      </a>
+      <a class="next" href="s10-8.html">
+        <span class="dir-label">下一节</span>
+        八、等效电源
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

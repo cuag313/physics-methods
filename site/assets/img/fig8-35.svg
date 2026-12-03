@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="360" fill="#fff"/>
+<line x1="270" y1="60" x2="270" y2="320" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="330" y1="60" x2="330" y2="320" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="270" y1="60" x2="330" y2="60" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="272" y="260" width="56" height="58" fill="#9ca3af" fill-opacity="0.5" stroke="#4b5563" stroke-width="1"/>
+<text x="340" y="295" font-size="13" fill="#6b7280" font-style="italic" text-anchor="start">h</text>
+<rect x="272" y="62" width="56" height="196" fill="#dbeafe" fill-opacity="0.3"/>
+<text x="340" y="165" font-size="13" fill="#6b7280" text-anchor="start">l−h</text>
+<text x="220" y="340" font-size="12" fill="#6b7280" text-anchor="start">开口端</text>
+<text x="120" y="165" font-size="13" fill="#1f2937" text-anchor="start">p₂ = H − h</text>
+<text x="120" y="190" font-size="13" fill="#1f2937" text-anchor="start">V₂ = (l−h)S</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-35</text>
+</svg>

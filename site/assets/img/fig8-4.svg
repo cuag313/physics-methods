@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="320" fill="#fff"/>
+<line x1="80" y1="180" x2="580" y2="180" stroke="#1f2937" stroke-width="5"/>
+<text x="62" y="170" font-size="15" fill="#1f2937" text-anchor="start">A</text>
+<text x="588" y="170" font-size="15" fill="#1f2937" text-anchor="start">B</text>
+<circle cx="200" cy="180" r="5" fill="#1f2937"/>
+<text x="192" y="205" font-size="15" fill="#1f2937" text-anchor="start">O</text>
+<line x1="330" y1="180" x2="330" y2="260" stroke="#dc2626" stroke-width="2.5"/><polygon points="330.0,260.0 325.9,250.9 334.1,250.9" fill="#dc2626"/>
+<text x="338" y="255" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">G</text>
+<line x1="280" y1="180" x2="280" y2="250" stroke="#dc2626" stroke-width="2.5"/><polygon points="280.0,250.0 275.9,240.9 284.1,240.9" fill="#dc2626"/>
+<text x="288" y="245" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">N</text>
+<line x1="580" y1="180" x2="540" y2="110" stroke="#dc2626" stroke-width="2.5"/><polygon points="540.0,110.0 548.1,115.9 541.0,120.0" fill="#dc2626"/>
+<text x="545" y="105" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">T</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-4</text>
+</svg>

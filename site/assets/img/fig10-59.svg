@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-59 optical -->
+  <path d="M 120 80 L 120 200 L 220 140 Z" fill="#e0e7ff" stroke="#4b5563" stroke-width="2"/>
+  <text x="145" y="155" font-size="12" fill="#1f2937" text-anchor="middle">棱镜</text>
+  <path d="M 320 70 Q 340 140 320 210" fill="none" stroke="#4b5563" stroke-width="2.5"/>
+  <path d="M 320 70 Q 300 140 320 210" fill="none" stroke="#4b5563" stroke-width="2.5"/>
+  <text x="320" y="55" font-size="11" fill="#1f2937" text-anchor="middle">f1=20cm</text>
+  <path d="M 480 80 Q 500 140 480 200" fill="none" stroke="#4b5563" stroke-width="2.5"/>
+  <path d="M 480 80 Q 460 140 480 200" fill="none" stroke="#4b5563" stroke-width="2.5"/>
+  <text x="480" y="65" font-size="11" fill="#1f2937" text-anchor="middle">f2=-10cm</text>
+  <line x1="60" y1="140" x2="60.0" y2="106.0" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="60,100 54.0,92.0 66.0,92.0" fill="#1f2937"/>
+  <text x="45" y="115" font-size="12" fill="#1f2937" text-anchor="start">物</text>
+  <line x1="60" y1="140" x2="520" y2="140" stroke="#9ca3af" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+</svg>

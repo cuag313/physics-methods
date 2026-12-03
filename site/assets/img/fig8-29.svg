@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="380" fill="#fff"/>
+<line x1="100" y1="30" x2="100" y2="350" stroke="#4b5563" stroke-width="3"/>
+<line x1="100" y1="30" x2="86" y2="50" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="100" y1="63" x2="86" y2="83" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="100" y1="96" x2="86" y2="116" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="100" y1="129" x2="86" y2="149" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="100" y1="162" x2="86" y2="182" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="100" y1="195" x2="86" y2="215" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="100" y1="228" x2="86" y2="248" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="100" y1="261" x2="86" y2="281" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="100" y1="294" x2="86" y2="314" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="100" y1="327" x2="86" y2="347" stroke="#9ca3af" stroke-width="1.2"/>
+<circle cx="220" cy="60" r="4" fill="#1f2937"/>
+<text x="200" y="52" font-size="14" fill="#1f2937" text-anchor="start">O</text>
+<line x1="220" y1="60" x2="220" y2="260" stroke="#1f2937" stroke-width="2"/>
+<circle cx="220" cy="260" r="8" fill="#1f2937"/>
+<text x="232" y="265" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">m</text>
+<line x1="220" y1="60" x2="361.4213562373095" y2="201.4213562373095" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+<circle cx="361.4213562373095" cy="201.4213562373095" r="8" fill="#dc2626"/>
+<text x="373.4213562373095" y="196.4213562373095" font-size="12" fill="#dc2626" text-anchor="start">初位置</text>
+<path d="M 220.0 140.0 A 80 80 0 0 0 276.6 116.6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<text x="250" y="125" font-size="13" fill="#2563eb" font-style="italic" text-anchor="start">θ</text>
+<rect x="216" y="152" width="8" height="16" fill="#4b5563"/>
+<text x="232" y="165" font-size="13" fill="#1f2937" text-anchor="start">A</text>
+<line x1="220" y1="60" x2="220" y2="160" stroke="#2563eb" stroke-width="1.2"/>
+<text x="228" y="115" font-size="12" fill="#2563eb" font-style="italic" text-anchor="start">l′</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-29</text>
+</svg>

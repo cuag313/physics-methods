@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图13-5 水银圆饼竖直截面（厚度 h） -->
+  <line x1="60.0" y1="250.0" x2="620.0" y2="250.0" stroke="#4b5563" stroke-width="2.5"/>
+  <line x1="80.0" y1="250.0" x2="67.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="104.0" y1="250.0" x2="91.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="128.0" y1="250.0" x2="115.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="152.0" y1="250.0" x2="139.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="176.0" y1="250.0" x2="163.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="200.0" y1="250.0" x2="187.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="224.0" y1="250.0" x2="211.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="248.0" y1="250.0" x2="235.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="272.0" y1="250.0" x2="259.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="296.0" y1="250.0" x2="283.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="320.0" y1="250.0" x2="307.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="344.0" y1="250.0" x2="331.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="368.0" y1="250.0" x2="355.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="392.0" y1="250.0" x2="379.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="416.0" y1="250.0" x2="403.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="440.0" y1="250.0" x2="427.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="464.0" y1="250.0" x2="451.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="488.0" y1="250.0" x2="475.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="512.0" y1="250.0" x2="499.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="536.0" y1="250.0" x2="523.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="560.0" y1="250.0" x2="547.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="584.0" y1="250.0" x2="571.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="608.0" y1="250.0" x2="595.0" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
+  <text x="592.0" y="276.0" font-size="13" fill="#6b7280">玻璃</text>
+  <path d="M 200 250 Q 138 225.0 200 200 L 480 200 Q 542 225.0 480 250 Z" fill="#cbd5e1" stroke="#4b5563" stroke-width="2"/>
+  <line x1="340.0" y1="200.0" x2="340.0" y2="250.0" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="348.0" y="230.0" font-size="16" fill="#dc2626" font-style="italic">h</text>
+  <text x="200.0" y="300.0" font-size="13" fill="#6b7280">圆饼半径很大，侧面向外凸出</text>
+  <text x="340.0" y="322.0" font-size="14" fill="#6b7280" text-anchor="middle">图 13-5</text>
+</svg>

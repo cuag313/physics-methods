@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图1-13 例3：梯子受力分析，三力共点 O -->
+  <!-- 梯子 AB：A(175,95) → B(355,355) -->
+  <line x1="175" y1="95" x2="355" y2="355" stroke="#1f2937" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="175" cy="95" r="4" fill="#1f2937"/>
+  <text x="148" y="88" font-size="15" fill="#1f2937" font-style="italic">A</text>
+  <circle cx="355" cy="355" r="4" fill="#1f2937"/>
+  <text x="364" y="372" font-size="15" fill="#1f2937" font-style="italic">B</text>
+  <!-- N1：A 处水平向右 -->
+  <line x1="175" y1="95" x2="253" y2="95" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="263,95 247,87 247,103" fill="#dc2626"/>
+  <text x="196" y="84" font-size="15" fill="#dc2626" font-style="italic">N</text>
+  <text x="211" y="88" font-size="11" fill="#dc2626" font-style="italic">1</text>
+  <!-- 共点 O(265,95) -->
+  <text x="272" y="86" font-size="15" fill="#1f2937" font-style="italic">O</text>
+  <!-- G：中点 M(265,225) 竖直向下 -->
+  <line x1="265" y1="225" x2="265" y2="338" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="265,348 257,332 273,332" fill="#dc2626"/>
+  <text x="238" y="312" font-size="15" fill="#dc2626" font-style="italic">G</text>
+  <!-- 虚线：O—D 竖直，D—B 水平，O—B（F 作用线） -->
+  <line x1="265" y1="95" x2="265" y2="355" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <line x1="265" y1="355" x2="355" y2="355" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <line x1="265" y1="95" x2="355" y2="355" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <text x="240" y="375" font-size="15" fill="#1f2937" font-style="italic">D</text>
+  <!-- B 处：F（沿 BO 向上偏左）、N2（向上）、f（向左） -->
+  <!-- N2 -->
+  <line x1="355" y1="355" x2="355" y2="252" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="355,242 347,258 363,258" fill="#dc2626"/>
+  <text x="365" y="238" font-size="15" fill="#dc2626" font-style="italic">N</text>
+  <text x="380" y="242" font-size="11" fill="#dc2626" font-style="italic">2</text>
+  <!-- f -->
+  <line x1="355" y1="355" x2="316" y2="355" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="306,355 322,347 322,363" fill="#dc2626"/>
+  <text x="292" y="378" font-size="15" fill="#dc2626" font-style="italic">f</text>
+  <!-- F = f + N2，沿 BO -->
+  <line x1="355" y1="355" x2="322" y2="256" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="316,242 314,262 330,253" fill="#dc2626"/>
+  <text x="288" y="232" font-size="15" fill="#dc2626" font-style="italic">F</text>
+  <!-- 平行四边形虚线 -->
+  <line x1="316" y1="355" x2="316" y2="247" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="355" y1="247" x2="321" y2="247" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <!-- θ 角：∠DBO -->
+  <path d="M 315 355 A 40 40 0 0 1 342 317" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="306" y="332" font-size="13" fill="#2563eb" font-style="italic">θ</text>
+  <text x="300" y="408" font-size="14" fill="#6b7280">图 1-13</text>
+</svg>

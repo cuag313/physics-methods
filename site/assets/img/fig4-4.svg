@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图4-4 矢量合成图 -->
+  <line x1="400" y1="100" x2="226.0" y2="100.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="220,100 212.0,106.0 212.0,94.0" fill="#dc2626"/>
+  <text x="310" y="88" font-size="15" fill="#dc2626" text-anchor="middle" font-style="italic">Δp</text>
+  <line x1="400" y1="100" x2="400.0" y2="234.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="400,240 406.0,248.0 394.0,248.0" fill="#dc2626"/>
+  <text x="410" y="180" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">I_G</text>
+  <line x1="400" y1="240" x2="224.7" y2="103.7" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="220,100 210.0,99.8 217.4,90.4" fill="#2563eb"/>
+  <text x="290" y="190" font-size="15" fill="#2563eb" text-anchor="middle" font-style="italic">I_T</text>
+  <path d="M 382 100 L 382 118 L 400 118" fill="none" stroke="#6b7280" stroke-width="1.2"/>
+  <path d="M 255.0 100.0 A 35 35 0 0 1 247.6 121.5" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="235" y="130" font-size="14" fill="#2563eb" text-anchor="start" font-style="italic">α</text>
+  <text x="280" y="280" font-size="14" fill="#6b7280" text-anchor="middle">图 4-4</text>
+</svg>

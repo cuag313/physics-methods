@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="420" fill="#fff"/>
+
+<circle cx="300.0" cy="160.0" r="95.0" fill="none" stroke="#1f2937" stroke-width="1.9"/>
+<line x1="219.0" y1="155.0" x2="229.0" y2="165.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="219.0" y1="165.0" x2="229.0" y2="155.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="257.0" y1="117.0" x2="267.0" y2="127.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="257.0" y1="127.0" x2="267.0" y2="117.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="257.0" y1="155.0" x2="267.0" y2="165.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="257.0" y1="165.0" x2="267.0" y2="155.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="257.0" y1="193.0" x2="267.0" y2="203.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="257.0" y1="203.0" x2="267.0" y2="193.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="295.0" y1="79.0" x2="305.0" y2="89.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="295.0" y1="89.0" x2="305.0" y2="79.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="295.0" y1="117.0" x2="305.0" y2="127.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="295.0" y1="127.0" x2="305.0" y2="117.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="295.0" y1="155.0" x2="305.0" y2="165.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="295.0" y1="165.0" x2="305.0" y2="155.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="295.0" y1="193.0" x2="305.0" y2="203.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="295.0" y1="203.0" x2="305.0" y2="193.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="295.0" y1="231.0" x2="305.0" y2="241.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="295.0" y1="241.0" x2="305.0" y2="231.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="333.0" y1="117.0" x2="343.0" y2="127.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="333.0" y1="127.0" x2="343.0" y2="117.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="333.0" y1="155.0" x2="343.0" y2="165.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="333.0" y1="165.0" x2="343.0" y2="155.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="333.0" y1="193.0" x2="343.0" y2="203.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="333.0" y1="203.0" x2="343.0" y2="193.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="371.0" y1="155.0" x2="381.0" y2="165.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="371.0" y1="165.0" x2="381.0" y2="155.0" stroke="#1f2937" stroke-width="1.2"/>
+<text x="300.0" y="271.0" font-size="13" text-anchor="middle" fill="#1f2937" >C</text>
+<line x1="180.0" y1="320.0" x2="420.0" y2="320.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="180.0" y1="400.0" x2="420.0" y2="400.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="150.0" y1="320.0" x2="150.0" y2="400.0" stroke="#1f2937" stroke-width="1.2"/>
+<polygon points="150.0,400.0 145.5,392.2 154.5,392.2" fill="#1f2937"/>
+<text x="130.0" y="366.0" font-size="13" text-anchor="middle" fill="#1f2937" >L</text>
+<text x="440.0" y="336.0" font-size="14" text-anchor="middle" fill="#1f2937" >+</text>
+<text x="440.0" y="392.0" font-size="14" text-anchor="middle" fill="#1f2937" >−</text>
+<circle cx="300.0" cy="400.0" r="3.5" fill="#1f2937"/><text x="310.0" y="416.0" font-size="13" text-anchor="middle" fill="#1f2937" >A</text>
+<line x1="300.0" y1="400.0" x2="300.0" y2="358.0" stroke="#dc2626" stroke-width="1.8"/>
+<polygon points="300.0,358.0 304.5,365.8 295.5,365.8" fill="#dc2626"/>
+<text x="312.0" y="370.0" font-size="12" text-anchor="middle" fill="#1f2937" >v<tspan font-style="italic" font-size="11">0</tspan></text>
+<line x1="420.0" y1="320.0" x2="470.0" y2="320.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="420.0" y1="400.0" x2="470.0" y2="400.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="470.0" y1="310.0" x2="470.0" y2="410.0" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="482.0" y1="322.0" x2="482.0" y2="398.0" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="470.0" y1="320.0" x2="482.0" y2="320.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="470.0" y1="400.0" x2="482.0" y2="400.0" stroke="#1f2937" stroke-width="1.2"/>
+</svg>

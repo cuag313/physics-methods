@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- wall -->
+  <line x1="170" y1="40" x2="170" y2="285" stroke="#4b5563" stroke-width="2.2"/>
+  <line x1="170" y1="55" x2="160" y2="60" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="170" y1="80" x2="160" y2="85" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="170" y1="105" x2="160" y2="110" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="170" y1="130" x2="160" y2="135" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="170" y1="155" x2="160" y2="160" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="170" y1="180" x2="160" y2="185" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="170" y1="205" x2="160" y2="210" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="170" y1="230" x2="160" y2="235" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="170" y1="255" x2="160" y2="260" stroke="#9ca3af" stroke-width="1.1"/>
+  <!-- CB horizontal rod (hollow) -->
+  <rect x="170" y="54" width="240" height="12" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- right angle at C -->
+  <path d="M 170 40 L 184 40 L 184 54" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+  <text x="156" y="52" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">C</text>
+  <circle cx="410" cy="60" r="3.5" fill="#1f2937"/>
+  <text x="420" y="52" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">B</text>
+  <!-- AB diagonal rod (hollow) -->
+  <polygon points="173.5,271.3 413.5,71.3 406.5,64.7 166.5,264.7" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- A hinge (small circle) -->
+  <circle cx="170" cy="268" r="5" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="182" y="286" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">A</text>
+  <!-- 30° angle at A -->
+  <path d="M 170 228 A 40 40 0 0 1 190 248" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="192" y="232" font-size="13" fill="#1f2937" text-anchor="middle" font-style="italic">30°</text>
+  <text x="340" y="315" font-size="14" fill="#6b7280" text-anchor="middle">图 1-33</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="340" fill="#fff"/>
+<ellipse cx="340" cy="170" rx="12" ry="120" fill="none" stroke="#4b5563" stroke-width="2"/>
+<line x1="80" y1="170" x2="620" y2="170" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="180" y1="170" x2="180" y2="80" stroke="#dc2626" stroke-width="2.5"/><polygon points="180.0,80.0 184.1,89.1 175.9,89.1" fill="#dc2626"/>
+<text x="165" y="75" font-size="13" fill="#dc2626" text-anchor="start">A</text>
+<text x="165" y="185" font-size="13" fill="#dc2626" text-anchor="start">B</text>
+<line x1="500" y1="170" x2="500" y2="260" stroke="#2563eb" stroke-width="2.5"/><polygon points="500.0,260.0 495.9,250.9 504.1,250.9" fill="#2563eb"/>
+<text x="510" y="265" font-size="13" fill="#2563eb" text-anchor="start">A′</text>
+<text x="510" y="165" font-size="13" fill="#2563eb" text-anchor="start">B′</text>
+<line x1="180" y1="80" x2="340" y2="80" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="340" y1="80" x2="500" y2="260" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="180" y1="80" x2="500" y2="260" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="420" y="120" font-size="13" fill="#2563eb" font-style="italic" text-anchor="start">α</text>
+<text x="380" y="240" font-size="13" fill="#2563eb" font-style="italic" text-anchor="start">β</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-53</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <circle cx="340" cy="220" r="140" stroke="#1f2937" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+  <line x1="220" y1="140" x2="460" y2="140" stroke="#1f2937" stroke-width="5"/>
+  <rect x="310" y="105" width="60" height="35" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+  <text x="325" y="128" font-size="14" fill="#1f2937" font-style="italic">m</text>
+  <line x1="460" y1="140" x2="530" y2="140" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="530,140 521,144 521,136" fill="#dc2626"/>
+  <text x="535" y="145" font-size="14" fill="#dc2626" font-style="italic">v</text>
+  <line x1="340" y1="220" x2="340" y2="140" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="345" y="185" font-size="13" fill="#1f2937" font-style="italic">R</text>
+  <text x="310" y="395" font-size="14" fill="#6b7280">图 5-17</text>
+</svg>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三、等效质量 | 第十章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="等效质量：把滑轮系统中连接体的惯性等效为一个质量，化繁为简求绳中张力。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十章 等效法解题技巧</a><span class="sep">/</span>
+      三、等效质量
+    </nav>
+
+    <article>
+      <h1>三、等效质量</h1>
+          <p>在牵连体（连接体）问题中，可以把某些物体的惯性等效为一个“等效质量”，从而把复杂的隔离法方程组化为简单的单体问题。</p>
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>滑轮系统悬挂绳的张力</h3>
+                  <p class="problem-statement">
+          如图 10-15 所示的滑轮系统，已知 \( m_1 > m_2 + m_3 \)、\( m_2 > m_3 \)，问：悬挂滑轮 \( A \) 的绳子的张力为多大（滑轮质量及摩擦不计）？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-15.svg" alt="例1 滑轮系统">
+          <figcaption>图 10-15　滑轮连接体系统</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>本题属于牵连体运动的问题，常用的方法是隔离法，但所列方程较多，运算也较复杂。现用等效质量的方法求解。</p>
+          <p>设连接 \( m_2 \) 和滑轮 \( B \) 的绳子的张力为 \( T_2 \)，连接 \( m_3 \) 的绳子张力为 \( T_3 \)，滑轮 \( A \) 的悬绳张力为 \( T \)。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-16.svg" alt="例1 等效质量示意">
+          <figcaption>图 10-16　将 \( m_2 \)、\( m_3 \) 等效为 \( M_0 \)</figcaption>
+        </figure>
+          <p>将图 10-15 中的滑轮 \( B \)、\( m_2 \) 和 \( m_3 \) 单独取出，组成图 10-16(甲)的系统。根据牛顿第二定律，分别列出方程</p>
+          <div class="formula-row">
+            <div class="f-body">\\[ m_2 g - T_2 = m_2 a \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\\[ T_3 - m_3 g = m_3 a \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\\[ T_2 = 2T_3 \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>式中 \( a \) 为 \( m_2 \)、\( m_3 \) 的加速度。解方程组得</p>
+          <div class="formula">\\[ a = \frac{m_2 - m_3}{m_2 + 4m_3}\,g \]</div>
+          <p>我们再把图 10-16(甲)等效为图 10-16(乙)状况，即 \( m_2 \)、\( m_3 \) 相当于在滑轮 \( B \) 中心悬挂一个质量为</p>
+          <div class="formula">\\[ M_0 = \frac{4m_2 m_3}{m_2 + m_3} \]</div>
+          <p>的物体一样，\( M_0 \) 是 \( m_2 \)、\( m_3 \) 的等效质量。</p>
+          <p>因此，图 10-15 可等效为图 10-17(甲)，该图与图 10-16(甲)相同，故又可将图 10-17(甲)等效为图 10-17(乙)，即可得 \( m_1 \) 和 \( M_0 \) 的等效质量为</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-17.svg" alt="例1 进一步等效">
+          <figcaption>图 10-17　进一步等效为单一质量</figcaption>
+        </figure>
+          <div class="formula">\\[ M = \frac{4m_1 M_0}{m_1 + M_0} \]</div>
+          <p>故绳子张力为</p>
+          <div class="formula">\\[ T = Mg = \frac{4m_1 M_0}{m_1 + M_0}\,g \]</div>
+          <p>而</p>
+          <div class="formula">\\[ M_0 = \frac{4m_2 m_3}{m_2 + m_3} \]</div>
+          <p>代入得</p>
+          <div class="formula">\\[ T = \frac{16 m_1 m_2 m_3}{m_1 m_2 + m_1 m_3 + 4 m_2 m_3}\,g \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          悬挂滑轮 \( A \) 的绳子张力为 \( T = \dfrac{16 m_1 m_2 m_3}{m_1 m_2 + m_1 m_3 + 4 m_2 m_3}\,g \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s10-2.html">
+        <span class="dir-label">上一节</span>
+        二、重力的等效
+      </a>
+      <a class="next" href="s10-4.html">
+        <span class="dir-label">下一节</span>
+        四、运动过程的等效
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

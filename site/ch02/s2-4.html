@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>四、用动量矢量三角形法巧解动力学问题 | 第二章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用动量矢量三角形法巧解动力学问题：动量变化与冲量，例 1–3。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+  <script src="https://www.geogebra.org/apps/deployggb.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第二章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第二章 矢量三角形法解题技巧</a><span class="sep">/</span>
+      四、用动量矢量三角形法巧解动力学问题
+    </nav>
+
+    <nav class="toc-side" aria-label="本节小节目录">
+      <div class="toc-side-title">本节导航</div>
+      <ol>
+        <li><a href="#ex1">例1 · 转台上摩擦力冲量</a></li>
+        <li><a href="#ex2">例2 · 气体分子碰壁冲量</a></li>
+        <li><a href="#ex3">例3 · 帆船受风的阻力</a></li>
+      </ol>
+    </nav>
+
+    <article>
+      <h1>四、用动量矢量三角形法巧解动力学问题</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>转台上木块的摩擦力冲量</h3>
+        <p class="problem-statement">
+          如图 2-39 所示，在以角速度 \( \omega \) 匀速转动的平台上有一质量为 \( m \) 的小木块，木块距转轴的距离为 \( R \)，当木块转过 \( \dfrac{1}{4} \) 圆弧时，木块所受摩擦力的冲量是多少？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig2-39.svg" alt="例1 转台木块">
+          <figcaption>图 2-39　转台上的木块</figcaption>
+        </figure>
+        <div class="ggb-card" id="ggb-card-c2s4e1">
+            <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+          </div>
+            <div class="ggb-solution">
+<div class="solution">
+          <p><span class="label">解</span>木块受重力 \( mg \)、支持力 \( N \) 和静摩擦力 \( f \)。木块做匀速圆周运动的向心力由静摩擦力提供。如果要求静摩擦力 \( f \) 的冲量，由动量定理可知，只要求出木块的动量变化量 \( \Delta p \) 就行了。</p>
+          <p>设木块的线速度为 \( v \)，则有 \( v = \omega R \)。</p>
+          <p>当木块转过 \( \dfrac{1}{4} \) 圆周时，线速度的方向改变 \( 90^\circ \) 角，如图 2-40 所示。木块的初动量 \( p_1 = mv_1 \)、末动量 \( p_2 = mv_2 \)，且 \( v_1 = v_2 = v \)，动量的变化量为 \( \Delta p \)。作 \( p_1 \)、\( p_2 \)、\( \Delta p \) 的矢量三角形如图 2-41 所示，故有</p>
+          <figure class="figure">
+            <img src="../assets/img/fig2-40.svg" alt="例1 转过四分之一圆周">
+            <figcaption>图 2-40　转过 \( \dfrac{1}{4} \) 圆周，速度转 \( 90^\circ \)</figcaption>
+          </figure>
+          <figure class="figure">
+            <img src="../assets/img/fig2-41.svg" alt="例1 动量三角形">
+            <figcaption>图 2-41　\( \Delta p = \sqrt{2} mv \)</figcaption>
+          </figure>
+          <div class="formula">\[ \Delta p = \sqrt{2} mv \]</div>
+          <p>由动量定理得，摩擦力的冲量为</p>
+          <div class="formula">\[ f \Delta t = \Delta p = \sqrt{2} mv = \sqrt{2} m \omega R \]</div>
+        </div>
+<div class="answer">
+          <span class="label">答</span>木块转过 \( \dfrac{1}{4} \) 圆弧时所受静摩擦力的冲量为 \( \sqrt{2} m \omega R \)。
+        </div>
+            </div>
+            <div class="ggb-stage"></div>
+            
+          
+            <div class="ggb-steps">
+            <div class="hint">点击步骤按钮，逐步重现解题过程：</div>
+            <div class="ggb-step-btns"></div>
+          </div>
+            <div class="ggb-caption">先用书中方法算出待求量，再拖动滑块对照读数验证。</div>
+          </div>
+
+        
+        
+        
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>气体分子碰壁的冲量</h3>
+        <p class="problem-statement">
+          以 \( v = 600\,\mathrm{m/s} \) 的速率飞行的二氧化碳气体分子，与容器壁做弹性碰撞，分子速度的方向和容器壁法线方向之间的夹角为 \( \alpha = 60^\circ \)，如图 2-42 所示。求容器壁所受力的冲量。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig2-42.svg" alt="例2 分子碰壁">
+          <figcaption>图 2-42　分子与器壁弹性碰撞</figcaption>
+        </figure>
+        <div class="ggb-card" id="ggb-card-c2s4e2">
+            <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+          </div>
+            <div class="ggb-solution">
+<div class="solution">
+          <p><span class="label">解</span>容器壁所受力的冲量，在数值上等于气体分子所受力的冲量，由动量定理可知，即等于气体分子的动量沿力的作用方向上的变化。作动量的矢量三角形如图 2-43 所示，则有</p>
+          <figure class="figure">
+            <img src="../assets/img/fig2-43.svg" alt="例2 动量三角形">
+            <figcaption>图 2-43　动量变化量 \( \Delta p \)</figcaption>
+          </figure>
+          <div class="formula">\[ F \Delta t = \Delta p \]</div>
+          <p>由图 2-43 可知 \( \dfrac{1}{2} \Delta p = mv \cos\alpha \)，而分子的质量为 \( m = \dfrac{\mu}{N} \)。式中 \( \mu \) 是二氧化碳气体分子的摩尔质量，且 \( \mu = 44 \times 10^{-3}\,\mathrm{kg} \)，\( N \) 为阿伏伽德罗常数，且 \( N = 6.023 \times 10^{23} \)。所以冲量为</p>
+          <div class="formula">\[ F \Delta t = \frac{2 \mu v \cos\alpha}{N} = \frac{2 \times 44 \times 10^{-3} \times 600 \times \frac{1}{2}}{6.023 \times 10^{23}} = 4.38 \times 10^{-23}\,\mathrm{N \cdot s} \]</div>
+        </div>
+<div class="answer">
+          <span class="label">答</span>容器壁所受力的冲量为 \( 4.38 \times 10^{-23}\,\mathrm{N \cdot s} \)。
+        </div>
+            </div>
+            <div class="ggb-stage"></div>
+            
+          
+            <div class="ggb-steps">
+            <div class="hint">点击步骤按钮，逐步重现解题过程：</div>
+            <div class="ggb-step-btns"></div>
+          </div>
+            <div class="ggb-caption">先用书中方法算出待求量，再拖动滑块对照读数验证。</div>
+          </div>
+
+        
+        
+        
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>帆船航行的平均阻力</h3>
+        <p class="problem-statement">
+          一艘木帆船，帆的面积为 \( S = 8\,\mathrm{m^2} \)，当船由南向北行驶时，恰好刮东南风，相对船的风速为 \( v_0 = 8\,\mathrm{m/s} \)，此时帆的平面跟风向垂直，这时，即使不用人力，船也能由南向北以 \( 2\,\mathrm{m/s} \) 的速度匀速直线行驶。设风吹到帆面后，气流跟帆面平行的方向逸向四周。试求此船行驶过程中受到的平均阻力的大小和方向（空气密度为 \( \rho = 1.29\,\mathrm{kg/m^3} \)）。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig2-44.svg" alt="例3 帆船与风向">
+          <figcaption>图 2-44　帆平面 \( O_1O_2 \) 与风向</figcaption>
+        </figure>
+        <div class="ggb-card" id="ggb-card-c2s4e3">
+            <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+          </div>
+            <div class="ggb-solution">
+<div class="solution">
+          <p><span class="label">解</span>示意图如图 2-44 所示，\( O_1O_2 \) 表示帆的平面。由于帆受到空气的冲力作用，因而使船具有了向前运动的「牵引力」，当船体匀速前进时，船体受到的阻力跟牵引力平衡。因此只要求得风对帆的冲力就知道了阻力。为此可应用动量定理，以某一部分流动的空气（风）为研究对象，作用前它的动量为 \( mv_0 \)，方向指向西北；作用后这部分空气具有两种运动：一是具有跟原来方向垂直的速度 \( v_\perp \)，二是具有跟船相同的分速度 \( v' \)，因此相应的动量也分为 \( p_\perp \) 和 \( p' \)。其中引起向垂直方向变化的动量的相应冲量跟帆面平行，因而不产生「牵引力」的作用效果。只有引起向 \( p' \) 变化的相应冲量才会引起整个船体动量的变化。动量变化关系矢量三角形如图 2-45 所示。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig2-45.svg" alt="例3 动量三角形">
+            <figcaption>图 2-45　动量变化矢量三角形</figcaption>
+          </figure>
+          <p>设单位时间内吹到帆面上空气的质量为 \( m \)，则有 \( m = S v_0 \rho \)。作用前的动量 \( p_0 = m v_0 = S v_0 \rho v_0 \)，作用后的分动量 \( p' = m v' = S v_0 \rho v' \)。由图 2-45 可知，应用余弦定理得</p>
+          <div class="formula">\[ \Delta p^2 = p_0^2 + p'^2 - 2 p_0 p' \cos 45^\circ = (S v_0 \rho)^2 (v_0^2 + v'^2 - 2 v_0 v' \cos 45^\circ) \]</div>
+          <p>所以</p>
+          <div class="formula">\[ \Delta p = S v_0 \rho \sqrt{v_0^2 + v'^2 - 2 v_0 v' \cos 45^\circ} = 8 \times 8 \times 1.29 \times \sqrt{8^2 + 2^2 - 2 \times 8 \times 2 \times \frac{\sqrt{2}}{2}} = 556.1\,\mathrm{kg \cdot m/s} \]</div>
+          <p>由 \( F \Delta t = \Delta p \)，\( \Delta t = 1\,\mathrm{s} \) 得</p>
+          <div class="formula">\[ \bar{F} = \frac{\Delta p}{\Delta t} = 556.1\,\mathrm{N} \]</div>
+          <p>这一冲力是帆对空气（风）的反作用力，反之，空气对帆的作用力 \( F' = -\bar{F} \)，方向跟 \( \Delta p \) 的方向相反，而阻力 \( f = -F' = \bar{F} \)，表明船体所受阻力大小为 \( 556.1\,\mathrm{N} \)，方向跟 \( \Delta p \) 方向相同。</p>
+        </div>
+<div class="answer">
+          <span class="label">答</span>船行驶过程中受到的平均阻力为 \( 556.1\,\mathrm{N} \)，方向与 \( \Delta p \) 的方向相同。
+        </div>
+            </div>
+            <div class="ggb-stage"></div>
+            
+          
+            <div class="ggb-steps">
+            <div class="hint">点击步骤按钮，逐步重现解题过程：</div>
+            <div class="ggb-step-btns"></div>
+          </div>
+            <div class="ggb-caption">先用书中方法算出待求量，再拖动滑块对照读数验证。</div>
+          </div>
+
+        
+        
+        
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s2-3.html">
+        <span class="dir-label">上一节</span>
+        三、用速度矢量三角形法巧解运动学问题
+      </a>
+      <a class="next" href="s2-5.html">
+        <span class="dir-label">下一节</span>
+        五、用矢量三角形巧求角度
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/ggb-common.js"></script>
+  <script src="../js/ch2.js"></script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

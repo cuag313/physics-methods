@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="320" y1="130" x2="560" y2="130" stroke="#1f2937" stroke-width="2.4"/>
+  <line x1="320" y1="230" x2="560" y2="230" stroke="#1f2937" stroke-width="2.4"/>
+  <text x="300" y="124" font-size="16" fill="#1f2937" text-anchor="end" font-style="italic">B</text>
+  <text x="300" y="236" font-size="16" fill="#1f2937" text-anchor="end" font-style="italic">A</text>
+  <text x="566" y="135" font-size="16" fill="#6b7280" text-anchor="start">−</text>
+  <text x="566" y="235" font-size="16" fill="#6b7280" text-anchor="start">+</text>
+  <circle cx="250" cy="70" r="12" fill="#fff" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="244" y="76" font-size="15" fill="#1f2937" text-anchor="start">+</text>
+  <line x1="250" y1="88" x2="250.0" y2="113.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="250.0,122.0 253.8,113.0 246.2,113.0" fill="#dc2626"/>
+  <text x="208" y="112" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">v₀</text>
+  <line x1="420" y1="130" x2="420" y2="230" stroke="#2563eb" stroke-width="1.3"/>
+  <line x1="420" y1="138" x2="420.0" y2="151.0" stroke="#2563eb" stroke-width="1.6"/>
+  <polygon points="420.0,158.0 422.9,151.0 417.1,151.0" fill="#2563eb"/>
+  <line x1="420" y1="222" x2="420.0" y2="209.0" stroke="#2563eb" stroke-width="1.6"/>
+  <polygon points="420.0,202.0 417.1,209.0 422.9,209.0" fill="#2563eb"/>
+  <text x="428" y="186" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">d</text>
+  <line x1="500" y1="130" x2="500" y2="230" stroke="#2563eb" stroke-width="1.3"/>
+  <line x1="500" y1="138" x2="500.0" y2="151.0" stroke="#2563eb" stroke-width="1.6"/>
+  <polygon points="500.0,158.0 502.9,151.0 497.1,151.0" fill="#2563eb"/>
+  <line x1="500" y1="222" x2="500.0" y2="209.0" stroke="#2563eb" stroke-width="1.6"/>
+  <polygon points="500.0,202.0 497.1,209.0 502.9,209.0" fill="#2563eb"/>
+  <text x="508" y="186" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">u</text>
+  <text x="320" y="330" font-size="14" fill="#6b7280" text-anchor="middle">图 11-12</text>
+</svg>

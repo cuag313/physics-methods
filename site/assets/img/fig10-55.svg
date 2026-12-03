@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-55 three forces -->
+  <circle cx="280" cy="180" r="5" fill="#1f2937"/>
+  <line x1="280" y1="180" x2="280.0" y2="66.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="280.0,60.0 274.0,52.0 286.0,52.0" fill="#dc2626"/>
+  <text x="280.0" y="78.0" font-size="13" fill="#dc2626" text-anchor="middle">20N</text>
+  <line x1="280" y1="180" x2="181.3" y2="237.0" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="176.07695154586736,240.0 172.1,249.2 166.1,238.8" fill="#2563eb"/>
+  <text x="191.66540881398726" y="231.0" font-size="13" fill="#2563eb" text-anchor="middle">30N</text>
+  <line x1="280" y1="180" x2="378.7" y2="237.0" stroke="#059669" stroke-width="2.5"/>
+  <polygon points="383.92304845413264,240.00000000000006 393.9,238.8 387.9,249.2" fill="#059669"/>
+  <text x="368.33459118601274" y="231.00000000000006" font-size="13" fill="#059669" text-anchor="middle">40N</text>
+  <path d="M 280.0 220.0 A 40 40 0 0 1 245.4 160.0" fill="none" stroke="#6b7280" stroke-width="1"/>
+  <path d="M 236.7 155.0 A 50 50 0 0 1 323.3 155.0" fill="none" stroke="#6b7280" stroke-width="1"/>
+  <path d="M 332.0 150.0 A 60 60 0 1 0 280.0 240.0" fill="none" stroke="#6b7280" stroke-width="1"/>
+</svg>

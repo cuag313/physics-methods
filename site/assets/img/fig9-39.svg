@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 410" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图9-39 第11题 p-V 图象 -->
+  <line x1="110" y1="310" x2="410" y2="310" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="418,310 408,305 408,315" fill="#1f2937"/>
+  <line x1="110" y1="310" x2="110" y2="60" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="110,52 105,62 115,62" fill="#1f2937"/>
+  <text x="424" y="315" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">V</text>
+  <text x="96" y="48" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">p</text>
+  <line x1="200" y1="254" x2="155" y2="254" stroke="#1f2937" stroke-width="2.3"/>
+  <path d="M 200,254 L 202,255 L 204,257 L 207,258 L 209,259 L 211,260 L 214,261 L 216,262 L 218,263 L 220,264 L 222,265 L 225,266 L 227,267 L 229,268 L 232,269 L 234,269 L 236,270 L 238,271 L 240,271 L 243,272 L 245,273" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <line x1="200" y1="282" x2="155" y2="254" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="200" cy="254" r="5" fill="#dc2626"/>
+  <text x="210" y="242" font-size="16" fill="#dc2626" text-anchor="start" font-style="italic">A</text>
+  <circle cx="155" cy="254" r="5" fill="#dc2626"/>
+  <text x="133" y="244" font-size="16" fill="#dc2626" text-anchor="start" font-style="italic">B</text>
+  <circle cx="200" cy="282" r="5" fill="#dc2626"/>
+  <text x="210" y="300" font-size="16" fill="#dc2626" text-anchor="start" font-style="italic">C</text>
+  <text x="88" y="315" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <text x="300" y="385" font-size="14" fill="#6b7280" text-anchor="middle">图 9-39</text>
+</svg>

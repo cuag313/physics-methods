@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图1-19 例5：两棒铰接，∠ABC=90°，C 在 A 正下方；含 F_A、F 及角范围构造 -->
+  <!-- 天花板 + 铰 A -->
+  <line x1="240" y1="95" x2="380" y2="95" stroke="#4b5563" stroke-width="2.5"/>
+  <g stroke="#9ca3af" stroke-width="1.1">
+    <line x1="252" y1="95" x2="244" y2="83"/><line x1="272" y1="95" x2="264" y2="83"/>
+    <line x1="292" y1="95" x2="284" y2="83"/><line x1="312" y1="95" x2="304" y2="83"/>
+    <line x1="332" y1="95" x2="324" y2="83"/><line x1="352" y1="95" x2="344" y2="83"/>
+    <line x1="372" y1="95" x2="364" y2="83"/>
+  </g>
+  <circle cx="310" cy="95" r="5" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="298" y="112" font-size="15" fill="#1f2937" font-style="italic">A</text>
+  <!-- 虚线 AD：CA 延长线（竖直），D 在上方 -->
+  <line x1="310" y1="22" x2="310" y2="392" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <text x="298" y="32" font-size="15" fill="#1f2937" font-style="italic">D</text>
+  <!-- 虚线 AE：BA 延长线（左上 45°） -->
+  <line x1="310" y1="95" x2="238" y2="23" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <text x="216" y="30" font-size="15" fill="#1f2937" font-style="italic">E</text>
+  <!-- F_A：A 处指向左上，与 AD 成 α -->
+  <line x1="310" y1="95" x2="281" y2="20" stroke="#dc2626" stroke-width="2.6"/>
+  <polygon points="276,12 290,26 272,28" fill="#dc2626"/>
+  <text x="230" y="18" font-size="15" fill="#dc2626" font-style="italic">F</text>
+  <text x="245" y="22" font-size="11" fill="#dc2626" font-style="italic">A</text>
+  <!-- α 角：F_A 与 AD（竖直）夹角 -->
+  <path d="M 298 65 A 32 32 0 0 1 310 63" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="318" y="60" font-size="13" fill="#2563eb" font-style="italic">α</text>
+  <!-- AB 棒：A(310,95) → B(451,236) -->
+  <line x1="310" y1="95" x2="451" y2="236" stroke="#1f2937" stroke-width="7" stroke-linecap="round"/>
+  <!-- BC 棒：B(451,236) → C(310,377) -->
+  <line x1="451" y1="236" x2="310" y2="377" stroke="#1f2937" stroke-width="7" stroke-linecap="round"/>
+  <!-- B 铰 + 直角标记 -->
+  <circle cx="451" cy="236" r="4.5" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="462" y="233" font-size="15" fill="#1f2937" font-style="italic">B</text>
+  <path d="M 440 225 L 428 236 L 440 247" stroke="#6b7280" stroke-width="1.3" fill="none"/>
+  <!-- C 端 -->
+  <circle cx="310" cy="377" r="4.5" fill="#1f2937"/>
+  <text x="282" y="395" font-size="15" fill="#1f2937" font-style="italic">C</text>
+  <!-- O1 中点 AB、G1 -->
+  <circle cx="381" cy="166" r="3.5" fill="#dc2626"/>
+  <text x="391" y="160" font-size="14" fill="#dc2626" font-style="italic">O₁</text>
+  <line x1="381" y1="170" x2="381" y2="218" stroke="#dc2626" stroke-width="2.3"/>
+  <polygon points="381,228 373,212 389,212" fill="#dc2626"/>
+  <text x="391" y="224" font-size="14" fill="#dc2626" font-style="italic">G₁</text>
+  <!-- O2 中点 BC、G2 -->
+  <circle cx="381" cy="307" r="3.5" fill="#dc2626"/>
+  <text x="391" y="302" font-size="14" fill="#dc2626" font-style="italic">O₂</text>
+  <line x1="381" y1="311" x2="381" y2="356" stroke="#dc2626" stroke-width="2.3"/>
+  <polygon points="381,366 373,350 389,350" fill="#dc2626"/>
+  <text x="391" y="362" font-size="14" fill="#dc2626" font-style="italic">G₂</text>
+  <!-- 外力 F 在 C 端（右上方向，与竖直 CA 成 θ） -->
+  <line x1="310" y1="377" x2="342" y2="289" stroke="#dc2626" stroke-width="2.6"/>
+  <polygon points="347,277 330,287 340,301" fill="#dc2626"/>
+  <text x="352" y="272" font-size="15" fill="#dc2626" font-style="italic">F</text>
+  <!-- θ 角：CA（竖直）与 F 夹角 -->
+  <path d="M 310 343 A 34 34 0 0 1 322 345" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="294" y="341" font-size="13" fill="#2563eb" font-style="italic">θ</text>
+  <!-- β 角：F 与 CB 夹角 -->
+  <path d="M 330 323 A 58 58 0 0 1 351 336" fill="none" stroke="#2563eb" stroke-width="1.7"/>
+  <text x="282" y="316" font-size="13" fill="#2563eb" font-style="italic">β</text>
+  <line x1="292" y1="320" x2="328" y2="325" stroke="#9ca3af" stroke-width="0.9"/>
+  <text x="310" y="455" font-size="14" fill="#6b7280">图 1-19</text>
+</svg>

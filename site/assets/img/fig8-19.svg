@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="380" fill="#fff"/>
+<path d="M 140 280 A 200 200 0 0 1 540 280" fill="none" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="140" y1="280" x2="540" y2="280" stroke="#4b5563" stroke-width="2"/>
+<rect x="310" y="160" width="50" height="80" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text x="300" y="152" font-size="14" fill="#1f2937" text-anchor="start">A</text>
+<rect x="355" y="190" width="50" height="80" fill="none" stroke="#9ca3af" stroke-width="2" stroke-dasharray="4,3" transform="rotate(15,380,230)"/>
+<text x="410" y="200" font-size="14" fill="#6b7280" text-anchor="start">B</text>
+<circle cx="335" cy="200" r="3.5" fill="#dc2626"/>
+<text x="310" y="198" font-size="13" fill="#dc2626" text-anchor="start">C</text>
+<text x="430" y="275" font-size="12" fill="#2563eb" font-style="italic" text-anchor="start">R</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-19</text>
+</svg>

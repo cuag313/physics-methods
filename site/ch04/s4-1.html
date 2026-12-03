@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一、用 I=ˉFt 求解变力的冲量 | 第四章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用平均力与时间的乘积求变力的冲量：弹簧振子弹力冲量、子弹穿过双物块的冲量与平均冲力。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第四章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="toc-side" aria-label="本节小节目录">
+      <div class="toc-side-title">本节导航</div>
+      <ol>
+        <li><a href="#ex1">例 1　弹簧振子的弹力冲量</a></li>
+        <li><a href="#ex2">例 2　子弹穿过 A、B 的冲量</a></li>
+      </ol>
+    </nav>
+
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第四章 求解变力冲量问题的四种特殊方法</a><span class="sep">/</span>
+      一、用 \( I = \bar{F}t \) 求解变力的冲量
+    </nav>
+
+    <article>
+      <h1>一、用 \( I = \bar{F}t \) 求解变力的冲量</h1>
+
+      <p>因为变力的冲量不能直接用公式 \( I = Ft \) 来求解，但如果能求出在时间 \( t \) 内变力 \( F \) 的平均值 \( \bar{F} \)，则可用 \( I = \bar{F}t \) 求解变力 \( F \) 的冲量。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>弹簧振子从最大位移到平衡位置的弹力冲量</h3>
+        <p class="problem-statement">
+          如图 4-1 所示，水平弹簧振子的质量为 \( m \)，弹簧的倔强系数为 \( k \)，振幅为 \( A \)。求弹簧振子从最大位移 \( B \) 处运动到平衡位置 \( C \) 处的过程中，弹力的冲量是多大。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig4-1.svg" alt="例1 水平弹簧振子">
+          <figcaption>图 4-1　水平弹簧振子，B 为最大位移处，C 为平衡位置</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>弹簧振子在振动过程中，弹力是变力，只要求出弹力 \( F \) 的平均值 \( \bar{F} \)，就可用 \( I = \bar{F}t \) 来求弹力 \( F \) 的冲量。</p>
+          <p>因振子从 \( B \) 至 \( C \) 所用的时间为振动周期的 \( \dfrac{1}{4} \)，故有</p>
+          <div class="formula">\[ t = \frac{1}{4}T = \frac{1}{4} \cdot 2\pi\sqrt{\frac{m}{k}} = \frac{\pi}{2}\sqrt{\frac{m}{k}} \]</div>
+          <p>又因为弹簧弹力的大小为 \( F = kx \)，而 \( x = A\cos\dfrac{2\pi}{T}t \)，所以</p>
+          <div class="formula">\[ F = kA\cos\frac{2\pi}{T}t \]</div>
+          <p>故 \( F \) 是时间 \( t \) 的余弦函数。</p>
+          <p>当 \( t = 0 \) 时，\( \dfrac{2\pi}{T}t = 0 \)，\( \cos 0° = 1 \)，故 \( F \) 有极大值，且 \( F_{\max} = kA \)。</p>
+          <p>当 \( t = \dfrac{T}{4} \) 时，\( \dfrac{2\pi}{T}t = \dfrac{\pi}{2} \)，\( \cos\dfrac{\pi}{2} = 0 \)，故 \( F \) 有极小值，且 \( F_{\min} = 0 \)。</p>
+          <p>由数学知识可知，当 \( t \) 由 \( 0 \to \dfrac{T}{4} \)，\( \dfrac{2\pi}{T}t \) 由 \( 0° \to 90° \) 的过程中，\( F \) 的平均值为</p>
+          <div class="formula">\[ \bar{F} = \frac{2}{\pi}F_{\max} = \frac{2}{\pi}kA \]</div>
+          <p>故弹力 \( F \) 的冲量为</p>
+          <div class="formula">\[ I = \bar{F}t = \frac{2}{\pi}kA \cdot \frac{\pi}{2}\sqrt{\frac{m}{k}} = A\sqrt{mk} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          弹簧振子从最大位移 \( B \) 处运动到平衡位置 \( C \) 处的过程中，弹力的冲量为 \( A\sqrt{mk} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>子弹穿过 A、B 两物块后的速度与平均冲力</h3>
+        <p class="problem-statement">
+          如图 4-2 所示，\( A \)、\( B \) 两物体原来贴在一起且静止在光滑的水平面 \( C \) 上，它们的质量分别为 \( m_A \)、\( m_B \)。现有一颗质量为 \( m \) 的水平飞行的子弹以初速度 \( v \) 射向 \( A \)，穿过 \( A \)、\( B \) 后速度为 \( v' \)。如果子弹穿过 \( A \) 时受到的平均阻力为 \( \bar{f}_1 \)，经历的时间为 \( t_1 \)，子弹穿过 \( B \) 所用的时间为 \( t_2 \)。试求：<br>
+          （1）子弹穿过 \( A \)、\( B \) 后，\( A \)、\( B \) 的速度分别是多少？<br>
+          （2）子弹穿过 \( B \) 的过程中受到的平均冲力为多大？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig4-2.svg" alt="例2 子弹穿过两物块">
+          <figcaption>图 4-2　子弹以 \( v \) 射入 \( A \)、\( B \)，穿出后速度为 \( v' \)</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span><b>（1）</b>由题意可知，子弹穿过 \( A \) 的过程中，子弹受到的冲量为</p>
+          <div class="formula">\[ I_1 = \bar{f}_1 t_1 \]</div>
+          <p>子弹受到的冲量方向自右向左，并规定此方向为正方向。</p>
+          <p>而由牛顿第三定律可知，物体 \( A \) 受到子弹的作用力 \( f_1' = -\bar{f}_1 \)，这个力在时间 \( t_1 \) 内的冲量为 \( I_1' = f_1' t_1 = -\bar{f}_1 t_1 \)，方向自左向右。这一冲量将同时使 \( A \)、\( B \) 的动量发生变化。设子弹穿过 \( A \) 在进入 \( B \) 前，\( A \)、\( B \) 的共同速度为 \( v_1 \)，则由动量定理得</p>
+          <div class="formula">\[ f_1' t_1 = (m_A + m_B)v_1 - 0 \]</div>
+          <div class="formula">\[ -\bar{f}_1 t_1 = (m_A + m_B)v_1 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ v_1 = \frac{-\bar{f}_1 t_1}{m_A + m_B} \]</div>
+          <p>方向向右，此即 \( A \) 的速度。</p>
+          <p>当子弹进入 \( B \) 后，物 \( B \) 因受到子弹的冲击，速度将在 \( v_1 \) 的基础上增大，直至子弹穿过 \( B \) 为止。设此时物 \( B \) 的速度为 \( v_2 \)，则子弹穿过 \( B \) 的过程中引起子弹动量变化的变化量在数值上等于</p>
+          <div class="formula">\[ \Delta p_B = m_B \Delta v_B = -(m_B v_2 - m_B v_1) \]</div>
+          <p>方向自左向右。</p>
+          <p>为了求得 \( v_2 \)，必须知道 \( \Delta p_B \)，而 \( \Delta p_B \) 等于子弹对 \( B \) 的冲量。子弹穿过 \( A \)、\( B \) 受到的总冲量为</p>
+          <div class="formula">\[ I = \Delta p = m\Delta v = m(v' - v) = I_1 + I_2 \]</div>
+          <p>式中 \( I_1 \) 为子弹穿过 \( A \) 时受到的冲量，且</p>
+          <div class="formula">\[ I_1 = \bar{f}_1 t_1 \]</div>
+          <p>\( I_2 \) 为子弹穿过 \( B \) 时受到的冲量，且</p>
+          <div class="formula">\[ I_2 = -\Delta p_B = m_B v_1 - m_B v_2 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ -m(v' - v) = \bar{f}_1 t_1 + m_B v_1 - m_B v_2 \]</div>
+          <div class="formula">\[ v_2 = v_1 + \frac{\bar{f}_1 t_1}{m_B} + \frac{m(v' - v)}{m_B} \]</div>
+          <div class="formula">\[ = \frac{\bar{f}_1 t_1}{m_B} - \frac{\bar{f}_1 t_1}{m_A + m_B} - \frac{m(v - v')}{m_B} \]</div>
+          <div class="formula">\[ = -\frac{m(v - v')(m_A + m_B) - \bar{f}_1 t_1 m_A}{m_B(m_A + m_B)} \]</div>
+          <p><b>（2）</b>再求 \( B \) 对子弹的平均冲力 \( \bar{f}_2 \)，有</p>
+          <div class="formula">\[ I_2 = \bar{f}_2 t_2 \]</div>
+          <p>又 \( I = I_1 + I_2 \)</p>
+          <p>所以</p>
+          <div class="formula">\[ m[-v' - (-v)] = \bar{f}_1 t_1 + \bar{f}_2 t_2 \]</div>
+          <div class="formula">\[ \bar{f}_2 = \frac{m(v - v')}{t_2} - \frac{t_1}{t_2}\bar{f}_1 \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          子弹穿过 \( A \)、\( B \) 后，\( A \) 的速度为 \( \dfrac{\bar{f}_1 t_1}{m_A + m_B} \)，方向向右；\( B \) 的速度为 \( \dfrac{m(v - v')(m_A + m_B) - \bar{f}_1 t_1 m_A}{m_B(m_A + m_B)} \)，方向向右。子弹穿过 \( B \) 的过程中受到的平均冲力为 \( \dfrac{m(v - v') - \bar{f}_1 t_1}{t_2} \)，方向向左。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+    </article>
+
+    <nav class="page-nav">
+      <a href="index.html">
+        <span class="dir-label">上一页</span>
+        第四章目录
+      </a>
+      <a class="next" href="s4-2.html">
+        <span class="dir-label">下一节</span>
+        二、用动量定理求解变力的冲量
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

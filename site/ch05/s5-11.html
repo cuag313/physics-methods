@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>十一、用归纳法求解物理极值 | 第五章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用归纳法求解物理极值：通过归纳递推求极值。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第五章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第五章 求解物理极值问题的十二种方法</a><span class="sep">/</span>
+      十一、用归纳法求解物理极值
+    </nav>
+    <article>
+      <h1>十一、用归纳法求解物理极值</h1>
+      <p>归纳法是一种较为重要的思维方法，不仅可以用来训练逻辑思维，还能用来求解物理极值。</p>
+
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>无穷电阻网络的总电阻</h3>
+        <p class="problem-statement">
+          如图 5-47 所示，无穷网络电路中，每个电阻的阻值均为 \( R \)。求 \( A \)、\( B \) 两点间总电阻。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig5-47.svg" alt="例1 无穷电阻网络">
+          <figcaption>图 5-47　无穷电阻网络</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>本题的实质是求 \( R_{AB} \) 的极限值。</p>
+          <p>假设此网络为有限个（如 3 个格子），从右端往左端解起。第一个格子的总电阻为</p>
+          <div class="formula">\[ R_1 = \frac{(2R + R)R}{3R + R} = \frac{3R^2}{4R} = \frac{3R}{4} \]</div>
+          <p>第 1–2 两个格子的电阻为</p>
+          <div class="formula">\[ R_2 = \frac{(2R + R_1)R}{3R + R_1} \]</div>
+          <p>按此逻辑推理，第 1–\( n \) 格子的总电阻为</p>
+          <div class="formula">\[ R_n = \frac{(2R + R_{n-1})R}{3R + R_{n-1}} \]</div>
+          <p>当 \( n \to \infty \) 时，即为无穷网络，有 \( R_n = R_{n-1} = R_\infty \)，所以</p>
+          <div class="formula">\[ R_\infty = \frac{(2R + R_\infty)R}{3R + R_\infty} \]</div>
+          <p>解得</p>
+          <div class="formula">\[ R_\infty = (\sqrt{3} - 1)R \]</div>
+          <p>所以 \( A \)、\( B \) 间的总电阻为</p>
+          <div class="formula">\[ R_{AB} = 2R + R_\infty = 2R + (\sqrt{3} - 1)R = (\sqrt{3} + 1)R \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>\( A \)、\( B \) 两点间总电阻为 \( (\sqrt{3} + 1)R \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>无穷电容网络的总电容</h3>
+        <p class="problem-statement">
+          由许多电容都为 \( C \) 的电容器组成一个多级网络，如图 5-48 所示。当无限增加级数，整个网络的总电容是多少？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig5-48.svg" alt="例2 无穷电容网络">
+          <figcaption>图 5-48　无穷电容网络</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>本题的实质是求 \( C_{AB} \) 的极限值。</p>
+          <p>假设此网络为有限个（如 3 个格子），从右往左端解起。第 1 个格子的总电容为</p>
+          <div class="formula">\[ C_1 = C + \frac{C \cdot C}{C + C} + C = C + \frac{C}{2} + C = \frac{5C}{2} \]</div>
+          <p>按此逻辑推理，第 1–\( n \) 个格子的总电容为</p>
+          <div class="formula">\[ C_n = C + \frac{C \cdot C_{n-1}}{C + C_{n-1}} + C \]</div>
+          <p>当 \( n \to \infty \) 时，即为无穷网络，有 \( C_n = C_{n-1} = C_\infty \)，所以</p>
+          <div class="formula">\[ C_\infty = 2C + \frac{C \cdot C_\infty}{C + C_\infty} \]</div>
+          <p>解得</p>
+          <div class="formula">\[ C_\infty = (1 + \sqrt{3})\, C \]</div>
+          <p>故 \( A \)、\( B \) 两端的总电容为</p>
+          <div class="formula">\[ C_{AB} = C_\infty = (1 + \sqrt{3})\, C \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>整个网络的总电容为 \( (1 + \sqrt{3})\, C \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+    </article>
+    <nav class="page-nav">
+      <a href="s5-10.html"><span class="dir-label">上一节</span>十、用分析法求解物理极值</a>
+      <a class="next" href="s5-12.html"><span class="dir-label">下一节</span>十二、巧用矢量三角形求物理极值</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

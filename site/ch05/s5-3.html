@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三、用定积求和原理求解物理极值 | 第五章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用定积求和原理求解物理极值：当 A·B 为定积时，A+B 在 A=B 时取极小值。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第五章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第五章 求解物理极值问题的十二种方法</a><span class="sep">/</span>
+      三、用定积求和原理求解物理极值
+    </nav>
+
+    <article>
+      <h1>三、用定积求和原理求解物理极值</h1>
+
+      <p><b>定积求和原理：</b>设有变量 \( A \) 和 \( B \)，如果 \( A &gt; 0,\; B &gt; 0 \)，则一定有</p>
+      <div class="formula">\[ A + B \geqslant 2\sqrt{AB} \]</div>
+      <p>且当 \( AB = \) 常数（定积）时，则当 \( A = B \) 时，有 \( A \) 与 \( B \) 的和取得极小值，即</p>
+      <div class="formula">\[ (A + B)_{\min} = 2\sqrt{AB} \]</div>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>小球越过墙的最小初速度</h3>
+        <p class="problem-statement">
+          如图 5-12 所示，在地面上某点 \( O \) 抛出一小球，为使小球能越过距 \( O \) 点水平距离为 \( s \)、高为 \( h \) 的墙，问抛出时，小球的初速度 \( v_0 \) 至少需要多大？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-12.svg" alt="例1 小球越过墙">
+          <figcaption>图 5-12　小球斜抛越过墙顶</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>依题意，小球的运动满足斜抛运动的规律，设初速度 \( v_0 \) 的方向与 \( x \) 轴正方向的夹角为 \( \alpha_0 \)，小球从 \( O \) 点运动到 \( A \) 点所需时间为 \( t \)，则有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ s = v_0 \cos\alpha_0 \cdot t \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ h = v_0 \sin\alpha_0 \cdot t - \frac{1}{2} g t^2 \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>由 ① 式两边平方得</p>
+          <div class="formula-row">
+            <div class="f-body">\[ v_0^2 \cos^2\alpha_0 \cdot t^2 = s^2 \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>由 ② 式得</p>
+          <div class="formula">\[ v_0 \sin\alpha_0 \cdot t = h + \frac{1}{2} g t^2 \]</div>
+          <p>两边平方得</p>
+          <div class="formula">\[ v_0^2 \sin^2\alpha_0 \cdot t^2 = h^2 + g h t^2 + \frac{1}{4} g^2 t^4 \]</div>
+          <p>③ + 上式 得</p>
+          <div class="formula">\[ v_0^2 t^2 = s^2 + h^2 + g h t^2 + \frac{1}{4} g^2 t^4 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ v_0^2 = \frac{s^2 + h^2}{t^2} + gh + \frac{1}{4} g^2 t^2 \]</div>
+          <p>令 \( \dfrac{s^2 + h^2}{t^2} = A \)，\( \dfrac{1}{4} g^2 t^2 = B \)，当 \( AB = \dfrac{(s^2 + h^2) g^2}{4} \) 为定积时，则 \( (A + B) \) 取得极小值，所以</p>
+          <div class="formula">\[ (A + B)_{\min} = 2\sqrt{AB} = 2\sqrt{\frac{(s^2 + h^2) g^2}{4}} = g\sqrt{s^2 + h^2} \]</div>
+          <p>将结果代入得</p>
+          <div class="formula">\[ v_{0\min} = \sqrt{g\left(h + \sqrt{s^2 + h^2}\right)} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>小球抛出时初速度至少应为 \( \sqrt{g\left(h + \sqrt{s^2 + h^2}\right)} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>电池组的最大输出电流</h3>
+        <p class="problem-statement">
+          如图 5-13 所示，电动势 \( \varepsilon = 1.5\,\mathrm{V} \)、内阻 \( r = 2\,\Omega \) 的电池共 \( n = 40 \) 个，图中 \( R = 5\,\Omega \)。求：<br>
+          （1）电池串联的个数 \( x \) 为多少时，才能使 \( R \) 中的电流最大？<br>
+          （2）\( R \) 中最大电流是多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-13.svg" alt="例2 电池组电路">
+          <figcaption>图 5-13　电池组供电电路</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>设 \( x \) 个电池串联，\( y \) 组并联，则</p>
+          <div class="formula-row">
+            <div class="f-body">\[ x \cdot y = n = 40 \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>依题意有</p>
+          <div class="formula">\[ \frac{1}{y} = \frac{x}{40} \]</div>
+          <p>根据全电路欧姆定律有</p>
+          <div class="formula">\[ I = \frac{\varepsilon}{R + \dfrac{x r}{y}} = \frac{\varepsilon}{R + \dfrac{x^2 r}{n}} \]</div>
+          <p>即</p>
+          <div class="formula">\[ I = \frac{n \varepsilon}{n R + x^2 r} \]</div>
+          <p>令 \( \dfrac{nR}{x} = A \)，\( xr = B \)，当 \( AB = nRr = \) 常数（定积），且 \( A = B \) 时，\( (A + B) \) 取得极小值，\( I \) 有极大值。当 \( A = B \) 时，即有</p>
+          <div class="formula">\[ \frac{nR}{x} = xr \]</div>
+          <p>所以</p>
+          <div class="formula">\[ x = \sqrt{\frac{nR}{r}} = \sqrt{\frac{40 \times 5}{2}} = 10 \]</div>
+          <div class="formula">\[ y = \frac{40}{10} = 4 \]</div>
+          <div class="formula">\[ (A + B)_{\min} = 2\sqrt{nRr} = 2\sqrt{40 \times 5 \times 2} = 40 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ I_{\max} = \frac{\varepsilon}{A + B} = \frac{1.5}{1} = 1.5\,\mathrm{A} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>当 10 个电池串联，再并联成 4 组，才能使通过 \( R \) 的电流最大，最大电流强度为 \( 1.5\,\mathrm{A} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>圆弧轨道最小高度</h3>
+        <p class="problem-statement">
+          如图 5-14 所示，小球在光滑的轨道上由 \( A \) 点静止开始沿 \( ABCDE \) 路径运动，其中半径为 \( R \) 的环形路径中段 \( CD \) 为缺口，问当 \( \alpha \) 为何值时，小球完成沿 \( ABCDE \) 路径运动时所需的离水平面的高度 \( h \) 最小，且 \( h \) 最小值为多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-14.svg" alt="例3 圆弧轨道">
+          <figcaption>图 5-14　带缺口的环形轨道</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>依题意，小球在运动过程中满足机械能守恒定律的条件，选地面为重力势能零势能面，则有</p>
+          <div class="formula">\[ m g h = \frac{1}{2} m v_C^2 + mgR(1 + \cos\alpha) \]</div>
+          <p>由于小球在 \( CD \) 间做斜抛运动，则有</p>
+          <div class="formula">\[ v_C \cos\alpha \cdot T = CD = 2R \sin\alpha \]</div>
+          <p>而</p>
+          <div class="formula">\[ T = \frac{2 v_C \sin\alpha}{g} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ v_C^2 = \frac{gR}{\cos\alpha} \]</div>
+          <p>将 \( v_C^2 \) 代入机械能守恒方程并整理得</p>
+          <div class="formula">\[ h = \frac{R}{2\cos\alpha} + R(1 + \cos\alpha) \]</div>
+          <p>上式即为 \( h \) 与 \( \alpha \) 的函数关系式。又因为 \( \dfrac{1}{\cos\alpha} \cdot \cos\alpha = 1 \)（定积），所以</p>
+          <div class="formula">\[ \frac{1}{\cos\alpha} + \cos\alpha \geqslant 2\sqrt{\frac{1}{\cos\alpha} \cdot \cos\alpha} = 2 \]</div>
+          <p>当 \( \dfrac{1}{\cos\alpha} = \cos\alpha \) 时，即 \( \cos\alpha = 1 \) 时等号成立，但考虑到实际问题中 \( \alpha \) 为锐角。</p>
+          <p>更精确地，令 \( u = \cos\alpha \)，则 \( h = \dfrac{R}{2u} + R(1 + u) \)。求极值得 \( \dfrac{1}{2u^2} = 1 \) 时，即</p>
+          <div class="formula">\[ \cos\alpha = \frac{\sqrt{2}}{2}, \quad \alpha = 45^\circ \]</div>
+          <p>则</p>
+          <div class="formula">\[ h_{\min} = (1 + \sqrt{2})\, R \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>当 \( \alpha = 45^\circ \) 时，小球完成 \( ABCDE \) 路径运动时所需的离水平面的高度 \( h \) 最小，且 \( h \) 的最小值为 \( (1 + \sqrt{2})\, R \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s5-2.html">
+        <span class="dir-label">上一节</span>
+        二、用二次函数的配方法求解物理极值
+      </a>
+      <a class="next" href="s5-4.html">
+        <span class="dir-label">下一节</span>
+        四、用定和求积原理求解物理极值
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

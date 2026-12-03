@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- ceiling -->
+  <line x1="215" y1="40" x2="315" y2="40" stroke="#4b5563" stroke-width="2.2"/>
+  <line x1="227" y1="40" x2="217" y2="28" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="257" y1="40" x2="247" y2="28" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="287" y1="40" x2="277" y2="28" stroke="#9ca3af" stroke-width="1.1"/>
+  <!-- string from ceiling to C -->
+  <line x1="265" y1="40" x2="265" y2="93" stroke="#4b5563" stroke-width="1.8"/>
+  <!-- triangle ABC: right angle at C, A=60°, AB horizontal -->
+  <polygon points="180,240 520,240 265,93" fill="none" stroke="#1f2937" stroke-width="2.2"/>
+  <!-- right angle mark at C -->
+  <path d="M 258 105.1 L 270.1 112.1 L 277.1 100" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+  <circle cx="265" cy="93" r="3.5" fill="#1f2937"/>
+  <text x="272" y="82" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">C</text>
+  <text x="166" y="252" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">A</text>
+  <text x="532" y="252" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">B</text>
+  <!-- P hanging from A -->
+  <line x1="180" y1="240" x2="180" y2="275" stroke="#4b5563" stroke-width="1.8"/>
+  <rect x="163" y="275" width="34" height="30" fill="none" stroke="#4b5563" stroke-width="1.6"/>
+  <text x="180" y="295" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">P</text>
+  <!-- 60° at A -->
+  <path d="M 224 240 A 44 44 0 0 1 202 202" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="232" y="224" font-size="13" fill="#1f2937" text-anchor="middle" font-style="italic">60°</text>
+  <text x="340" y="325" font-size="14" fill="#6b7280" text-anchor="middle">图 1-43</text>
+</svg>

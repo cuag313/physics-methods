@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-44 metal disk -->
+  <text x="80" y="130" font-size="16" fill="#dc2626" text-anchor="middle">+Q</text>
+  <circle cx="80" cy="155" r="8" fill="#dc2626"/>
+  <ellipse cx="320" cy="155" rx="20" ry="80" fill="#d1d5db" stroke="#1f2937" stroke-width="2"/>
+  <text x="320" y="260" font-size="13" fill="#1f2937" text-anchor="middle">金属圆盘 A</text>
+</svg>

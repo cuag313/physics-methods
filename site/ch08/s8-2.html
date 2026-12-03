@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>二、运动学中的临界条件 | 第八章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="运动学中的临界条件：追及不相撞条件、最短时间与最大速度，例 1–2。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第八章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第八章 利用临界条件解题技巧</a><span class="sep">/</span>
+      二、运动学中的临界条件
+    </nav>
+
+    <article>
+      <h1>二、运动学中的临界条件</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>客货车不相撞的加速度条件</h3>
+        <p class="problem-statement">
+          一列客车以 \( v_1 \) 的速度前进，司机发现前面在同一轨道上有列货车正在以 \( v_2 \) 匀速前进，且 \( v_2 &lt; v_1 \)，货车车尾与客车车头距离为 \( s_0 \)。客车立即刹车，做匀减速运动，而货车仍保持原速度前进。求客车的加速度符合什么条件，客车与货车才不会相撞？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>在一条直线上运动的两物体，后面物体的速度只要大于前面物体的速度，两物体之间的距离将会越来越小，就有相撞的危险。若后面的物体减速，或前面的物体加速，就有避免相撞的可能性。此题属于后面的客车减速、前面的货车匀速运动的情况。若两车不致相撞，这要求做减速运动的物体的速度尽快地减小，当客车的速度减小到货车速度时，两车相对静止，再以后速度若继续减小，两车距离会越来越大。问题的关键是当两车速度相等时，两车相接近这种状态处于<b>相撞的临界状态</b>。要两车不相撞的条件是，当两车速度相等时，两车的位移之差 \( \Delta s \) 必须满足 \( \Delta s &lt; s_0 \)。</p>
+          <p>有不少读者认为两车不相撞的条件是两车相接近时，即 \( \Delta s = s_0 \) 时，客车的速度 \( v \) 必须小于或等于货车的速度 \( v_2 \)，即 \( v \leqslant v_2 \)。这样解出的结果虽然相同，但是条件是不成立的。当 \( \Delta s = s_0 \) 时，客车速度 \( v \) 和货车速度只有 \( v \geqslant v_2 \) 的关系，而绝不会有 \( v &lt; v_2 \) 的关系存在。因为在 \( v = v_2 \) 时，两车的位移之差 \( \Delta s \) 最大，而 \( v &lt; v_2 \) 时 \( \Delta s \) 已开始减小，这说明早在两车速度相等之时 \( \Delta s \geqslant s_0 \)，两车早已相撞了。</p>
+
+          <p><span class="label">解法一</span>以货车为参照物，客车的初速度为 \( v_0 = v_1 - v_2 \)，客车的末速度 \( v = 0 \)（两车速度相等），客车相对货车的位移为 \( s \)，由匀变速运动的公式有</p>
+          <div class="formula">\[ 2as = v_0^2 \]</div>
+          <p>得</p>
+          <div class="formula">\[ s = \frac{(v_1 - v_2)^2}{2a} \]</div>
+          <p>将 \( s &lt; s_0 \) 代入上式得</p>
+          <div class="formula">\[ a &gt; \frac{(v_1 - v_2)^2}{2s_0} \]</div>
+
+          <p><span class="label">解法二</span>以客车开始刹车位置为两车位移的参考点。对客车有</p>
+          <div class="formula">\[ s_1 = v_1 t - \frac{1}{2}at^2 \]</div>
+          <p>对货车有</p>
+          <div class="formula">\[ s_2 = s_0 + v_2 t \]</div>
+          <p>当 \( s_1 = s_2 \) 时，两车处于相撞的临界状态，即</p>
+          <div class="formula">\[ v_1 t - \frac{1}{2}at^2 = s_0 + v_2 t \]</div>
+          <p>整理得</p>
+          <div class="formula">\[ \frac{1}{2}at^2 - (v_1 - v_2)t + s_0 = 0 \]</div>
+          <p>该方程无解时，说明两车没有时间相撞，即不会相撞。若要方程无解，其判别式 \( \Delta &lt; 0 \)，即</p>
+          <div class="formula">\[ \Delta = (v_1 - v_2)^2 - 2as_0 &lt; 0 \]</div>
+          <p>解得</p>
+          <div class="formula">\[ a &gt; \frac{(v_1 - v_2)^2}{2s_0} \]</div>
+
+          <p><span class="label">解法三</span>客车开始刹车到其速度减小到 \( v_2 \) 的过程中，客车的位移为</p>
+          <div class="formula">\[ s_1 = \frac{v_1 + v_2}{2} \cdot \frac{v_1 - v_2}{a} = \frac{v_1^2 - v_2^2}{2a} \]</div>
+          <p>货车的位移为</p>
+          <div class="formula">\[ s_2 = v_2 \cdot \frac{v_1 - v_2}{a} = \frac{v_2(v_1 - v_2)}{a} \]</div>
+          <p>而</p>
+          <div class="formula">\[ \Delta s = s_1 - s_2 = \frac{(v_1 - v_2)^2}{2a} \]</div>
+          <p>要使两车不致相撞，则有 \( \Delta s &lt; s_0 \)，所以</p>
+          <div class="formula">\[ \frac{(v_1 - v_2)^2}{2a} &lt; s_0 \]</div>
+          <p>解得</p>
+          <div class="formula">\[ a &gt; \frac{(v_1 - v_2)^2}{2s_0} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>客车加速度 \( a > \dfrac{(v_1 - v_2)^2}{2s_0} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>本题用了三种解法。第一种解法和第三种解法都基于相同的出发点：当两车速度相同时，位移之差 \( \Delta s &lt; s_0 \)。但是第一种解法选择了运动的货车为参照物，一般都认为这种方法比较简捷。比较一下，第三种解法也不繁琐。第三种解法利用了平均速度来求解，远比利用位移公式解题简捷，而且这种解法也最容易被学生接受，所以第三种解法不失为一种理想的解法。第二种解法回避了当两车相接触时的速度关系，这种解法对于数学较好而物理问题分析较差的学生来说，不失为一种好方法。它通过二次方程无解、利用判别式找出其加速度，也能达到同一目的。</p>
+      </div>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>摩托车的最短时间与最大速度</h3>
+        <p class="problem-statement">
+          摩托车从静止开始，能以 \( a_1 = 1.6\,\mathrm{m/s^2} \) 的加速度沿直线做加速运动，也能以 \( a_2 = 6.4\,\mathrm{m/s^2} \) 的加速度做减速运动。摩托车运动的位移是 \( 1.6\,\mathrm{km} \)，则摩托车所需最短时间和运动过程中的最大速度为多少（摩托车运动过程中初速、末速均为零）？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig8-20.svg" alt="例2 速度-时间图象">
+          <figcaption>图 8-20　先加速、再匀速、后减速的速度—时间图象</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>摩托车的运动情况可能是先加速运动，接着匀速运动，最后做匀减速运动，作出它的运动过程的速度图象如图 8-20 所示。从图象中很清楚地看到，速度 \( v_m \) 是摩托车加速过程中的末速度、匀速运动中的速度、匀减速运动的初速度。它是该题所要求的最大速度，也是将三段不同运动状态联系的纽带。通过 \( v_m \) 将加速时间 \( t_1 \) 和减速时间 \( t_2 \) 与加速度 \( a_1 \)、\( a_2 \) 的关系找出来，然后利用总位移找出代数式进行求解。</p>
+
+          <p><span class="label">解</span>设摩托车运动的总时间为 \( T \)，加速时间为 \( t_1 \)，减速时间为 \( t_2 \)，则中间阶段匀速运动时间为 \( T - (t_1 + t_2) \)。由图 8-20 可知</p>
+          <div class="formula">\[ v_m = a_1 t_1 = a_2 t_2 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ t_2 = \frac{a_1}{a_2}t_1 = \frac{1.6}{6.4}t_1 = \frac{t_1}{4} \]</div>
+          <p>摩托车的位移</p>
+          <div class="formula">\[ s = \frac{1}{2}a_1 t_1^2 + v_m(T - t_1 - t_2) + \frac{1}{2}a_2 t_2^2 \]</div>
+          <p>将 \( s = 1600\,\mathrm{m} \)，\( a_1 = 1.6\,\mathrm{m/s^2} \)，\( a_2 = 6.4\,\mathrm{m/s^2} \) 代入上式，整理得</p>
+          <div class="formula">\[ t_1^2 - 1.6T\,t_1 + 1600 = 0 \]</div>
+          <p>要使 \( t_1 \) 有解，就得有根的判别式 \( \Delta \geqslant 0 \)，所以</p>
+          <div class="formula">\[ \Delta = (1.6T)^2 - 4 \times 1600 \geqslant 0 \]</div>
+          <p>解得</p>
+          <div class="formula">\[ T \geqslant 50\,\mathrm{s} \]</div>
+          <p>即 \( T_{\min} = 50\,\mathrm{s} \)。故有</p>
+          <div class="formula">\[ t_1^2 - 80\,t_1 + 1600 = 0 \]</div>
+          <p>解得 \( t_1 = 40\,\mathrm{s} \)，所以 \( t_2 = t_1/4 = 10\,\mathrm{s} \)。</p>
+          <p>由此可见摩托车做匀速运动的时间为零，故在最短时间内要达到位移为 \( 1.6\,\mathrm{km} \)，且初速、末速均为零，摩托车不能在此过程中做匀速直线运动。最大速度为</p>
+          <div class="formula">\[ v_m = a_1 t_1 = 1.6 \times 40 = 64\,\mathrm{m/s} \]</div>
+
+          <p>此题也可以从图象中分析得出，在速度—时间图象上，图线与时间轴所围成的面积就是物体在这段时间内的位移。要使时间最短且所围成的面积不变，所采取的办法是将图象由梯形变为三角形，如图 8-21 所示。由图 8-21 可知</p>
+          <figure class="figure">
+            <img src="../assets/img/fig8-21.svg" alt="例2 三角形图象">
+            <figcaption>图 8-21　最短时间对应三角形图象</figcaption>
+          </figure>
+          <div class="formula">\[ s = \frac{1}{2}v_m T_{\min} \]</div>
+          <div class="formula">\[ v_m = a_1 t_1 = a_2 t_2 \]</div>
+          <div class="formula">\[ T_{\min} = t_1 + t_2 \]</div>
+          <p>解得</p>
+          <div class="formula">\[ v_m = \sqrt{\frac{2s\,a_1 a_2}{a_1 + a_2}} = \sqrt{\frac{2 \times 1600 \times 1.6 \times 6.4}{1.6 + 6.4}} = 64\,\mathrm{m/s} \]</div>
+          <div class="formula">\[ T_{\min} = \frac{v_m}{a_1} + \frac{v_m}{a_2} = \frac{64}{1.6} + \frac{64}{6.4} = 40 + 10 = 50\,\mathrm{s} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>最短时间 \( T_{\min} = 50\,\mathrm{s} \)，最大速度 \( v_m = 64\,\mathrm{m/s} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>这类边界值问题的解法，由于涉及运动过程的情况不同，则必须寻找出连接各个运动过程中的纽带，也就是此题中运动物体的最大速度，只有通过它才能把各段运动有机地联系起来建立关系式，然后进行求解。虽然最大速度在此不像前面涉及的临界条件中那样明显，但是对于各段运动来讲，它也是边界条件，故可以归入这一类。</p>
+      </div>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s8-1.html">
+        <span class="dir-label">上一节</span>
+        一、平衡问题中的临界条件
+      </a>
+      <a class="next" href="s8-3.html">
+        <span class="dir-label">下一节</span>
+        三、动力学中的临界条件
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

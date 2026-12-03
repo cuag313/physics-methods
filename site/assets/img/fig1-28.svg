@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图1-28 重球靠光滑竖直墙，绳悬于 A -->
+  <!-- 墙 -->
+  <line x1="185" y1="35" x2="185" y2="290" stroke="#4b5563" stroke-width="2.5"/>
+  <line x1="185" y1="47" x2="171" y2="37" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="185" y1="87" x2="171" y2="77" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="185" y1="127" x2="171" y2="117" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="185" y1="167" x2="171" y2="157" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="185" y1="207" x2="171" y2="197" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="185" y1="247" x2="171" y2="237" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="185" y1="287" x2="171" y2="277" stroke="#9ca3af" stroke-width="1.1"/>
+  <!-- 球（圆心 O，贴墙于 B） -->
+  <circle cx="270" cy="175" r="85" fill="none" stroke="#1f2937" stroke-width="2.2"/>
+  <text x="270" y="180" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">O</text>
+  <!-- 点 A、B、C -->
+  <circle cx="185" cy="55" r="4" fill="#1f2937"/>
+  <text x="172" y="46" font-size="15" fill="#1f2937" font-style="italic">A</text>
+  <circle cx="185" cy="175" r="3.5" fill="#1f2937"/>
+  <text x="172" y="192" font-size="15" fill="#1f2937" font-style="italic">B</text>
+  <circle cx="210" cy="115" r="3.5" fill="#1f2937"/>
+  <text x="196" y="108" font-size="15" fill="#1f2937" font-style="italic">C</text>
+  <!-- 绳 AC -->
+  <line x1="185" y1="55" x2="210" y2="115" stroke="#4b5563" stroke-width="2"/>
+  <!-- T 沿绳指向 A -->
+  <line x1="203" y1="95" x2="192" y2="72" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="189,64 188,78 199,75" fill="#dc2626"/>
+  <text x="204" y="68" font-size="14" fill="#dc2626" font-style="italic">T</text>
+  <!-- N 墙对球弹力（向右） -->
+  <line x1="185" y1="175" x2="255" y2="175" stroke="#dc2626" stroke-width="2.3"/>
+  <polygon points="265,175 249,167 249,183" fill="#dc2626"/>
+  <text x="272" y="167" font-size="14" fill="#dc2626" font-style="italic">N</text>
+  <!-- G 重力（向下） -->
+  <line x1="270" y1="175" x2="270" y2="262" stroke="#dc2626" stroke-width="2.3"/>
+  <polygon points="270,272 262,256 278,256" fill="#dc2626"/>
+  <text x="282" y="276" font-size="14" fill="#dc2626" font-style="italic">G</text>
+  <text x="340" y="328" font-size="14" fill="#6b7280" text-anchor="middle">图 1-28</text>
+</svg>

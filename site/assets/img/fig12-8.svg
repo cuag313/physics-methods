@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="60" y1="200" x2="580" y2="200" stroke="#1f2937" stroke-width="1.6"/>
+  <circle cx="130" cy="180" r="20" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="130" y="185" font-size="12" fill="#1f2937" text-anchor="middle">A₁</text>
+  <line x1="152" y1="180" x2="173.0" y2="180.0" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="182.0,180.0 173.0,176.2 173.0,183.8" fill="#dc2626"/>
+  <text x="158" y="172" font-size="12" fill="#dc2626" text-anchor="start">v₁</text>
+  <circle cx="220" cy="180" r="20" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="220" y="185" font-size="12" fill="#1f2937" text-anchor="middle">A₂</text>
+  <line x1="242" y1="180" x2="263.0" y2="180.0" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="272.0,180.0 263.0,176.2 263.0,183.8" fill="#dc2626"/>
+  <text x="248" y="172" font-size="12" fill="#dc2626" text-anchor="start">v₂</text>
+  <circle cx="310" cy="180" r="20" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="310" y="185" font-size="12" fill="#1f2937" text-anchor="middle">A₃</text>
+  <line x1="332" y1="180" x2="353.0" y2="180.0" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="362.0,180.0 353.0,176.2 353.0,183.8" fill="#dc2626"/>
+  <text x="338" y="172" font-size="12" fill="#dc2626" text-anchor="start">v₃</text>
+  <circle cx="400" cy="180" r="20" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="400" y="185" font-size="12" fill="#1f2937" text-anchor="middle">Aₙ₋₁</text>
+  <line x1="422" y1="180" x2="443.0" y2="180.0" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="452.0,180.0 443.0,176.2 443.0,183.8" fill="#dc2626"/>
+  <text x="428" y="172" font-size="12" fill="#dc2626" text-anchor="start">vₙ₋₁</text>
+  <circle cx="490" cy="180" r="20" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="490" y="185" font-size="12" fill="#1f2937" text-anchor="middle">Aₙ</text>
+  <line x1="512" y1="180" x2="533.0" y2="180.0" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="542.0,180.0 533.0,176.2 533.0,183.8" fill="#dc2626"/>
+  <text x="518" y="172" font-size="12" fill="#dc2626" text-anchor="start">vₙ</text>
+  <text x="330" y="250" font-size="20" fill="#1f2937" text-anchor="middle">⋯</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图9-2 例2 公共汽车与载重汽车 v-t 图象 -->
+  <line x1="90" y1="300" x2="410" y2="300" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="418,300 408,295 408,305" fill="#1f2937"/>
+  <line x1="90" y1="300" x2="90" y2="60" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="90,52 85,62 95,62" fill="#1f2937"/>
+  <text x="426" y="305" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">t (s)</text>
+  <text x="80" y="46" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">v (m/s)</text>
+  <line x1="220" y1="296" x2="220" y2="304" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="220" y="318" font-size="12" fill="#6b7280" text-anchor="middle">5</text>
+  <line x1="350" y1="296" x2="350" y2="304" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="350" y="318" font-size="12" fill="#6b7280" text-anchor="middle">10</text>
+  <line x1="86" y1="200" x2="94" y2="200" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="82" y="204" font-size="12" fill="#6b7280" text-anchor="end">10</text>
+  <line x1="86" y1="100" x2="94" y2="100" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="82" y="104" font-size="12" fill="#6b7280" text-anchor="end">20</text>
+  <line x1="90" y1="300" x2="350" y2="100" stroke="#1f2937" stroke-width="2.2"/>
+  <text x="362" y="98" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">A</text>
+  <line x1="90" y1="200" x2="350" y2="200" stroke="#1f2937" stroke-width="2.2"/>
+  <text x="362" y="205" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">B</text>
+  <text x="72" y="204" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">C</text>
+  <circle cx="220" cy="200" r="3.5" fill="#1f2937"/>
+  <text x="202" y="192" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">E</text>
+  <line x1="220" y1="200" x2="220" y2="300" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <line x1="350" y1="100" x2="350" y2="300" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <line x1="350" y1="200" x2="350" y2="300" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <text x="350" y="318" font-size="12" fill="#6b7280" text-anchor="middle">10</text>
+  <text x="220" y="318" font-size="12" fill="#6b7280" text-anchor="middle">5</text>
+  <text x="358" y="322" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">D</text>
+  <text x="68" y="305" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <path d="M 90 300 L 220 200 L 90 200 Z" fill="#e5e7eb" stroke="#1f2937" stroke-width="1"/>
+  <path d="M 220 200 L 350 100 L 350 200 Z" fill="#e5e7eb" stroke="#1f2937" stroke-width="1"/>
+  <text x="320" y="375" font-size="14" fill="#6b7280" text-anchor="middle">图 9-2</text>
+</svg>

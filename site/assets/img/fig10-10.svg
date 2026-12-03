@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-10 equivalent gravity -->
+  <circle cx="280" cy="50" r="4" fill="#1f2937"/>
+  <text x="262" y="52" font-size="14" fill="#1f2937" text-anchor="start">O</text>
+  <line x1="280" y1="50" x2="351.8451044959189" y2="204.07232379623048" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="351.8451044959189" cy="204.07232379623048" r="16" fill="#ddd6fe" stroke="#1f2937" stroke-width="2"/>
+  <text x="371.8451044959189" y="204.07232379623048" font-size="13" fill="#1f2937" text-anchor="start" font-style="italic">m</text>
+  <line x1="280" y1="50" x2="318.7" y2="224.1" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="320,230 327.6,236.5 315.9,239.1" fill="#dc2626"/>
+  <text x="330" y="230" font-size="14" fill="#dc2626" text-anchor="start">O′</text>
+  <line x1="280" y1="50" x2="280" y2="240" stroke="#2563eb" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <path d="M 280.0 134.0 A 34 34 0 0 1 272.9 133.3" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+  <path d="M 150 210 Q 280 280 410 210" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="130" y="215" font-size="13" fill="#1f2937" text-anchor="start">B</text>
+  <text x="425" y="215" font-size="13" fill="#1f2937" text-anchor="start">B′</text>
+</svg>

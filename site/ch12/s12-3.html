@@ -1,0 +1,223 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三、在热学中的应用 | 第十二章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="整体法在热学中的应用：热平衡方程的整体运用、变质量问题的整体处理，配合三道例题。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十二章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十二章 整体法解题技巧</a><span class="sep">/</span>
+      三、在热学中的应用
+    </nav>
+
+    <article>
+      <h1>三、在热学中的应用</h1>
+
+      <p>在热学问题中，「整体法」同样有广泛的应用。例如在热平衡问题中，可以把参与热交换的几个物体视为一个放热（或吸热）整体，由热平衡方程直接求解；在变质量问题中，可以把逸出的气体与瓶中剩余气体视为一个整体，从而把变质量问题转化为定质量问题。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>三种温度的水混合，求最终温度</h3>
+        <p class="problem-statement">
+          把温度为 \( 9^\circ\mathrm{C} \) 的水 \( 10\,\mathrm{kg} \)，温度为 \( 40^\circ\mathrm{C} \) 的水 \( 20\,\mathrm{kg} \)，和温度为 \( 100^\circ\mathrm{C} \) 的水 \( 6\,\mathrm{kg} \) 相混合，求它们的最终温度。
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>由于此题没有涉及到物态变化，因此我们可以把三个物体视为放热整体，放热后的温度为 \( 0^\circ\mathrm{C} \)，然后将整体吸收上述放出的热量，温度上升为 \( t \)，则由热平衡方程有</p>
+          <div class="formula">\[ t = \frac{m_1 c_1 t_1 + m_2 c_2 t_2 + m_3 c_3 t_3}{m_1 c_1 + m_2 c_2 + m_3 c_3} \]</div>
+          <p>代入数据得</p>
+          <div class="formula">\[ t = \frac{10 \times 9 + 20 \times 40 + 6 \times 100}{10 + 20 + 6} = 41.4^\circ\mathrm{C} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>最终温度为 \( 41.4^\circ\mathrm{C} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>开口玻璃瓶加热后失去空气，求原有空气质量</h3>
+        <p class="problem-statement">
+          有一玻璃瓶，内盛有空气，当温度由 \( 0^\circ\mathrm{C} \) 升到 \( 100^\circ\mathrm{C} \) 时，因瓶口开着，失去 \( 1\,\mathrm{g} \) 空气，问瓶中原来盛有空气多少克（设 \( 0^\circ\mathrm{C} \) 时的空气密度为 \( 0.00129\,\mathrm{kg/L} \)）？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig12-10.svg" alt="例2 开口玻璃瓶中的空气">
+          <figcaption>图 12-10　玻璃瓶中空气受热膨胀，逸出部分气体</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>气体由状态 I 过渡到状态 II，由于失去了 \( 1\,\mathrm{g} \) 的气体，是变质量问题，故不能直接套用理想气体状态方程。但我们可以假想逸出的 \( 1\,\mathrm{g} \) 气体仍在瓶口上方附近，如图 12-10 所示，其体积为 \( \Delta V \)，则</p>
+          <div class="formula">\[ V_2 = V_1 + \Delta V, \qquad M = m + \Delta m \]</div>
+          <p>即将状态 II 的两部分气体视为一个整体。由于前后两种状态均与大气相通，则压强均为此时此地的大气压值。</p>
+          <p>将温度升高到 \( 100^\circ\mathrm{C} \) 时，由于气体作等压变化，由盖-吕萨克定律得</p>
+          <div class="formula">\[ \frac{V_1}{T_1} = \frac{V_2}{T_2} \]</div>
+          <p>则</p>
+          <div class="formula">\[ V_2 = \frac{T_2 V_1}{T_1} \]</div>
+          <p>在状态 II 中，气体均匀分布，有</p>
+          <div class="formula">\[ \frac{\Delta V}{V_2} = \frac{\Delta m}{M} \]</div>
+          <p>其中 \( \Delta V = V_2 - V_1 \)，所以</p>
+          <div class="formula">\[ m = \frac{T_1}{T_2 - T_1}\,\Delta m = \frac{273}{100} \times 1 = 2.73\,\mathrm{g} \]</div>
+          <div class="formula">\[ M = m + \Delta m = 2.73 + 1 = 3.73\,\mathrm{g} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>瓶中原来盛有空气 \( 3.73\,\mathrm{g} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>斜面上加速下滑的玻璃管内空气柱长度</h3>
+        <p class="problem-statement">
+          在粗细均匀、一端封闭的玻璃管中，有一段长 \( 16\,\mathrm{cm} \) 的水银柱将管内的空气封闭，当玻璃管的开口端竖直向上处于静止时，空气柱长为 \( 8\,\mathrm{cm} \)。今把玻璃管放在倾角为 \( 30^\circ \) 的斜面上，使管口斜向上，如图 12-11 所示。当玻璃管沿斜面加速下滑时，求玻璃管内空气柱的长。已知玻璃管与斜面间动摩擦因数为 \( \mu = \dfrac{\sqrt{3}}{6} \)，大气压为 1 标准大气压，玻璃管质量不计，气体温度不变。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig12-11.svg" alt="例3 玻璃管沿斜面加速下滑">
+          <figcaption>图 12-11　玻璃管放在倾角 \( 30^\circ \) 的斜面上加速下滑</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>设玻璃管的横截面积为 \( S \)，水银密度为 \( \rho \)，质量为 \( m \)，用 \( L_0 \) 表示 1 个标准大气压折合的水银柱高（\( L_0 = 76\,\mathrm{cm} \)）。由玻-马定律得</p>
+          <div class="formula-row">
+            <div class="f-body">\[ p_1 V_1 = p_2 V_2 \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>即</p>
+          <div class="formula">\[ \rho g(L_0 + L)\,L_1 S = p_2 L_2 S \]</div>
+          <p>所以</p>
+          <div class="formula">\[ \rho g(L_0 + L)\,L_1 = p_2 L_2 \]</div>
+
+          <p>如果对玻璃管、水银柱、封闭气体作整体分析，那么在应用牛顿第二定律时，封闭气体（压强 \( p_2 \)）对水银、玻璃管的作用力属于内力，不必进行讨论。若对水银柱作隔离分析，则上述的内力变为外力，就要进行分析。</p>
+
+          <p>水银柱的受力情况如图 12-12 所示，\( N \) 为玻璃管作用在水银柱上的合力，\( p_0 S \) 为大气压力，\( p_2 S \) 是封闭气体对水银柱的压力。由牛顿第二定律，有</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig12-12.svg" alt="例3 水银柱受力分析">
+            <figcaption>图 12-12　水银柱的受力分析图</figcaption>
+          </figure>
+
+          <div class="formula">\[ mg\sin\theta + p_0 S - p_2 S = ma \]</div>
+          <p>即</p>
+          <div class="formula">\[ \rho L g\sin\theta + \rho L_0 g - p_2 = \rho L a \]</div>
+          <p>所以</p>
+          <div class="formula-row">
+            <div class="f-body">\[ \rho L g\sin\theta + \rho L_0 g - p_2 = \rho L a \]</div>
+            <div class="f-tag">②</div>
+          </div>
+
+          <p>以整体为对象，由牛顿第二定律得</p>
+          <div class="formula">\[ Mg\sin\theta - f = Ma \]</div>
+          <div class="formula">\[ f = \mu N \]</div>
+          <div class="formula">\[ N = Mg\cos\theta \]</div>
+          <p>所以</p>
+          <div class="formula-row">
+            <div class="f-body">\[ g\sin\theta - \mu g\cos\theta = a \]</div>
+            <div class="f-tag">③</div>
+          </div>
+
+          <p>由 ①、②、③ 联立求解得</p>
+          <div class="formula">\[ L_2 = \frac{(L_0 + L)\,L_1}{L_0 + L\sin\theta - La/g} = 9.2\,\mathrm{cm} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>玻璃管内空气柱的长为 \( 9.2\,\mathrm{cm} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <div class="summary" id="summary">
+        <span class="label">归纳</span>
+        <p>在热学问题中，整体法可把多个参与热交换的物体视为一个整体列热平衡方程，也可把变质量问题中逸出的气体与剩余气体视为整体，从而转化为定质量问题求解。</p>
+      </div>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s12-2.html">
+        <span class="dir-label">上一节</span>
+        二、在动力学中的应用
+      </a>
+      <a class="next" href="s12-4.html">
+        <span class="dir-label">下一节</span>
+        四、在电磁学中的应用
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

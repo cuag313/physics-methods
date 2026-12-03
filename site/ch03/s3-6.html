@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>六、用数列求和公式求解变力做功问题 | 第三章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用数列求和公式求解变力做功问题：等差数列与微元累积。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第三章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第三章 求解变力做功问题的八种特殊方法</a><span class="sep">/</span>
+      六、用数列求和公式求解变力做功问题
+    </nav>
+
+    <article>
+      <h1>六、用数列求和公式求解变力做功问题</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>硬棒浸没水中——浮力做功</h3>
+        <p class="problem-statement">
+          一根硬棒粗细均匀，被等分成 \( n \) 段，让它从空中掉入水中，设在下落过程中其中心轴线与竖直方向平行，在第一段浸没过程中，浮力对硬棒做的功为 \( -a \)。求硬棒的第 \( n \) 段浸没的过程中及全棒浸没的过程中，浮力对它所做的功分别是多少？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>硬棒所受的浮力同它浸入水中的深度 \( x \) 之间的关系为</p>
+          <div class="formula">\[ F = -\rho_{\text{水}} gSx = -kx \]</div>
+          <p>其中 \( k = \rho_{\text{水}} gS \)，\( S \) 为硬棒的横截面积。负号表示浮力方向与位移方向相反。</p>
+          <p>其函数图象如图 3-18 所示，图中 \( OA \) 同 \( x \) 轴及 \( F \) 轴的平行线所围成的面积是浮力所做的功。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig3-18.svg" alt="例1 浮力—位移图象">
+            <figcaption>图 3-18　浮力—位移图象，各段面积 \( S_1, S_2, \cdots \) 成等差数列</figcaption>
+          </figure>
+          <p>设硬棒全长为 \( nL \)，硬棒第 \( m\;(m = 1, 2, \cdots, n) \) 段浸入水的过程中，浮力做的功可以分别用 \( \triangle OA_1B_1 \) 的面积 \( S_1 \)、梯形 \( B_1A_1A_2B_2 \) 的面积 \( S_2 \)、梯形 \( B_2A_2A_3B_3 \) 的面积 \( S_3 \)、……、梯形 \( B_{n-1}A_{n-1}A_nB_n \) 的面积 \( S_n \) 来表示。</p>
+          <p>从图 3-18 中不难看出，\( S_1 \)、\( S_2 \)、\( S_3 \)、……、\( S_n \) 的大小是一个等差数列。其公差 \( d \) 为平行四边形 \( B_1A_1A_2C \) 的面积，所以</p>
+          <div class="formula">\[ d = 2\times\triangle B_1A_1C \text{的面积} = 2\times\triangle OA_1B_1 \text{的面积} = 2\times(-a) = -2a \]</div>
+          <p>由等差数列的通项公式 \( a_n = a_1 + (n-1)d \) 可得硬棒第 \( n \) 段浸没的过程中，浮力所做的功为</p>
+          <div class="formula">\[ W_n = S_1 + (n-1)\,d = -a + (n-1)(-2a) = (1 - 2n)\,a \]</div>
+          <p>由等差数列求和公式 \( \displaystyle\sum S_i = \frac{1}{2}n(a_1 + a_n) \) 可得，硬棒全长浸没水中的过程，浮力对它做的功为</p>
+          <div class="formula">\[ W = \frac{1}{2}n(S_1 + S_n) = \frac{1}{2}n(W_1 + W_n) = \frac{1}{2}n[-a + (1 - 2n)\,a] = -n^2 a \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          硬棒的第 \( n \) 段浸没的过程中浮力所做的功为 \( (1 - 2n)\,a \)，硬棒全长浸没的过程中浮力所做的功为 \( -n^2 a \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>木桩打入泥土——求所需能量</h3>
+        <p class="problem-statement">
+          把一根长木桩打入泥土中，已知木桩在泥土中遇到的阻力与木桩进入泥土中的深度成正比，比例系数为 \( k \)。把木桩等分成 \( n \) 段，将第一段打入土中时，给予木桩的能量为 \( E \)。求把木桩的第 \( n \) 段打入泥土中和将整个木桩打入土中时，给予木桩的能量分别是多少？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>木桩所受的阻力 \( f \) 与木桩进入泥土中的深度 \( x \) 之间的关系为</p>
+          <div class="formula">\[ f = -kx \]</div>
+          <p>在把木桩打入泥土中时，要克服泥土的阻力做功，而阻力 \( f \) 是变力，因此木桩属于变力做功的问题。</p>
+          <p>只要知道了木桩克服阻力做了多少功，由动能定理就可以知道需要给予木桩的能量。下面我们就用等差数列求和公式来求阻力 \( f \) 在木桩进入泥土过程中所做的功。</p>
+          <p>函数 \( f = -kx \) 的图象如图 3-19 所示，图中 \( OA \) 同 \( x \) 轴及 \( f \) 轴的平行线所围成的面积就是阻力 \( f \) 所做的功。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig3-19.svg" alt="例2 阻力—位移图象">
+            <figcaption>图 3-19　阻力—位移图象</figcaption>
+          </figure>
+          <p>设木桩全长为 \( nL \)，木桩第 \( m\;(m = 1, 2, \cdots, n) \) 段进入泥土过程中，阻力 \( f \) 做的功可分别用 \( \triangle OA_1B_1 \) 的面积 \( S_1 \)、梯形 \( B_1A_1A_2B_2 \) 的面积 \( S_2 \)、梯形 \( B_2A_2A_3B_3 \) 的面积 \( S_3 \)、……、梯形 \( B_{n-1}A_{n-1}A_nB_n \) 的面积 \( S_n \) 来表示。</p>
+          <p>从图 3-19 中不难看出，\( S_1 \)、\( S_2 \)、\( S_3 \)、……、\( S_n \) 的大小是一个等差数列。其公差为</p>
+          <div class="formula">\[ d = \text{平行四边形 } B_1A_1A_2C \text{的面积} = 2\times\triangle B_1A_1C \text{的面积} = 2\times\triangle OA_1B_1 \text{的面积} \]</div>
+          <p>而 \( \triangle OA_1B_1 \) 的面积是将木桩的第一段打入泥土中时阻力所做的功，显然这个功是负值，故有</p>
+          <div class="formula">\[ W_1 = S_1 = -E \]</div>
+          <p>所以</p>
+          <div class="formula">\[ d = -2E \]</div>
+          <p>由等差数列的通项公式 \( a_n = a_1 + (n-1)d \) 可知，将木桩的第 \( n \) 段打入泥土中阻力 \( f \) 所做的功为</p>
+          <div class="formula">\[ W_n = W_1 + (n-1)\,d = -E + (n-1)(-2E) = (1 - 2n)\,E \]</div>
+          <p>故将木桩的第 \( n \) 段打入泥土中必须给予木桩的能量为</p>
+          <div class="formula">\[ E_n = -W_n = (2n - 1)\,E \]</div>
+          <p>再由等差数列的求和公式 \( \displaystyle S = \frac{1}{2}n(a_1 + a_n) \) 可知，将木桩全部打入泥土中阻力所做的功为</p>
+          <div class="formula">\[ W = \frac{1}{2}n(W_1 + W_n) = \frac{1}{2}n[-E + (1 - 2n)\,E] = -n^2 E \]</div>
+          <p>故将整个木桩全部打入泥土中必须给予木桩的总能量为</p>
+          <div class="formula">\[ E_{\text{总}} = -W = n^2 E \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          把木桩的第 \( n \) 段打入泥土中需要给予木桩的能量为 \( (2n - 1)\,E \)，把整个木桩全部打入泥土中需要给予木桩的总能量为 \( n^2 E \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s3-5.html">
+        <span class="dir-label">上一节</span>
+        五、利用 \(W = Pt\) 求解变力做功问题
+      </a>
+      <a class="next" href="s3-7.html">
+        <span class="dir-label">下一节</span>
+        七、用图象法求解变力做功问题
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

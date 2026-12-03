@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-20 f=kx 图象 -->
+  <line x1="120" y1="320" x2="634.5" y2="320.0" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="640.0,320.0 634.5,325.0 634.5,315.0" fill="#1f2937"/>
+  <text x="650" y="325" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">x(cm)</text>
+  <line x1="120" y1="320" x2="120.0" y2="45.5" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="120.0,40.0 125.0,45.5 115.0,45.5" fill="#1f2937"/>
+  <text x="95" y="32" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">f(N)</text>
+  <text x="102" y="340" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">O</text>
+  <line x1="120" y1="320" x2="580" y2="60" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="300" cy="218" r="3" fill="#1f2937"/>
+  <circle cx="580" cy="60" r="3" fill="#1f2937"/>
+  <text x="292" y="206" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">A</text>
+  <text x="588" y="52" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">B</text>
+  <circle cx="300" cy="320" r="3" fill="#1f2937"/>
+  <circle cx="580" cy="320" r="3" fill="#1f2937"/>
+  <text x="292" y="342" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">C</text>
+  <text x="572" y="342" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">D</text>
+  <line x1="300" y1="218" x2="300" y2="320" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="580" y1="60" x2="580" y2="320" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="282" y="342" font-size="13" fill="#1f2937" text-anchor="start">2</text>
+  <text x="550" y="342" font-size="13" fill="#1f2937" text-anchor="start">2+x</text>
+  <text x="340" y="385" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-20</text>
+</svg>

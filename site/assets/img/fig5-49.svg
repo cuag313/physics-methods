@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="40" y1="120" x2="640" y2="120" stroke="#1f2937" stroke-width="2"/>
+  <line x1="40" y1="320" x2="640" y2="320" stroke="#1f2937" stroke-width="2"/>
+  <text x="50" y="112" font-size="13" fill="#1f2937">河岸</text>
+  <text x="50" y="345" font-size="13" fill="#1f2937">河岸</text>
+  <line x1="100" y1="120" x2="100" y2="320" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="85" y="225" font-size="14" fill="#1f2937" font-style="italic">L</text>
+  <line x1="200" y1="320" x2="200" y2="180" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="200,180 204,189 196,189" fill="#dc2626"/>
+  <text x="208" y="175" font-size="14" fill="#dc2626" font-style="italic">v</text>
+  <line x1="200" y1="320" x2="350" y2="320" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="350,320 341,324 341,316" fill="#2563eb"/>
+  <text x="355" y="325" font-size="14" fill="#2563eb" font-style="italic">u</text>
+  <line x1="200" y1="320" x2="350" y2="180" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="350,180 346,189 341,183" fill="#1f2937"/>
+  <text x="355" y="175" font-size="13" fill="#1f2937">v合</text>
+  <text x="280" y="280" font-size="13" fill="#2563eb" font-style="italic">α</text>
+  <text x="310" y="378" font-size="14" fill="#6b7280">图 5-49</text>
+</svg>

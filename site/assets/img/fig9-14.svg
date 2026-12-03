@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图9-14 例6 螺丝与天花板 v-t 图象 -->
+  <line x1="100" y1="300" x2="500" y2="300" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="508,300 498,295 498,305" fill="#1f2937"/>
+  <line x1="100" y1="300" x2="100" y2="80" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="100,72 95,82 105,82" fill="#1f2937"/>
+  <text x="516" y="305" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">t</text>
+  <text x="90" y="66" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">v</text>
+  <line x1="100" y1="200" x2="400" y2="140" stroke="#2563eb" stroke-width="2.2"/>
+  <line x1="100" y1="200" x2="260" y2="340" stroke="#1f2937" stroke-width="2.2"/>
+  <circle cx="100" cy="200" r="3.5" fill="#1f2937"/>
+  <text x="76" y="205" font-size="13" fill="#6b7280" text-anchor="end">4</text>
+  <text x="76" y="176" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">v</text>
+  <text x="408" y="140" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">B</text>
+  <text x="268" y="340" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">D</text>
+  <text x="78" y="305" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <text x="80" y="192" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">A</text>
+  <text x="310" y="125" font-size="13" fill="#2563eb" text-anchor="start">天花板</text>
+  <text x="275" y="322" font-size="13" fill="#1f2937" text-anchor="start">螺丝</text>
+  <text x="320" y="380" font-size="14" fill="#6b7280" text-anchor="middle">图 9-14</text>
+</svg>

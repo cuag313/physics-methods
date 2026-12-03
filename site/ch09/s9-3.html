@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三、电学中的图象 | 第九章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="电学中的图象：非线性电阻的 U-I 特性与负载线法、电容器充电过程的 Q-U 图象与储能，例 1–2。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第九章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第九章 图象法解题技巧</a><span class="sep">/</span>
+      三、电学中的图象
+    </nav>
+
+    <article>
+      <h1>三、电学中的图象</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>用负载线法求非线性电阻电路</h3>
+        <p class="problem-statement">
+          如图 9-27 所示，其中 \( R_1 \) 两端电压随通过该电阻的直流电流 \( i \) 的变化关系如图 9-28 所示，电源电动势为 \( 7.0\,\mathrm{V} \)（内阻不计），且 \( R_2 = 1.0 \times 10^3\,\Omega \)（不随温度变化），保持环境温度为 \( 25^{\circ}\mathrm{C} \) 不变。试求：<br>
+          （1）改变 \( R_3 \)，使 \( AB \) 与 \( BC \) 间的电势差相等，这时 \( R_3 \) 的阻值为多少？通过 \( R_1 \) 的电流为多少？<br>
+          （2）改变 \( R_3 \) 的值，使 \( R_1 \) 和 \( R_2 \) 上所消耗的电功率相等。这时通过 \( R_1 \) 的电流为多少？\( BC \) 间的电势差为多少？并设每秒钟 \( R_1 \) 向外散射热与周围温度每相差 \( 1^{\circ}\mathrm{C} \) 时为 \( 1.5 \times 10^{-4}\,\mathrm{cal} \)，热功当量为 \( 4.2\,\mathrm{J/cal} \)，则此时 \( R_1 \) 的温度为多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig9-27.svg" alt="例1 电路图">
+          <figcaption>图 9-27　电路图</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="../assets/img/fig9-28.svg" alt="例1 R1 的 U-I 特性曲线">
+          <figcaption>图 9-28　\( R_1 \) 的 \( U \)-\( I \) 特性曲线</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span><b>（1）</b>由题意得</p>
+          <div class="formula">\[ U_{R_1} = 3.5 - 1.0 \times 10^3 I \]</div>
+          <p>在图 9-29 中作出 \( U_{R_1} = 3.5 - I \times 10^3 \) 的 \( U \)-\( I \) 图象 B，与原图象 A 相交于一点，由交点坐标可知，此时通过 \( R_1 \) 的电流为 \( 1.5\,\mathrm{mA} \)，如图 9-29 所示。故</p>
+          <div class="formula">\[ R_3 = \frac{3.5 - 1.5 \times 10^{-3} \times 1.0 \times 10^3}{1.5 \times 10^{-3}} = 1.3 \times 10^3\,\Omega \]</div>
+
+          <figure class="figure">
+            <img src="../assets/img/fig9-29.svg" alt="例1 负载线作图">
+            <figcaption>图 9-29　负载线 B、C 与特性曲线 A</figcaption>
+          </figure>
+
+          <p><b>（2）</b>由题意得</p>
+          <div class="formula">\[ I^2 R_1 = I^2 R_2 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ R_1 = R_2 = 1.0 \times 10^3\,\Omega \]</div>
+          <p>又因为</p>
+          <div class="formula">\[ U_{R_1} = I R_1 = I \times 1.0 \times 10^3 \]</div>
+          <p>作出 \( U_{R_1} \)-\( I \) 的图象 C，交原图象 A 中一点，由交点坐标可知，此时通过 \( R_1 \) 的电流为 \( 3\,\mathrm{mA} \)，如图 9-29 所示。\( BC \) 间的电压为</p>
+          <div class="formula">\[ U_{BC} = (R_2 + R_3)I = (1 + 1) \times 10^3 \times 3 \times 10^{-3} = 6\,\mathrm{V} \]</div>
+          <p>设 \( R_1 \) 通电后每秒钟产生的热量为 \( Q \)，则有</p>
+          <div class="formula">\[ Q = \frac{I^2 R_1}{4.2} = \frac{(3 \times 10^{-3})^2 \times 1.0 \times 10^3}{4.2} = 2.14 \times 10^{-3}\,\mathrm{cal} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ \Delta t = \frac{2.14 \times 10^{-3}}{1.5 \times 10^{-4}} \approx 14^{\circ}\mathrm{C} \]</div>
+          <p>所以此时电阻 \( R_1 \) 的温度为</p>
+          <div class="formula">\[ t = 25^{\circ}\mathrm{C} + 14^{\circ}\mathrm{C} = 39^{\circ}\mathrm{C} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          （1）\( R_3 = 1.3 \times 10^3\,\Omega \)，通过 \( R_1 \) 的电流为 \( 1.5\,\mathrm{mA} \)；（2）通过 \( R_1 \) 的电流为 \( 3\,\mathrm{mA} \)，\( BC \) 间的电势差为 \( 6\,\mathrm{V} \)，\( R_1 \) 的温度为 \( 39^{\circ}\mathrm{C} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>平行板电容器的电能</h3>
+        <p class="problem-statement">
+          一平行板电容器，电容量为 \( C \)，当两端电压为 \( U \) 时，具有多少电能？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>平行板电容器充电时，使其一板带正电，另一板带负电，在充电电压 \( U \) 作用下，电容器两板带等量异号电荷 \( Q \)。显然我们可以把充电过程设想成一个本来没有带电的电容器，今逐次地从一板迁移一些电荷至另一板，这样原来不带电的两板就会带上等量异号电荷。当两板不带电时，电势差为零，如果我们每次迁移微小电量 \( +\Delta q \)，则两板间电势差也增加一个 \( \Delta U \)，迁移电荷越多，电势差也越大。每一极所带的电量 \( Q \) 与两板电压成正比，即 \( Q = CU \)，式中 \( C \) 为电容器的电容量。如果以 \( Q \) 作横轴，\( U \) 作纵轴，我们可以得到一条电荷—电压曲线，此处是一条直线，如图 9-30 所示。</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig9-30.svg" alt="例2 电容器 Q-U 图象">
+            <figcaption>图 9-30　电容器的 Q-U 图象</figcaption>
+          </figure>
+
+          <p>另一方面，当把一个微量电荷 \( +\Delta q \) 从一板移至另一板时，由于两板间有电压，所以外力必须做功，以反抗在迁移 \( +\Delta q \) 时负极对它的吸引力和正极对它的排斥力。外力做功的大小计算如下：</p>
+          <p>设在某一时刻，电容器两板间电压为 \( u \)，当迁移 \( +\Delta q \) 时，外力做的功为</p>
+          <div class="formula">\[ \Delta W = \Delta q \cdot u \]</div>
+          <p>从图 9-30 中可以看到，\( \Delta W \) 的大小恰为画阴影的小矩形的面积。所以若迁移电荷总值为 \( Q \)，而此时两极间电压为 \( U \)，则这个过程结束时，外力所做的功为图 9-30 中的三角形 \( OAQ \) 的面积，所以总功为</p>
+          <div class="formula">\[ W = \frac{1}{2}UQ \]</div>
+          <p>外力所做的功转化为电容器的能量，即</p>
+          <div class="formula">\[ E_C = \frac{1}{2}QU = \frac{1}{2}CU^2 \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          电容器储存的电能为 \( \dfrac{1}{2}QU = \dfrac{1}{2}CU^2 \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s9-2.html">
+        <span class="dir-label">上一节</span>
+        二、热学中的图象
+      </a>
+      <a class="next" href="s9-4.html">
+        <span class="dir-label">下一节</span>
+        四、光学中的图象
+      </a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

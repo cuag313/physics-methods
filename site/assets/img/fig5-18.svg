@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <circle cx="340" cy="220" r="130" stroke="#1f2937" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+  <circle cx="452.58330249197707" cy="155.0" r="5" fill="#1f2937"/>
+  <line x1="452.58330249197707" y1="155.0" x2="452.58330249197707" y2="255.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="453,255 449,246 456,246" fill="#dc2626"/>
+  <text x="460.58330249197707" y="270.0" font-size="13" fill="#dc2626" font-style="italic">mg</text>
+  <line x1="452.58330249197707" y1="155.0" x2="382.58330249197707" y2="105.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="383,105 392,107 388,114" fill="#dc2626"/>
+  <text x="367.58330249197707" y="100.0" font-size="13" fill="#dc2626" font-style="italic">N</text>
+  <line x1="452.58330249197707" y1="155.0" x2="532.5833024919771" y2="185.0" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="533,185 523,185 525,178" fill="#2563eb"/>
+  <text x="537.5833024919771" y="190.0" font-size="13" fill="#2563eb" font-style="italic">f</text>
+  <line x1="340" y1="220" x2="452.58330249197707" y2="155.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="310" y="395" font-size="14" fill="#6b7280">图 5-18</text>
+</svg>

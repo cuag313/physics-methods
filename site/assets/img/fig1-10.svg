@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图1-10 例2：不均匀木板悬挂，∠AOB=90°，AO 与水平（天花板）成 15°，按原书图1-10重画 -->
+  <!-- 天花板（水平即 15° 角的基准） -->
+  <line x1="180" y1="44" x2="520" y2="44" stroke="#4b5563" stroke-width="2.5"/>
+  <g stroke="#9ca3af" stroke-width="1.2">
+    <line x1="190" y1="44" x2="182" y2="32"/><line x1="210" y1="44" x2="202" y2="32"/>
+    <line x1="230" y1="44" x2="222" y2="32"/><line x1="250" y1="44" x2="242" y2="32"/>
+    <line x1="270" y1="44" x2="262" y2="32"/><line x1="290" y1="44" x2="282" y2="32"/>
+    <line x1="310" y1="44" x2="302" y2="32"/><line x1="330" y1="44" x2="322" y2="32"/>
+    <line x1="370" y1="44" x2="362" y2="32"/><line x1="390" y1="44" x2="382" y2="32"/>
+    <line x1="410" y1="44" x2="402" y2="32"/><line x1="430" y1="44" x2="422" y2="32"/>
+    <line x1="450" y1="44" x2="442" y2="32"/><line x1="470" y1="44" x2="462" y2="32"/>
+    <line x1="490" y1="44" x2="482" y2="32"/><line x1="510" y1="44" x2="502" y2="32"/>
+  </g>
+  <!-- O 悬点（在天花板上） -->
+  <circle cx="350" cy="44" r="3.5" fill="#1f2937"/>
+  <text x="350" y="32" font-size="15" fill="#1f2937" font-style="italic" text-anchor="middle">O</text>
+  <!-- 等长绳 OA（左下 15°）、OB（右下 75°，∠AOB=90°） -->
+  <line x1="350" y1="44" x2="181" y2="89" stroke="#4b5563" stroke-width="2"/>
+  <line x1="350" y1="44" x2="395" y2="213" stroke="#4b5563" stroke-width="2"/>
+  <!-- ∠AOB 直角标 -->
+  <path d="M 339.4 46.9 L 341.9 57.5 L 352.9 54.6" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+  <!-- 15° 角（以天花板为基准） -->
+  <path d="M 308 44 A 42 42 0 0 0 309.4 55" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="246" y="62" font-size="13" fill="#dc2626" text-anchor="middle">15°</text>
+  <!-- 木板 AB：细长矩形，与水平成 30° -->
+  <rect x="181" y="84.5" width="247.4" height="9" transform="rotate(30.1 181 89)" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+  <!-- 辅助线：O→C（垂直板）、O→D（竖直，重力作用线） -->
+  <line x1="350" y1="44" x2="288" y2="151" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <line x1="350" y1="44" x2="350" y2="186.8" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <!-- C（O 到板垂足=板中点）、D（重心，O 正下方）刻度 -->
+  <line x1="284" y1="157.9" x2="292" y2="144.1" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="346" y1="193.7" x2="354" y2="179.9" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="272" y="172" font-size="14" fill="#1f2937" font-style="italic" text-anchor="end">C</text>
+  <text x="360" y="178" font-size="14" fill="#1f2937" font-style="italic">D</text>
+  <!-- Mg 从 D 竖直向下 -->
+  <line x1="350" y1="191" x2="350" y2="268" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="350,269 354.5,258 345.5,258" fill="#dc2626"/>
+  <text x="350" y="288" font-size="15" fill="#dc2626" font-style="italic" text-anchor="middle">Mg</text>
+  <!-- F₂ 沿 AO（A 处指向 O） -->
+  <line x1="181" y1="89" x2="234.1" y2="74.8" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="234.1,74.8 224.7,81.9 222.3,73.3" fill="#dc2626"/>
+  <text x="206" y="102" font-size="15" fill="#dc2626" font-style="italic" text-anchor="middle">F₂</text>
+  <!-- F₁ 沿 BO（B 处指向 O） -->
+  <line x1="395" y1="213" x2="380.8" y2="159.9" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="380.8,159.9 388,169.3 379.3,171.7" fill="#dc2626"/>
+  <text x="394" y="180" font-size="15" fill="#dc2626" font-style="italic">F₁</text>
+  <!-- A、B 端点 -->
+  <circle cx="181" cy="89" r="3.5" fill="#1f2937"/>
+  <text x="165" y="86" font-size="15" fill="#1f2937" font-style="italic" text-anchor="end">A</text>
+  <circle cx="395" cy="213" r="3.5" fill="#1f2937"/>
+  <text x="407" y="218" font-size="15" fill="#1f2937" font-style="italic">B</text>
+  <text x="340" y="330" font-size="14" fill="#6b7280" text-anchor="middle">图 1-10</text>
+</svg>

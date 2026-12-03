@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>二、用二次函数的配方法求解物理极值 | 第五章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用二次函数的配方法求解物理极值：将物理量表达为二次函数，配方后求极值。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第五章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第五章 求解物理极值问题的十二种方法</a><span class="sep">/</span>
+      二、用二次函数的配方法求解物理极值
+    </nav>
+
+    <article>
+      <h1>二、用二次函数的配方法求解物理极值</h1>
+
+      <p>设有二次函数</p>
+      <div class="formula">\[ y = a x^2 + b x + c \]</div>
+      <p>配方得</p>
+      <div class="formula">\[ y = a\left(x + \frac{b}{2a}\right)^2 + \frac{4ac - b^2}{4a} \]</div>
+      <p>若 \( a &lt; 0 \)，则有极大值，当 \( x = -\dfrac{b}{2a} \) 时</p>
+      <div class="formula">\[ y_{\max} = \frac{4ac - b^2}{4a} \]</div>
+      <p>若 \( a &gt; 0 \)，则有极小值，当 \( x = -\dfrac{b}{2a} \) 时</p>
+      <div class="formula">\[ y_{\min} = \frac{4ac - b^2}{4a} \]</div>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>两车相距最远的时刻</h3>
+        <p class="problem-statement">
+          甲乙两辆汽车同方向行驶，当 \( t = 0 \) 时，甲车以 \( 10\,\mathrm{m/s} \) 的速度做匀速直线运动，乙车做初速度为 \( 2\,\mathrm{m/s} \)、加速度为 \( 2\,\mathrm{m/s}^2 \) 的匀加速直线运动。试问在什么时刻，甲车在前时，两车相距最远？最远距离是多少？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>因为甲车做匀速直线运动，故有</p>
+          <div class="formula">\[ s_{\text{甲}} = 10 t \]</div>
+          <p>乙车做匀加速直线运动，故有</p>
+          <div class="formula">\[ s_{\text{乙}} = 2 t + t^2 \]</div>
+          <p>设 \( \Delta s \) 为甲车在前时，两车相距的距离，则</p>
+          <div class="formula">\[ \Delta s = s_{\text{甲}} - s_{\text{乙}} = 10 t - 2 t - t^2 = -t^2 + 8 t \]</div>
+          <p>因为 \( a = -1,\; b = 8,\; c = 0 \)，所以 \( \Delta s \) 有极大值，即当</p>
+          <div class="formula">\[ t = -\frac{b}{2a} = -\frac{8}{2 \times (-1)} = 4\,\mathrm{s} \]</div>
+          <p>时，有</p>
+          <div class="formula">\[ \Delta s_{\max} = \frac{4ac - b^2}{4a} = \frac{0 - 64}{-4} = 16\,\mathrm{m} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>当 \( t = 4\,\mathrm{s} \) 时，两车相距最远，且最远距离为 \( 16\,\mathrm{m} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>两运动物体间距离最短的时刻</h3>
+        <p class="problem-statement">
+          两物体沿着成 \( \alpha \) 角的两条直线做匀速运动，它们的速度都等于 \( v \)，如图 5-8 所示。在开始时刻，它们的位置分别在 \( O \) 点和 \( O' \) 点，且 \( OO' = L \)。问：经过多少时间两物体间距离最短？这个距离多大？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-8.svg" alt="例2 两物体运动">
+          <figcaption>图 5-8　两物体沿成 \( \alpha \) 角的方向运动</figcaption>
+        </figure>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-9.svg" alt="例2 距离计算">
+          <figcaption>图 5-9　经过时间 \( t \) 后的位置关系</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>设经过时间 \( t \) 两物体间距离为 \( s \)，如图 5-9 所示，由余弦定理可得</p>
+          <div class="formula">\[ s^2 = (vt)^2 + (L - vt)^2 - 2 v t (L - v t) \cos\alpha \]</div>
+          <p>整理得</p>
+          <div class="formula">\[ s^2 = L^2 \cos^2\frac{\alpha}{2} + (vt - L\cos^2\tfrac{\alpha}{2})^2 \cdot \sin^2\frac{\alpha}{2} \cdot 4 \]</div>
+          <p>实际上可写为</p>
+          <div class="formula">\[ s^2 = L^2 \sin^2\frac{\alpha}{2} + 4\sin^2\frac{\alpha}{2}\left(vt - \frac{L}{2}\right)^2 \]</div>
+          <p>当 \( t = \dfrac{L}{2v} \) 时，\( s^2 \) 有极小值，且</p>
+          <div class="formula">\[ s_{\min} = L \sin\frac{\alpha}{2} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ t = \frac{L}{2 v} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>经过时间 \( \dfrac{L}{2v} \) 时，两物体间距离最短，最短距离为 \( L \sin\dfrac{\alpha}{2} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>斜面运动的时间问题</h3>
+        <p class="problem-statement">
+          如图 5-10 所示，在倾角为 \( 60^\circ \) 的光滑斜面上，一物体以初速度 \( v_0 \) 由底端沿斜面向上运动，经过 \( 2\,\mathrm{s} \) 该物体到达斜面上的 \( A \) 点，又经过 \( 4\,\mathrm{s} \)，物体又回到了 \( A \) 点。若斜面有摩擦，且摩擦因数为 \( \mu \)，问此物体由底端抵达 \( A \) 点需要多长时间（\( g = 10\,\mathrm{m/s}^2 \)）？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-10.svg" alt="例3 斜面运动">
+          <figcaption>图 5-10　物体沿斜面运动</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>当斜面光滑时，物体沿斜面方向的受力为</p>
+          <div class="formula">\[ F = mg \sin 60^\circ = \frac{\sqrt{3}}{2} m g \]</div>
+          <p>又 \( F = ma \)，故物体沿斜面的加速度为</p>
+          <div class="formula">\[ a = \frac{\sqrt{3}}{2} g \]</div>
+          <p>当斜面光滑时，根据物体运动的对称性，可知物体到达最高点时 \( t = 4\,\mathrm{s} \)，且有</p>
+          <div class="formula">\[ s = v_0 t - \frac{1}{2} a t^2 \]</div>
+          <p>当 \( t = \dfrac{v_0}{a} = \dfrac{2 v_0}{\sqrt{3} g} \) 时，\( s \) 有极大值。由题意可知，当 \( t = 4\,\mathrm{s} \) 时，物体达到最高点，届时 \( s \) 最大。</p>
+          <p>所以</p>
+          <div class="formula">\[ v_0 = a \times 4 = 2\sqrt{3}\, g = 20\sqrt{3}\,\mathrm{m/s} \]</div>
+          <p>\( A \) 点距斜面底端的距离为</p>
+          <div class="formula">\[ s_A = v_0 \times 2 - \frac{1}{2} a \times 2^2 = 20\sqrt{3} \times 2 - \frac{\sqrt{3}}{4} g \times 4 = 30\sqrt{3}\,\mathrm{m} \]</div>
+          <p>当斜面有摩擦时，物体沿斜面方向受力为</p>
+          <div class="formula">\[ F = mg \sin\alpha + \mu m g \cos\alpha = mg(\sin 60^\circ + \mu \cos 60^\circ) \]</div>
+          <p>因为 \( F = ma' \)，所以此时物体沿斜面的加速度为</p>
+          <div class="formula">\[ a' = \frac{2\sqrt{3}}{3} g \]</div>
+          <p>此时物体以初速度 \( v_0 \)，加速度为 \( a' \)，沿斜面向上做匀减速运动，故有</p>
+          <div class="formula">\[ s = v_0 t - \frac{1}{2} a' t^2 = 20\sqrt{3}\, t - \frac{\sqrt{3}}{3} g\, t^2 \]</div>
+          <p>当 \( t = \dfrac{v_0}{a'} = 3\,\mathrm{s} \) 时，\( s \) 有极大值，且</p>
+          <div class="formula">\[ s_{\max} = 30\sqrt{3}\,\mathrm{m} \]</div>
+          <p>故物体抵达 \( A \) 点需要经过 \( 3\,\mathrm{s} \)。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>此物体由底端抵达 \( A \) 点需要 \( 3\,\mathrm{s} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>秤盘上读数的最小值</h3>
+        <p class="problem-statement">
+          如图 5-11 所示，一个质量 \( M = 50\,\mathrm{kg} \) 的人站在秤盘上，人拉着一根长 \( L = 0.9\,\mathrm{m} \) 的轻绳的一端，绳的另一端拴着一个质量为 \( 5\,\mathrm{kg} \) 的铅球。若让球从最低点 \( A \) 以 \( v_0 \) 为 \( 9\,\mathrm{m/s} \) 的水平速度在竖直平面内做圆周运动，求铅球在运动过程中，秤盘上读数最小为多少（\( g \) 取 \( 10\,\mathrm{m/s}^2 \)）？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-11.svg" alt="例4 人站在秤盘上">
+          <figcaption>图 5-11　人站在秤盘上拉铅球做圆周运动</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>秤盘的读数除与人的重力有关外，还与绳对人的拉力有关，而绳上的拉力的大小又与铅球运动的位置有关。因此本题应求出当铅球在竖直平面内做变速圆周运动时，在哪个位置上时绳的拉力的竖直向下的分力最大，那么在该位置时绳对人的竖直向上的拉力最小，则人对秤盘的压力就最小。</p>
+          <p>以人为研究对象，人受三个力作用：重力 \( Mg \)，秤盘的支持力 \( N \)，绳的拉力 \( T \)。</p>
+          <p>当铅球在 \( A \) 点时：</p>
+          <p>对人：\( N_1 = Mg + T_1 \)</p>
+          <p>对球：\( T_1 - mg = m \dfrac{v_0^2}{L} \)</p>
+          <p>所以 \( N_1 = Mg + mg + m \dfrac{v_0^2}{L} \)</p>
+          <p>当球在最高点 \( B \) 时，同理可得：</p>
+          <p>对人：\( N_2 = Mg - T_2 \)</p>
+          <p>对球：\( T_2 + mg = m \dfrac{v_B^2}{L} \)</p>
+          <p>所以 \( N_2 = Mg + mg - m \dfrac{v_B^2 + 2gL}{L} \)</p>
+          <p>当铅球运动到上半圆的任意点 \( C \) 时，绳与水平方向的夹角为 \( \theta \)，则有：</p>
+          <p>对人：\( N_C = Mg - T_C \sin\theta \)</p>
+          <p>对球：\( T_C + mg \sin\theta = m \dfrac{v_C^2}{L} \)</p>
+          <p>由机械能守恒定律可得 \( v_C^2 \) 与 \( \theta \) 的关系，代入后整理得 \( N_C \) 的表达式，令其一阶导数为零，可求出 \( N_C \) 的极小值。经计算可得当 \( \sin\theta = \dfrac{5}{6} \) 时，秤盘读数最小。</p>
+          <p>计算得</p>
+          <div class="formula">\[ N_{\min} = Mg - \frac{5(m v_0^2 - 2 m g L)^2}{12 m g L^2} = 500 - \frac{5(5 \times 81 - 2 \times 5 \times 10 \times 0.9)^2}{12 \times 5 \times 10 \times 0.81} \]</div>
+          <p>代入数据得</p>
+          <div class="formula">\[ N_{\min} \approx 392\,\mathrm{N} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>秤盘上读数最小约为 \( 392\,\mathrm{N} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s5-1.html">
+        <span class="dir-label">上一节</span>
+        一、用二次方程的判别式求解物理极值
+      </a>
+      <a class="next" href="s5-3.html">
+        <span class="dir-label">下一节</span>
+        三、用定积求和原理求解物理极值
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

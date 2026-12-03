@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="340" fill="#fff"/>
+<circle cx="340" cy="170" r="5" fill="#1f2937"/>
+<text x="348" y="162" font-size="14" fill="#1f2937" text-anchor="start">A</text>
+<line x1="340" y1="170" x2="260" y2="70" stroke="#dc2626" stroke-width="2.2"/><polygon points="260.0,70.0 268.9,74.6 262.5,79.7" fill="#dc2626"/>
+<text x="225" y="65" font-size="13" fill="#dc2626" font-style="italic" text-anchor="start">T_AB</text>
+<line x1="340" y1="170" x2="240" y2="170" stroke="#dc2626" stroke-width="2.2"/><polygon points="240.0,170.0 249.1,165.9 249.1,174.1" fill="#dc2626"/>
+<text x="245" y="158" font-size="13" fill="#dc2626" font-style="italic" text-anchor="start">T_AC</text>
+<line x1="340" y1="170" x2="340" y2="270" stroke="#dc2626" stroke-width="2.2"/><polygon points="340.0,270.0 335.9,260.9 344.1,260.9" fill="#dc2626"/>
+<text x="348" y="268" font-size="13" fill="#dc2626" font-style="italic" text-anchor="start">mg</text>
+<path d="M 275.0 170.0 A 65 65 0 0 0 307.5 113.7" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<text x="260" y="115" font-size="13" fill="#2563eb" font-style="italic" text-anchor="start">θ</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-23</text>
+</svg>

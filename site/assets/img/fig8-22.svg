@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="360" fill="#fff"/>
+<line x1="80" y1="50" x2="600" y2="50" stroke="#4b5563" stroke-width="2"/>
+<rect x="120" y="80" width="400" height="120" fill="none" stroke="#4b5563" stroke-width="2.5"/>
+<text x="300" y="120" font-size="14" fill="#6b7280" text-anchor="start">小车</text>
+<circle cx="350" cy="200" r="6" fill="#1f2937"/>
+<text x="358" y="205" font-size="14" fill="#1f2937" text-anchor="start">A</text>
+<line x1="250" y1="50" x2="350" y2="200" stroke="#dc2626" stroke-width="2.2"/>
+<text x="225" y="45" font-size="13" fill="#1f2937" text-anchor="start">B</text>
+<line x1="120" y1="200" x2="350" y2="200" stroke="#dc2626" stroke-width="2.2"/>
+<text x="105" y="195" font-size="13" fill="#1f2937" text-anchor="start">C</text>
+<line x1="350" y1="200" x2="350" y2="270" stroke="#dc2626" stroke-width="2.2"/><polygon points="350.0,270.0 345.9,260.9 354.1,260.9" fill="#dc2626"/>
+<text x="358" y="268" font-size="13" fill="#dc2626" font-style="italic" text-anchor="start">mg</text>
+<line x1="500" y1="140" x2="560" y2="140" stroke="#2563eb" stroke-width="2"/><polygon points="560.0,140.0 550.9,144.1 550.9,135.9" fill="#2563eb"/>
+<text x="565" y="145" font-size="13" fill="#2563eb" font-style="italic" text-anchor="start">a</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-22</text>
+</svg>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>二、重力的等效 | 第十章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="重力的等效：超重失重、斜面单摆、带电小球在复合场中的等效重力场，配合四道例题。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十章 等效法解题技巧</a><span class="sep">/</span>
+      二、重力的等效
+    </nav>
+
+    <article>
+      <h1>二、重力的等效</h1>
+          <p>在力学中，有时可以把重力与其他力的合力等效为一个新的“重力”，从而使问题简化。这种重力的等效方法在单摆、圆周运动以及带电粒子在复合场中的运动等问题中有着广泛的应用。</p>
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>升降机中的单摆周期</h3>
+                  <p class="problem-statement">
+          在升降机里挂着一个单摆，其周期为 \( T_0 \)，当升降机以加速度 \( a \) 匀加速上升的过程中，单摆周期为 \( T \)，试比较 \( T \) 与 \( T_0 \) 的关系。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-7.svg" alt="例1 升降机中的单摆">
+          <figcaption>图 10-7　升降机加速上升时单摆受力分析</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>单摆在摆动过程中，受重力 \( G \) 和绳的张力 \( F \) 的作用。当升降机匀加速上升时，单摆一方面绕悬点做振动，一方面沿竖直方向做匀加速直线运动。</p>
+          <p>先用力的等效方法，将 \( F \) 分解成 \( F_1 \)、\( F_2 \)、\( F_3 \) 三个力，如图 10-7 所示。</p>
+          <p>在竖直方向上，\( F_3 \) 与 \( G \) 的合力产生向上的加速度 \( a \)；切线方向的 \( F_1 \) 使单摆返回“平衡位置”，产生切向加速度；\( F_2 \) 沿摆线方向产生做圆周运动所需的向心加速度。</p>
+          <p>因为 \( F_3 - G = ma \)，所以</p>
+          <div class="formula">\\[ F_3 = ma + mg \]</div>
+          <p>又因为 \( F_1 = F\sin\theta \)，所以</p>
+          <div class="formula">\\[ F_1 = F_3\sin\theta = m(a+g)\sin\theta \]</div>
+          <p>当 \( \theta \) 很小时，\( \sin\theta \approx \dfrac{x}{l} \)，有</p>
+          <div class="formula">\\[ F_1 = m(a+g)\frac{x}{l} \]</div>
+          <p>故单摆在加速上升的升降机中摆动时所受回复力与位移成正比，有</p>
+          <div class="formula">\\[ F_1 = m(a+g)\frac{x}{l} \]</div>
+          <p>即单摆在升降机中摆动的周期为</p>
+          <div class="formula">\\[ T = 2\pi\sqrt{\frac{l}{g+a}} \]</div>
+          <p>其中 \( g = g + a \) 为等效重力加速度。</p>
+          <p>可见，在升降机加速上升（或加速下降）时，可以等效于重力发生变化来应用单摆的周期公式求其周期。</p>
+          <p>用这种重力的等效法可知：</p>
+          <p>（1）物体的超重、失重也是等效的概念。</p>
+          <p>（2）这种等效的重力的方法，可以使比较复杂的问题简化。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          升降机加速上升时，\( T = 2\pi\sqrt{\dfrac{l}{g+a}} &lt; T_0 \)，即周期变小。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>光滑斜面上的单摆周期</h3>
+                  <p class="problem-statement">
+          摆长为 \( l \) 的单摆，在竖直平面内以很小的摆角振动时，振动的周期为 \( T_0 = 2\pi\sqrt{\dfrac{l}{g}} \)。如果将此单摆固定在倾角为 \( \theta \) 的光滑斜面上，则单摆的振动周期为多少？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-8.svg" alt="例2 斜面上的单摆">
+          <figcaption>图 10-8　固定在光滑斜面上的单摆</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>单摆的摆球在斜面上振动时，共受三个力作用，即重力 \( mg \)、斜面对球的支持力 \( N \) 和线的张力 \( F \)，如图 10-8 所示。</p>
+          <p>重力 \( mg \) 可分解为垂直于斜面的分力 \( mg\cos\theta \)，沿斜面向下的分力 \( mg\sin\theta \)。其中 \( N \) 与 \( mg\cos\theta \) 是一对平衡力，对单摆的振动无影响。而线的张力 \( F \) 和 \( mg\sin\theta \) 在同一平面内的合力提供振动的回复力。</p>
+          <p>因为单摆的周期公式可写为</p>
+          <div class="formula">\\[ T = 2\pi\sqrt{\frac{l}{g'}} \]</div>
+          <p>其中 \( g' \) 为等效重力加速度。当单摆由张力 \( F \) 与重力 \( mg \) 提供回复力时，\( g' = g \)。当单摆由张力 \( F \) 和等效重力 \( mg\sin\theta \) 提供回复力时，其等效重力加速度数值为</p>
+          <div class="formula">\\[ g' = g\sin\theta \]</div>
+          <p>故此单摆在倾角为 \( \theta \) 的光滑斜面上振动时，其周期为</p>
+          <div class="formula">\\[ T = 2\pi\sqrt{\frac{l}{g\sin\theta}} \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          周期为 \( T = 2\pi\sqrt{\dfrac{l}{g\sin\theta}} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>匀强电场中的带电小球</h3>
+                  <p class="problem-statement">
+          如图 10-9 所示，一条长为 \( l \) 的细线上端固定，下端拴一质量为 \( m \) 的带电小球，将它置于匀强电场中，电场强度大小为 \( E \)，方向是水平的。已知当细线偏离竖直位置的偏角为 \( \alpha \) 时，小球处于平衡。求：<br>
+          （1）小球带何种电荷？求出所带的电量。<br>
+          （2）如果使细线的偏角由 \( \alpha \) 增大到 \( \theta \)，然后将小球由静止释放，则 \( \theta \) 应为多大，才能使在细线到达竖直位置时小球速度刚好为零？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-9.svg" alt="例3 电场中的带电小球">
+          <figcaption>图 10-9　匀强电场中的带电小球</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span><b>（1）</b>小球受重力 \( mg \)、电场力 \( F \) 与细线的拉力 \( T \) 三个力作用。当偏角为 \( \alpha \) 时，小球平衡，则重力与电场力的合力跟细线的拉力等值反向，由平衡条件，有</p>
+          <div class="formula">\\[ Eq = mg\tan\alpha \]</div>
+          <p>小球带电量为</p>
+          <div class="formula">\\[ q = \frac{mg\tan\alpha}{E} \]</div>
+          <p>且小球带负电。</p>
+          <p><b>（2）</b>本问常规的解法是应用能量守恒定律或用动能定理。但若把电场等效为重力场，则等效合重力场的方向为 \( OO' \) 的连线方向，如图 10-10 所示，则求解更为新颖、简洁。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-10.svg" alt="例3 等效重力场方向">
+          <figcaption>图 10-10　等效合重力场方向 \( OO' \)</figcaption>
+        </figure>
+          <p>小球在偏角为 \( \theta \) 的 \( A \) 点由静止释放后，围绕着 \( OO' \) 的连线在 \( AB \) 范围内振动，根据课本中单摆振动的典型模式，立即可得 \( OO' \) 是 \( \theta \) 角的平分线，如图 10-10 所示，所以 \( \theta = 2\alpha \)。</p>
+          <p><b>讨论：</b>因为 \( \tan\alpha = \dfrac{qE}{mg} \)，故 \( \alpha \) 的大小随着小球带电量的增加而增大，取值范围为 \( 0 &lt; \alpha &lt; 90^\circ \)。</p>
+          <p>（i）当 \( \alpha = 0 \) 时，\( \theta = 0 \)，小球在 \( BB' \) 弧上任一点释放，小球沿圆弧运动，如图 10-11 所示。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-11.svg" alt="例3 情形(i)">
+          <figcaption>图 10-11　\( \alpha = 0 \) 的情形</figcaption>
+        </figure>
+          <p>（ii）当 \( \alpha &lt; 45^\circ \) 时，小球做简谐振动，故有 \( \theta = 2\alpha \)。设等效重力加速度为</p>
+          <div class="formula">\\[ g' = \frac{\sqrt{(mg)^2 + (qE)^2}}{m} = \sqrt{g^2 + \left(\frac{qE}{m}\right)^2} \]</div>
+          <p>故单摆的振动周期为</p>
+          <div class="formula">\\[ T = 2\pi\sqrt{\frac{l}{g'}} = 2\pi\sqrt{\frac{l}{\sqrt{g^2 + (qE/m)^2}}} \]</div>
+          <p>（iii）当 \( \alpha > 45^\circ \) 时，等效重力场方向在 \( OC \) 连线上，所以小球在 \( CC' \) 弧上任一点释放，小球沿圆弧运动，且 \( \theta = 2\alpha \)，如图 10-12 所示。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-12.svg" alt="例3 情形(iii)">
+          <figcaption>图 10-12　\( \alpha > 45^\circ \) 的情形</figcaption>
+        </figure>
+          <p>（iv）当小球电量再增加一些，\( \alpha \) 增大到接近于 \( 90^\circ \) 时，等效重力场的方向为 \( OD \) 连线方向，小球在 \( DD' \) 弧上任一点释放，球仍然沿圆弧运动，且 \( \theta = 2\alpha \)，如图 10-13 所示。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-13.svg" alt="例3 情形(iv)">
+          <figcaption>图 10-13　\( \alpha \to 90^\circ \) 的情形</figcaption>
+        </figure>
+          <p>由以上讨论可知：在 \( 0 &lt; \alpha &lt; 90^\circ \) 范围内，\( \theta = 2\alpha \) 便成立。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          （1）小球带负电，\( q = \dfrac{mg\tan\alpha}{E} \)。（2）\( \theta = 2\alpha \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>复合场中圆周运动的临界速度</h3>
+                  <p class="problem-statement">
+          如图 10-14 所示，在竖直平面内有一场强为 \( E = 10^5\,\mathrm{N/C} \) 的水平匀强电场，一质量为 \( m = 0.04\,\mathrm{kg} \)、带电量为 \( q = 3 \times 10^{-6}\,\mathrm{C} \) 的小球，用长 \( l = 0.4\,\mathrm{m} \) 的细绳拴住悬于电场中 \( O \) 点。当小球平衡时，问在平衡位置以多大的线速度释放小球，刚能使之在电场中做竖直平面内的圆周运动？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-14.svg" alt="例4 复合场圆周运动">
+          <figcaption>图 10-14　复合场中的圆周运动</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>小球受重力 \( mg \)、电场力 \( F \)、线的拉力 \( T \) 三个力作用。若将电场等效为重力场，则小球在等效合重力场中所受重力为 \( mg' \)，如图 10-14 所示。故有</p>
+          <div class="formula">\\[ mg' = \sqrt{(mg)^2 + (qE)^2} \]</div>
+          <div class="formula">\\[ = \sqrt{(0.04 \times 10)^2 + (3 \times 10^{-6} \times 10^5)^2} = 0.5\,\mathrm{N} \]</div>
+          <p>所以 \( g' = 12.5\,\mathrm{N/kg} \)。</p>
+          <p>带电小球在场中 \( A \) 点处于平衡状态，此时线的张力 \( T \) 与等效重力 \( mg' \) 相平衡。设小球在 \( A \) 点以速度 \( v_A \) 被释放，绕 \( O \) 点在竖直平面内做圆周运动。若刚能经过 \( AO \) 的延长线的 \( B \) 点，此时线的拉力为零，小球只受等效重力 \( mg' \) 的作用，此力将完全用来产生向心加速度，故小球在 \( B \) 点的速度 \( v_B \) 应满足</p>
+          <div class="formula">\\[ mg' = m\frac{v_B^2}{l} \]</div>
+          <p>所以 \( v_B^2 = g'l \)。又因为小球在运动过程中，线的拉力 \( T \) 不做功，而只有等效重力 \( mg' \) 做功，由动能定理可知</p>
+          <div class="formula">\\[ mg' \cdot 2l = \frac{1}{2}mv_A^2 - \frac{1}{2}mv_B^2 \]</div>
+          <p>将 \( v_B^2 = g'l \) 代入，得</p>
+          <div class="formula">\\[ v_A^2 = 5g'l = 5 \times 12.5 \times 0.4 = 25 \]</div>
+          <p>即 \( v_A = 5\,\mathrm{m/s} \)。</p>
+          <p>由以上两例来看，在处理带电粒子在电场中运动的问题时，可以把匀强电场和重力场等效为一个新的重力场。这样一来，所要求的问题就变得十分简便。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          应在平衡位置以 \( 5\,\mathrm{m/s} \) 的线速度释放小球。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s10-1.html">
+        <span class="dir-label">上一节</span>
+        一、模型的等效
+      </a>
+      <a class="next" href="s10-3.html">
+        <span class="dir-label">下一节</span>
+        三、等效质量
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

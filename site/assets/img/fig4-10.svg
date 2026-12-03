@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图4-10 动量矢量图 -->
+  <line x1="250" y1="80" x2="250.0" y2="224.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="250,230 256.0,238.0 244.0,238.0" fill="#dc2626"/>
+  <text x="210" y="165" font-size="15" fill="#dc2626" text-anchor="middle" font-style="italic">mv₀</text>
+  <line x1="250" y1="80" x2="444.0" y2="80.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="450,80 458.0,74.0 458.0,86.0" fill="#dc2626"/>
+  <text x="350" y="68" font-size="15" fill="#dc2626" text-anchor="middle" font-style="italic">mv</text>
+  <line x1="250" y1="230" x2="445.2" y2="83.6" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="450,80 452.8,70.4 460.0,80.0" fill="#2563eb"/>
+  <text x="370" y="175" font-size="15" fill="#2563eb" text-anchor="middle" font-style="italic">Δp</text>
+  <path d="M 268 80 L 268 98 L 250 98" fill="none" stroke="#6b7280" stroke-width="1.2"/>
+  <path d="M 415.0 80.0 A 35 35 0 0 0 421.3 100.1" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="435" y="115" font-size="14" fill="#2563eb" text-anchor="middle" font-style="italic">θ</text>
+  <text x="310" y="280" font-size="14" fill="#6b7280" text-anchor="middle">图 4-10</text>
+</svg>

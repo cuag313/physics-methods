@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-7 pendulum in elevator -->
+  <rect x="80" y="40" width="280" height="260" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <line x1="360" y1="170" x2="360.0" y2="106.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="360,100 354.0,92.0 366.0,92.0" fill="#dc2626"/>
+  <text x="368" y="130" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">a</text>
+  <line x1="220" y1="40" x2="220" y2="190" stroke="#2563eb" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <line x1="220" y1="40" x2="266.3525491562421" y2="182.65847744427302" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="266.3525491562421" cy="182.65847744427302" r="16" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/>
+  <text x="288.3525491562421" y="182.65847744427302" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">m</text>
+  <line x1="266.3525491562421" y1="182.65847744427302" x2="266.4" y2="246.7" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="266.3525491562421,252.65847744427302 272.3,260.7 260.4,260.7" fill="#dc2626"/>
+  <text x="274.3525491562421" y="247.65847744427302" font-size="13" fill="#dc2626" text-anchor="start">G</text>
+  <line x1="266.3525491562421" y1="182.65847744427302" x2="231.1" y2="74.2" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="229.27050983124843,68.53169548885461 221.1,62.8 232.5,59.1" fill="#dc2626"/>
+  <text x="230.3525491562421" y="142.65847744427302" font-size="13" fill="#dc2626" text-anchor="start">F</text>
+  <circle cx="220" cy="40" r="4" fill="#1f2937"/>
+  <text x="202" y="42" font-size="13" fill="#1f2937" text-anchor="start">O</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <circle cx="340" cy="180" r="100" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="280" y1="120" x2="400" y2="240" stroke="#1f2937" stroke-width="3"/>
+  <line x1="400" y1="120" x2="280" y2="240" stroke="#1f2937" stroke-width="3"/>
+  <text x="265" y="115" font-size="13" fill="#1f2937" font-style="italic">a</text>
+  <text x="408" y="115" font-size="13" fill="#1f2937" font-style="italic">b</text>
+  <text x="265" y="258" font-size="13" fill="#1f2937" font-style="italic">d</text>
+  <text x="408" y="258" font-size="13" fill="#1f2937" font-style="italic">c</text>
+  <text x="310" y="340" font-size="14" fill="#6b7280">图 5-67</text>
+</svg>

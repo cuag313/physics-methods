@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图1-18 例4：三力共点于 C，N_A ⊥ N_B -->
+  <!-- 拱轴线：半圆弧 A(200,270)→C(340,130)→B(480,270) -->
+  <path d="M 200 270 A 140 140 0 0 1 480 270" fill="none" stroke="#1f2937" stroke-width="5"/>
+  <!-- 铰 A、B、C -->
+  <circle cx="200" cy="270" r="5.5" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="172" y="268" font-size="15" fill="#1f2937" font-style="italic">A</text>
+  <circle cx="480" cy="270" r="5.5" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="492" y="268" font-size="15" fill="#1f2937" font-style="italic">B</text>
+  <circle cx="340" cy="130" r="5.5" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="348" y="118" font-size="15" fill="#1f2937" font-style="italic">C</text>
+  <!-- 虚线弦 AC、CB、AB -->
+  <line x1="200" y1="270" x2="340" y2="130" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <line x1="340" y1="130" x2="480" y2="270" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <line x1="200" y1="270" x2="480" y2="270" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <!-- C 处三力共点：N_A 沿 CA 向左下、N_B 沿 CB 延长线向左上、F 水平向右 -->
+  <line x1="340" y1="130" x2="283" y2="187" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="273,197 291,189 281,177" fill="#dc2626"/>
+  <text x="238" y="188" font-size="15" fill="#dc2626" font-style="italic">N</text>
+  <text x="253" y="192" font-size="11" fill="#dc2626" font-style="italic">A</text>
+  <line x1="340" y1="130" x2="283" y2="73" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="273,63 273,81 289,73" fill="#dc2626"/>
+  <text x="238" y="62" font-size="15" fill="#dc2626" font-style="italic">N</text>
+  <text x="253" y="66" font-size="11" fill="#dc2626" font-style="italic">B</text>
+  <line x1="340" y1="130" x2="425" y2="130" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="435,130 419,122 419,138" fill="#dc2626"/>
+  <text x="400" y="118" font-size="15" fill="#dc2626" font-style="italic">F</text>
+  <!-- C 处直角标记（N_A ⊥ N_B） -->
+  <path d="M 327 143 L 300 130 L 327 117" fill="none" stroke="#6b7280" stroke-width="1.3"/>
+  <!-- B 处 45° 角 -->
+  <path d="M 438 270 A 42 42 0 0 1 450 240" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="404" y="248" font-size="13" fill="#2563eb">45°</text>
+  <text x="310" y="360" font-size="14" fill="#6b7280">图 1-18</text>
+</svg>

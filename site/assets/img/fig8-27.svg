@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="340" fill="#fff"/>
+<circle cx="340" cy="170" r="5" fill="#1f2937"/>
+<line x1="340" y1="170" x2="260" y2="60" stroke="#dc2626" stroke-width="2.2"/><polygon points="260.0,60.0 268.7,65.0 262.1,69.8" fill="#dc2626"/>
+<text x="230" y="55" font-size="13" fill="#dc2626" font-style="italic" text-anchor="start">T</text>
+<line x1="340" y1="170" x2="340" y2="270" stroke="#dc2626" stroke-width="2.2"/><polygon points="340.0,270.0 335.9,260.9 344.1,260.9" fill="#dc2626"/>
+<text x="348" y="268" font-size="13" fill="#dc2626" font-style="italic" text-anchor="start">mg</text>
+<text x="450" y="120" font-size="14" fill="#2563eb" text-anchor="start">N = 0</text>
+<path d="M 340.0 245.0 A 75 75 0 0 0 393.0 223.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<text x="375" y="225" font-size="12" fill="#2563eb" font-style="italic" text-anchor="start">θ</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-27</text>
+</svg>

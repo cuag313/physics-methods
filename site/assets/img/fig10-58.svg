@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-58 three masses -->
+  <line x1="280.0" y1="90.0" x2="184.73720558371176" y2="255.0" stroke="#4b5563" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="184.73720558371176" y1="255.0" x2="375.2627944162882" y2="255.00000000000006" stroke="#4b5563" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="375.2627944162882" y1="255.00000000000006" x2="280.0" y2="90.0" stroke="#4b5563" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="280.0" cy="90.0" r="14" fill="#e0e7ff" stroke="#1f2937" stroke-width="2"/>
+  <text x="280.0" y="68.0" font-size="13" fill="#1f2937" text-anchor="middle">mA</text>
+  <circle cx="184.73720558371176" cy="255.0" r="14" fill="#e0e7ff" stroke="#1f2937" stroke-width="2"/>
+  <text x="184.73720558371176" y="233.0" font-size="13" fill="#1f2937" text-anchor="middle">mB</text>
+  <circle cx="375.2627944162882" cy="255.00000000000006" r="14" fill="#e0e7ff" stroke="#1f2937" stroke-width="2"/>
+  <text x="375.2627944162882" y="233.00000000000006" font-size="13" fill="#1f2937" text-anchor="middle">mc</text>
+  <circle cx="280" cy="200" r="4" fill="#dc2626"/>
+  <text x="288" y="205" font-size="13" fill="#dc2626" text-anchor="start">O</text>
+  <text x="220" y="145" font-size="12" fill="#1f2937" text-anchor="start">a</text>
+  <line x1="184.73720558371176" y1="255.0" x2="375.2627944162882" y2="255.00000000000006" stroke="#2563eb" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

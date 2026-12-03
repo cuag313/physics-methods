@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <polyline points="236.41479238361052,207.56661298173833 333.5390275980925,155.92474107529034 363.5852076163895,212.43338701826167 266.4609724019075,264.07525892470966 236.41479238361052,207.56661298173833" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <line x1="110" y1="310" x2="500" y2="110" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <line x1="236.41479238361052" y1="207.56661298173833" x2="202.2" y2="188.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="194.4,183.6 200.4,191.3 204.1,184.7" fill="#dc2626"/>
+  <text x="174.41479238361052" y="177.56661298173833" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">N</text>
+  <line x1="357.9515488629588" y1="201.83801590395456" x2="419.0" y2="201.8" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="428.0,201.8 419.0,198.1 419.0,205.6" fill="#dc2626"/>
+  <text x="433.9515488629588" y="206.83801590395456" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">F</text>
+  <line x1="300" y1="210" x2="300.0" y2="279.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="300.0,288.0 303.8,279.0 296.2,279.0" fill="#dc2626"/>
+  <text x="308" y="300" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">mg</text>
+  <line x1="358.8904919885306" y1="203.6039110896724" x2="412.8" y2="175.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="420.7,170.7 411.0,171.6 414.5,178.3" fill="#dc2626"/>
+  <text x="430.6332291409551" y="174.51818149803023" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">f</text>
+  <line x1="291.83801590395456" y1="152.04845113704118" x2="242.4" y2="178.3" stroke="#2563eb" stroke-width="2.2"/>
+  <polygon points="234.4,182.6 244.2,181.7 240.6,175.0" fill="#2563eb"/>
+  <text x="220.64856281921982" y="142.27781538345184" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">a</text>
+  <line x1="300" y1="210" x2="395" y2="210" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M 333.6 192.2 A 38 38 0 0 0 338.0 210.0" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="344" y="204" font-size="14" fill="#2563eb" text-anchor="start" font-style="italic">α</text>
+  <text x="320" y="372" font-size="14" fill="#6b7280" text-anchor="middle">图 11-6</text>
+</svg>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一、运用极限思维法提高解题效率 | 第七章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="运用极限思维法提高解题效率：与常规解法对比，将物理量外推到极限值快速求解。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第七章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第七章 极限思维法及其在解题中的应用</a><span class="sep">/</span>
+      一、运用极限思维法提高解题效率
+    </nav>
+
+    <article>
+      <h1>一、运用极限思维法提高解题效率</h1>
+
+      <p>运用极限思维法来求解某些物理问题时，与常规解法相比较，往往可以大大地缩短解题时间，提高解题效率。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>AC 绳张力与 AB 杆压力的变化</h3>
+        <p class="problem-statement">
+          如图 7-1 所示装置处于平衡。现在如果把 \( AC \) 换成一条比较长的绳子，使 \( C \) 移到 \( C' \)，\( AB \) 杆保持竖直，这个装置仍能平衡。那么，\( AC \) 绳所受张力 \( T \) 和 \( AB \) 杆所受压力 \( N \) 与原来相比较有（　）。
+        </p>
+        <p class="problem-statement">
+          A. \( T \) 增大、\( N \) 减小<br>
+          B. \( T \)、\( N \) 均增大<br>
+          C. \( T \) 减小、\( N \) 增大<br>
+          D. \( T \)、\( N \) 均减小
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig7-1.svg" alt="例1 装置平衡">
+          <figcaption>图 7-1　装置处于平衡，\( AC \) 换长绳后 \( C \) 移到 \( C' \)</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span><b>常规解法</b>设 \( AC \) 绳与水平方向的夹角为 \( \theta \)，现以 \( A \) 点为研究对象，受到 \( AB \) 杆的支持力 \( N' \) 和 \( AC \) 绳的拉力 \( T' \) 以及 \( AD \) 绳的拉力（大小等于 \( G \)）三个力作用而处于平衡状态。根据共点力的平衡条件，可建立如下方程。</p>
+          <p>水平方向</p>
+          <div class="formula">\[ G - T'\cos\theta = 0 \]</div>
+          <p>竖直方向</p>
+          <div class="formula">\[ N' - T'\sin\theta = 0 \]</div>
+          <p>由牛顿第三定律知 \( T' = T \)，\( N' = N \)。</p>
+          <p>联立解得 \( T \)、\( N \) 的大小分别为</p>
+          <div class="formula">\[ T = \frac{G}{\cos\theta}, \qquad N = G\tan\theta \]</div>
+          <p>由以上两式可知：当 \( \theta \) 减小时，\( T \) 减小，\( N \) 也减小，所以答案应为 D。</p>
+          <p><b>极限思维法</b>当 \( \theta = 0° \) 时，\( N = 0 \)，\( T = G \)；当 \( \theta = 90° \) 时，\( N \) 很大，\( T \) 也很大。故当 \( \theta \) 减小时，\( T \)、\( N \) 均减小。所以答案应为 D。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>D
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>可变电阻增大时电路中电压与电流的变化</h3>
+        <p class="problem-statement">
+          在如图 7-2 所示的电路中，当可变电阻 \( R \) 的值增大时，有（　）。
+        </p>
+        <p class="problem-statement">
+          A. \( A \)、\( B \) 两点间电压 \( U \) 增大<br>
+          B. \( A \)、\( B \) 两点间电压 \( U \) 减小<br>
+          C. 通过 \( R_1 \) 的电流 \( I \) 增大<br>
+          D. 通过 \( R \) 的电流 \( I \) 减小<br>
+          E. 通过 \( R \) 的电流 \( I \) 不变
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig7-2.svg" alt="例2 电路图">
+          <figcaption>图 7-2　可变电阻 \( R \) 与 \( R_1 \) 并联后与 \( R_2 \) 串联</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span><b>常规解法</b>由于 \( R \) 的增大而使 \( AB \) 间总电阻 \( R_{AB} \) 增大，\( R_{AB} \) 与电路中其他部分串联，因而 \( U_{AB} \) 随 \( R \) 的增大而增大，故答案 A 是正确的。又由于 \( R_{AB} \) 的增大，使整个电路总电流减小，但 \( U_{AB} \) 的增大导致流过 \( R_1 \) 的电流增大，因此 \( R \) 中的电流减小，故答案 D 是正确的。也有些同学用全电路欧姆定律去进行数学推算，结果费时费力，事倍功半。如果应用极限思维法，就能化难为易。</p>
+          <p><b>极限思维法</b>依题意 \( R \) 的值增大，从 \( R \) 变大的连续性原理出发，将 \( R \) 的值外推到理想的极限值——无穷大。那么此时 \( AB \) 间的总电阻有最大值，根据分压原理可知 \( U_{AB} \) 有最大值，而 \( R \) 无穷大时，其中电流为零。于是可以迅速、准确地选出 A、D 为正确答案。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>A、D
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>可变电阻减小时灯泡亮暗变化</h3>
+        <p class="problem-statement">
+          在图 7-3 所示电路中，当可变电阻 \( R \) 的值减小时，灯泡 \( A \) 是变亮还是变暗？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig7-3.svg" alt="例3 电路图">
+          <figcaption>图 7-3　可变电阻 \( R \) 与灯泡 \( A \) 并联</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span><b>常规解法</b>根据全电路欧姆定律以及串、并联规律，可列出方程如下</p>
+          <div class="formula">\[ I = \frac{E}{R_{\text{总}}} \]</div>
+          <div class="formula">\[ R_{\text{总}} = R_1 + R_{\text{并}} \]</div>
+          <div class="formula">\[ R_{\text{并}} = \left(\frac{1}{R_2} + \frac{1}{R}\right)^{-1} \]</div>
+          <p>联立解得：</p>
+          <div class="formula">\[ I = \frac{E}{R_1 + \left(\dfrac{1}{R_2} + \dfrac{1}{R}\right)^{-1}} \]</div>
+          <p>根据电流的热效应可知，灯泡 \( A \) 的亮暗取决于流过其中的电流的大小。所以当 \( R \) 减小时，\( I \) 增大，\( A \) 灯变亮。</p>
+          <p><b>极限思维法</b>当 \( R \to \infty \) 时，\( R_{\text{总}} \) 有最大值，总电流 \( I \) 有最小值。当 \( R \to 0 \) 时，\( R_{\text{总}} = R_1 \)，总电流 \( I \) 有最大值。故当 \( R \) 减小时，\( I \) 增大，\( A \) 灯变亮。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>当 \( R \) 减小时，灯泡 \( A \) 变亮。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="index.html">
+        <span class="dir-label">上一页</span>
+        第七章目录
+      </a>
+      <a class="next" href="s7-2.html">
+        <span class="dir-label">下一节</span>
+        二、运用极限思维法探求解题途径
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

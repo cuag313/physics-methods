@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="380" fill="#fff"/>
+<line x1="80" y1="30" x2="80" y2="350" stroke="#4b5563" stroke-width="3"/>
+<line x1="80" y1="30" x2="66" y2="50" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="63" x2="66" y2="83" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="96" x2="66" y2="116" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="129" x2="66" y2="149" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="162" x2="66" y2="182" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="195" x2="66" y2="215" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="228" x2="66" y2="248" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="261" x2="66" y2="281" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="294" x2="66" y2="314" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="327" x2="66" y2="347" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="240" x2="480" y2="240" stroke="#1f2937" stroke-width="5"/>
+<text x="75" y="228" font-size="15" fill="#1f2937" text-anchor="start">A</text>
+<text x="488" y="228" font-size="15" fill="#1f2937" text-anchor="start">B</text>
+<line x1="480" y1="240" x2="80" y2="80" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="80" cy="80" r="3" fill="#1f2937"/>
+<text x="58" y="80" font-size="14" fill="#1f2937" text-anchor="start">C</text>
+<path d="M 410.0 240.0 A 70 70 0 0 0 416.6 269.6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<text x="395" y="205" font-size="14" fill="#2563eb" font-style="italic" text-anchor="start">θ</text>
+<line x1="280" y1="240" x2="280" y2="305" stroke="#dc2626" stroke-width="2.5"/><polygon points="280.0,305.0 275.9,295.9 284.1,295.9" fill="#dc2626"/>
+<text x="288" y="300" font-size="14" fill="#dc2626" font-style="italic" text-anchor="start">G₀</text>
+<circle cx="280" cy="120" r="4" fill="#2563eb"/>
+<text x="288" y="115" font-size="14" fill="#2563eb" text-anchor="start">D</text>
+<line x1="280" y1="240" x2="280" y2="120" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="480" y1="240" x2="280" y2="120" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="80" y1="240" x2="280" y2="120" stroke="#2563eb" stroke-width="2.5"/><polygon points="280.0,120.0 274.3,128.2 270.1,121.2" fill="#2563eb"/>
+<text x="130" y="165" font-size="13" fill="#2563eb" font-style="italic" text-anchor="start">F_A</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-9</text>
+</svg>

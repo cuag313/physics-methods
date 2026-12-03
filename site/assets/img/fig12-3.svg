@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="60" y1="280" x2="580" y2="280" stroke="#6b7280" stroke-width="1.6"/>
+  <line x1="60.0" y1="280.0" x2="55.6" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="97.14285714285714" y1="280.0" x2="92.74285714285713" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="134.28571428571428" y1="280.0" x2="129.88571428571427" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="171.42857142857144" y1="280.0" x2="167.02857142857144" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="208.57142857142858" y1="280.0" x2="204.17142857142858" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="245.71428571428572" y1="280.0" x2="241.31428571428572" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="282.8571428571429" y1="280.0" x2="278.4571428571429" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="320.0" y1="280.0" x2="315.6" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="357.14285714285717" y1="280.0" x2="352.7428571428572" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="394.28571428571433" y1="280.0" x2="389.88571428571436" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="431.42857142857144" y1="280.0" x2="427.02857142857147" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="468.5714285714286" y1="280.0" x2="464.17142857142863" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="505.7142857142858" y1="280.0" x2="501.3142857142858" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="542.8571428571429" y1="280.0" x2="538.4571428571429" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="580.0" y1="280.0" x2="575.6" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="140" y1="280" x2="321.8653347947321" y2="175.0" stroke="#1f2937" stroke-width="2"/>
+  <path d="M 283.4 136.6 A 105 105 0 0 1 283.4 136.6" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <path d="M 140.0 175.0 A 105 105 0 0 0 321.9 280.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <line x1="500" y1="280" x2="318.1346652052679" y2="175.0" stroke="#1f2937" stroke-width="2"/>
+  <path d="M 500.0 175.0 A 105 105 0 0 0 318.1 280.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="132" y="298" font-size="15" fill="#1f2937" text-anchor="middle">A</text>
+  <text x="508" y="298" font-size="15" fill="#1f2937" text-anchor="middle">B</text>
+  <path d="M 171.2 262.0 A 36 36 0 0 0 176.0 280.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="186" y="268" font-size="13" fill="#2563eb" text-anchor="start">α=30°</text>
+  <circle cx="320.0" cy="227.5" r="3" fill="#6b7280"/>
+  <text x="326.0" y="221.5" font-size="13" fill="#6b7280" text-anchor="start">O</text>
+</svg>

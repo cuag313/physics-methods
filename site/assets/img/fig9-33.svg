@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图9-33 第3题 F-t 图象 -->
+  <line x1="100" y1="300" x2="480" y2="300" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="488,300 478,295 478,305" fill="#1f2937"/>
+  <line x1="100" y1="300" x2="100" y2="80" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="100,72 95,82 105,82" fill="#1f2937"/>
+  <text x="494" y="305" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">t</text>
+  <text x="86" y="68" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">F</text>
+  <line x1="100" y1="300" x2="400" y2="120" stroke="#1f2937" stroke-width="2.3"/>
+  <circle cx="400" cy="120" r="4" fill="#dc2626"/>
+  <text x="408" y="120" font-size="13" fill="#1f2937" text-anchor="start"></text>
+  <line x1="400" y1="120" x2="400" y2="300" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="100" y1="120" x2="400" y2="120" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="400" y="320" font-size="13" fill="#6b7280" text-anchor="middle" font-style="italic">t₀</text>
+  <text x="70" y="120" font-size="13" fill="#6b7280" text-anchor="end" font-style="italic">F₀</text>
+  <text x="78" y="305" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <text x="320" y="375" font-size="14" fill="#6b7280" text-anchor="middle">图 9-33</text>
+</svg>

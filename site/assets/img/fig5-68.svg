@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="100" y1="340" x2="600" y2="340" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="600,340 591,344 591,336" fill="#1f2937"/>
+  <line x1="100" y1="340" x2="100" y2="60" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="100,60 104,69 96,69" fill="#1f2937"/>
+  <text x="610" y="345" font-size="13" fill="#1f2937" font-style="italic">V(升)</text>
+  <text x="65" y="55" font-size="13" fill="#1f2937" font-style="italic">p(大气压)</text>
+  <circle cx="200" cy="300" r="5" fill="#1f2937"/>
+  <text x="185" y="295" font-size="14" fill="#1f2937" font-style="italic">A</text>
+  <circle cx="500" cy="100" r="5" fill="#1f2937"/>
+  <text x="508" y="95" font-size="14" fill="#1f2937" font-style="italic">B</text>
+  <line x1="200" y1="300" x2="500" y2="100" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="310" y="378" font-size="14" fill="#6b7280">图 5-68</text>
+</svg>

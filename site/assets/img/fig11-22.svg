@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <circle cx="280" cy="190" r="120" fill="none" stroke="#1f2937" stroke-width="2.2"/>
+  <circle cx="280" cy="190" r="96" fill="none" stroke="#1f2937" stroke-width="2.2"/>
+  <circle cx="280" cy="300" r="6" fill="#fff" stroke="#1f2937" stroke-width="1.4"/>
+  <line x1="292" y1="300" x2="361.0" y2="300.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="370.0,300.0 361.0,296.2 361.0,303.8" fill="#dc2626"/>
+  <text x="378" y="306" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">v₀</text>
+  <text x="280" y="196" font-size="14" fill="#6b7280" text-anchor="middle">O</text>
+  <text x="280" y="372" font-size="14" fill="#6b7280" text-anchor="middle">图 11-22</text>
+</svg>

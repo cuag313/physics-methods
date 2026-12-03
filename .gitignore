@@ -1,0 +1,10 @@
+# source PDFs and scratch
+*.pdf
+work/
+.mimocode/
+_*.py
+*.docx
+
+# OS / editor
+Thumbs.db
+.DS_Store

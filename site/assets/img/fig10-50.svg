@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-50 semicircle R1 -->
+  <rect x="80" y="60" width="20" height="180" fill="#d1d5db" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="400" y="60" width="20" height="180" fill="#d1d5db" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="70" y="50" font-size="15" fill="#1f2937" text-anchor="middle">A</text>
+  <text x="420" y="50" font-size="15" fill="#1f2937" text-anchor="middle">B</text>
+  <path d="M 100 150 A 150 150 0 0 1 400 150" fill="#e0e7ff" stroke="#4b5563" stroke-width="2.5"/>
+  <path d="M 400 150 A 150 150 0 0 1 100 150" fill="#e0e7ff" stroke="#4b5563" stroke-width="2.5"/>
+</svg>

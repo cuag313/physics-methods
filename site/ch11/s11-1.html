@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一、矢量方向的假设 | 第十一章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="矢量方向的假设：假设力或加速度的方向为正方向，由结果正负判断实际方向，配合四道例题。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十一章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十一章 假设法解题技巧</a><span class="sep">/</span>
+      一、矢量方向的假设
+    </nav>
+
+    <article>
+      <h1>一、矢量方向的假设</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>轻杆连接小球在竖直面内做匀速圆周运动</h3>
+        <p class="problem-statement">
+          如图 11-1 所示，长为 \( l \) 的轻质杆，一端连接一个质量为 \( m \) 的小球（其半径忽略不计），杆的另一端为固定转动轴 \( O \)。若它在竖直平面内做匀速圆周运动，转动周期为 \( T=2\pi\sqrt{\dfrac{3l}{g}} \)，试求小球达到最高点时杆端对小球的作用力 \( N \)。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig11-1.svg" alt="例1 轻杆小球圆周运动">
+          <figcaption>图 11-1　轻杆 \( l \) 连接小球 \( m \) 绕 \( O \) 做圆周运动</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>当小球做圆周运动达到最高点时，杆对小球的作用力 \( N \) 可能是拉力，其方向竖直向下；也可能是支持力，其方向竖直向上。为了便于分析，需对力 \( N \) 的方向作一假设。现假设此时杆对小球的作用力 \( N \) 为拉力，即竖直向下，且规定此方向为正。此外，小球还受重力作用，根据牛顿第二定律（或向心力公式）可列出方程为</p>
+          <div class="formula">\[ N+mg=m\omega^2 l \]</div>
+          <p>所以</p>
+          <div class="formula">\[ N=m(\omega^2 l-g)=m\left[\left(\frac{2\pi}{T}\right)^2 l-g\right] \]</div>
+          <p>又因为</p>
+          <div class="formula">\[ T=2\pi\sqrt{\frac{3l}{g}} \]</div>
+          <p>所以有</p>
+          <div class="formula">\[ N=m\left(\frac{1}{3}g-g\right)=-\frac{2}{3}mg \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          杆端对小球的作用力 \( N \) 的大小为 \( \dfrac{2}{3}mg \)，其负号表明此力的方向与假设的竖直向下的正方向相反，应为竖直向上，则为支持力。若求出的作用力 \( N \) 为正值，表示假设的 \( N \) 的方向正确；若求出的 \( N \) 恰为零，则杆对小球无作用力，此时只有小球的重力提供向心力。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>滑轮连接的斜面物体与悬挂物体</h3>
+        <p class="problem-statement">
+          如图 11-2 所示，\( A \)、\( B \) 两物体通过两个滑轮连接，其质量分别为 \( M \) 和 \( m \)，光滑斜面的倾角为 \( \alpha \)，求 \( A \)、\( B \) 两物体加速度的大小和方向。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig11-2.svg" alt="例2 滑轮连接的斜面物体与悬挂物体">
+          <figcaption>图 11-2　\( A \)、\( B \) 两物体通过滑轮连接</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>因为 \( A \)、\( B \) 两物体的质量 \( M \) 和 \( m \) 的具体数据不知道，故其加速度的方向很难确定，为了便于分析，需要对加速度的方向作一假设。现假设 \( A \) 物体的加速度方向沿斜面向下，\( B \) 物体的加速度方向向上，且规定此方向为正，作 \( A \)、\( B \) 两物体的受力分析图如图 11-3 所示，由牛顿第二定律可知</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig11-3.svg" alt="例2 A、B受力分析图">
+            <figcaption>图 11-3　\( A \)、\( B \) 两物体的受力分析</figcaption>
+          </figure>
+
+          <div class="formula-row">
+            <div class="f-body">\[ Mg\sin\alpha-T_A=Ma_A \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ T_B-mg=ma_B \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>又依题意有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ T_A=2T_B \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ a_A=\frac{1}{2}a_B \]</div>
+            <div class="f-tag">④</div>
+          </div>
+          <p>解得</p>
+          <div class="formula">\[ a_A=\frac{M\sin\alpha-2m}{M+4m}\,g \]</div>
+          <div class="formula">\[ a_B=\frac{2(M\sin\alpha-2m)}{M+4m}\,g \]</div>
+          <p><b>讨论：</b></p>
+          <p>（1）当 \( M\sin\alpha>2m \) 时，\( a_A>0,\;a_B>0 \)，其方向与假设的正方向相同；</p>
+          <p>（2）当 \( M\sin\alpha=2m \) 时，\( a_A=a_B=0 \)，两物体处于平衡状态；</p>
+          <p>（3）当 \( M\sin\alpha&lt;2m \) 时，\( a_A&lt;0,\;a_B&lt;0 \)，其方向与假设的正方向相反，即 \( A \) 物体的加速度方向沿斜面向上，\( B \) 物体的加速度方向向下。</p>
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>水平力推斜面上的物体</h3>
+        <p class="problem-statement">
+          质量为 \( m \) 的物体静止地放在倾角为 \( \alpha \) 的固定斜面上，物体与斜面间的动摩擦因数为 \( \mu \)，现用一个水平力 \( F \) 推物体，如图 11-4 所示。求物体的加速度。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig11-4.svg" alt="例3 水平力推斜面上的物体">
+          <figcaption>图 11-4　水平力 \( F \) 推斜面上的物体</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>物体 \( m \) 的加速度方向不能直接确定，可假设它的加速度方向沿斜面向上，此时物体受力分析如图 11-5 所示。由牛顿第二定律可知，沿斜面方向</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig11-5.svg" alt="例3 假设加速度沿斜面向上时的受力分析">
+            <figcaption>图 11-5　假设加速度沿斜面向上时的受力分析</figcaption>
+          </figure>
+
+          <div class="formula-row">
+            <div class="f-body">\[ F\cos\alpha-mg\sin\alpha-\mu N=ma \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>在垂直于斜面方向</p>
+          <div class="formula-row">
+            <div class="f-body">\[ N=mg\cos\alpha+F\sin\alpha \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>由①、②得</p>
+          <div class="formula-row">
+            <div class="f-body">\[ a=\frac{F(\cos\alpha-\mu\sin\alpha)}{m}-g(\sin\alpha+\mu\cos\alpha) \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>当 \( \dfrac{F}{m}(\cos\alpha-\mu\sin\alpha)>g(\sin\alpha+\mu\cos\alpha) \) 时，\( a>0 \)，即物体沿斜面向上做加速度为 \( a \) 的匀加速运动。</p>
+          <p>当 \( \dfrac{F}{m}(\cos\alpha-\mu\sin\alpha)&lt;g(\sin\alpha+\mu\cos\alpha) \) 时，\( a&lt;0 \)，能否得到物体的加速度与原设方向相反，即沿斜面向下，而量值为③式的结论呢？</p>
+          <div class="formula-row">
+            <div class="f-body">\[ a'=g(\sin\alpha+\mu\cos\alpha)-\frac{F}{m}(\cos\alpha-\mu\sin\alpha) \]</div>
+            <div class="f-tag">④</div>
+          </div>
+          <p>当物体的加速度沿斜面向下时，物体受力分析如图 11-6 所示。由牛顿第二定律可得</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig11-6.svg" alt="例3 假设加速度沿斜面向下时的受力分析">
+            <figcaption>图 11-6　假设加速度沿斜面向下时的受力分析</figcaption>
+          </figure>
+
+          <div class="formula-row">
+            <div class="f-body">\[ mg\sin\alpha-F\cos\alpha-\mu N=ma \]</div>
+            <div class="f-tag">⑤</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ N=mg\cos\alpha+F\sin\alpha \]</div>
+            <div class="f-tag">⑥</div>
+          </div>
+          <p>解⑤、⑥两式得</p>
+          <div class="formula-row">
+            <div class="f-body">\[ a=g(\sin\alpha-\mu\cos\alpha)-\frac{F}{m}(\cos\alpha+\mu\sin\alpha) \]</div>
+            <div class="f-tag">⑦</div>
+          </div>
+          <p>由④、⑦两式可知，在上述两种情况下，物体 \( m \) 的加速度的量值不相等，其原因是④式中 \( a&lt;0 \) 时，\( f \) 没有方向。</p>
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>叠放物体在外力下的运动判断</h3>
+        <p class="problem-statement">
+          \( A \)、\( B \) 两物体叠放在水平桌面上，\( m_A=10\,\mathrm{kg} \)，\( m_B=20\,\mathrm{kg} \)，\( A \) 和 \( B \) 之间，\( B \) 和桌面间的动摩擦因数均为 \( 0.25 \)，用水平向右的力 \( F=90\,\mathrm{N} \) 拉 \( B \)，如图 11-7 所示，求 \( A \) 与 \( B \) 的加速度各是多少（\( g=10\,\mathrm{m/s^2} \)）？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig11-7.svg" alt="例4 叠放物体在外力下">
+          <figcaption>图 11-7　\( A \)、\( B \) 叠放，水平力 \( F \) 拉 \( B \)</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>预计 \( B \) 将沿 \( F \) 方向滑动，\( A \) 相对于 \( B \) 的运动有两种可能：一是滞后于 \( B \)，二是相对于 \( B \) 静止，但决不能超前于 \( B \)。</p>
+          <p>设 \( A \) 滞后于 \( B \)，即 \( A \) 相对于 \( B \) 向左运动，且 \( A \)、\( B \) 对水平桌面的加速度分别为 \( a_A \) 和 \( a_B \)，显然有 \( a_A&lt;a_B \)。</p>
+          <p>\( A \) 和 \( B \) 受力分析如图 11-8 所示，由牛顿第二定律可得</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig11-8.svg" alt="例4 A、B受力分析图">
+            <figcaption>图 11-8　\( A \)、\( B \) 两物体的受力分析</figcaption>
+          </figure>
+
+          <div class="formula-row">
+            <div class="f-body">\[ f_A=m_Aa_A \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ N_A=m_Ag \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ f_A=\mu N_A \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ F-f_A-f_B=m_Ba_B \]</div>
+            <div class="f-tag">④</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ N_B=N_A+m_Bg \]</div>
+            <div class="f-tag">⑤</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ f_B=\mu N_B \]</div>
+            <div class="f-tag">⑥</div>
+          </div>
+          <p>解上述方程组得</p>
+          <div class="formula">\[ a_A=2.5\,\mathrm{m/s^2},\quad a_B=-0.5\,\mathrm{m/s^2} \]</div>
+          <p>由解知：\( a_A>a_B \)，与假设矛盾。我们不能因 \( B \) 的加速度 \( a_B \) 为负而认为 \( B \) 向左加速，上述假设导致 \( A \)、\( B \) 的运动与实际相悖，故需重新假设。</p>
+          <p>现考虑第二种可能性，即 \( A \) 相对 \( B \) 静止，此时 \( A \) 与 \( B \) 间的摩擦力为静摩擦力，将 \( A \)、\( B \) 作为整体，很容易得到它们的共同加速度为</p>
+          <div class="formula">\[ a=0.5\,\mathrm{m/s^2} \]</div>
+          <p>方向水平向右。\( A \) 与 \( B \) 的静摩擦力</p>
+          <div class="formula">\[ f=m_Aa=5\,\mathrm{N} \]</div>
+          <p>取 \( \mu_s=\mu \)，则 \( A \)、\( B \) 间的最大静摩擦力为</p>
+          <div class="formula">\[ f_{\mathrm{max}}=\mu_s N_A=25\,\mathrm{N} \]</div>
+          <p>由以上计算可知，\( A \) 与 \( B \) 间的实际摩擦力 \( f=5\,\mathrm{N} \)，没有超过最大静摩擦力 \( f_{\mathrm{max}}=25\,\mathrm{N} \) 的限度，故 \( A \) 与 \( B \) 相对静止，能以共同的加速度 \( a=0.5\,\mathrm{m/s^2} \) 运动。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          \( A \) 与 \( B \) 相对静止，以共同的加速度 \( 0.5\,\mathrm{m/s^2} \) 水平向右运动。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>当用矢量方向的假设法解题时，由例 3 可知，若结果出现负值时，不能简单地得出仅表示与原方向相反、量值不变的结论；由例 4 可知，答案出现负值时，并不是在任何情况下，其正确结果的方向总与原假设方向相反。故用矢量方向的假设法解题时，若物理过程不清楚，可先假设为某种情况，当所得答案与假设值矛盾，或所得结果为负值时，一般情况下应重新假设，重新列式运算，否则就容易得出错误的结论。只有当物体所受各个力的方向不随物体的运动状态变化时，才可以不必重新假设。在合理情况下，答案中的负值才表示与原方向相反，量值不变。</p>
+      </div>
+    </article>
+
+    <nav class="page-nav">
+      <a href="index.html">
+        <span class="dir-label">上一页</span>
+        第十一章目录
+      </a>
+      <a class="next" href="s11-2.html">
+        <span class="dir-label">下一节</span>
+        二、物理过程的假设
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-42 finite equiv -->
+  <text x="30" y="130" font-size="15" fill="#1f2937" text-anchor="start">A</text>
+  <text x="500" y="130" font-size="15" fill="#1f2937" text-anchor="start">B</text>
+  <line x1="50" y1="130" x2="120" y2="130" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <line x1="120" y1="130" x2="120" y2="60" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <line x1="120" y1="130" x2="120" y2="200" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <rect x="140" y="52" width="50" height="18" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="165.0" y="46" font-size="11" fill="#1f2937" text-anchor="middle">r</text>
+  <line x1="120" y1="60" x2="250" y2="60" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <line x1="250" y1="60" x2="250" y2="130" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <rect x="140" y="192" width="50" height="18" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="165.0" y="186" font-size="11" fill="#1f2937" text-anchor="middle">r</text>
+  <line x1="120" y1="200" x2="250" y2="200" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <line x1="250" y1="200" x2="250" y2="130" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <rect x="238" y="105" width="24" height="50" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="226" y="134.0" font-size="11" fill="#1f2937" text-anchor="middle">r</text>
+  <line x1="250" y1="130" x2="350" y2="130" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <rect x="350" y="112" width="28" height="36" fill="#ddd6fe" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="364" y="135" font-size="13" fill="#1f2937" text-anchor="middle">R</text>
+  <line x1="378" y1="130" x2="480" y2="130" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+</svg>

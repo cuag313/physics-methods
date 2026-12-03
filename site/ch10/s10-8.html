@@ -1,0 +1,170 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>八、等效电源 | 第十章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="等效电源：把含源二端网络等效为一个电源，求最大功率与多电源并联的等效电动势和内阻。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十章 等效法解题技巧</a><span class="sep">/</span>
+      八、等效电源
+    </nav>
+
+    <article>
+      <h1>八、等效电源</h1>
+          <p>在电路计算中，有时可以把含有电源的复杂网络等效为一个简单的电源（等效电动势与等效内阻），从而使问题大为简化。</p>
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>滑动变阻器获得最大功率</h3>
+                  <p class="problem-statement">
+          如图 10-30 所示，当滑动变阻器 \( R_3 \) 为多大时，\( R_3 \) 中获得的功率最大？最大功率为多少？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-30.svg" alt="例1 含源电路">
+          <figcaption>图 10-30　含 \( R_1 \)、\( R_2 \) 的电源电路</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>把 \( R_3 \) 看作是外电路，而 \( R_1 \)、\( R_2 \)、\( r \) 看作是内电路，并将图 10-30 中虚线框内的电源电路变成如图 10-31 所示的简单电路。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-31.svg" alt="例1 等效电源">
+          <figcaption>图 10-31　等效为简单电路</figcaption>
+        </figure>
+          <p>其中</p>
+          <div class="formula">\\[ \varepsilon' = \frac{R_2}{R_1 + R_2 + r}\,\varepsilon \]</div>
+          <div class="formula">\\[ r' = \frac{R_2(R_1 + r)}{R_1 + R_2 + r} \]</div>
+          <p>再根据 \( R_3 \) 上获得最大功率的条件</p>
+          <div class="formula">\\[ R_3 = r' = \frac{R_2(R_1 + r)}{R_1 + R_2 + r} \]</div>
+          <p>故当 \( R_3 = r' \) 时，\( R_3 \) 上获得的功率最大，最大功率为</p>
+          <div class="formula">\\[ P_{\max} = \frac{\varepsilon'^2}{4r'} = \frac{R_2 \varepsilon^2}{4(R_1 + r)(R_1 + R_2 + r)} \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          当 \( R_3 = \dfrac{R_2(R_1+r)}{R_1+R_2+r} \) 时功率最大，最大功率为 \( \dfrac{R_2 \varepsilon^2}{4(R_1+r)(R_1+R_2+r)} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>多电源并联的等效电源</h3>
+                  <p class="problem-statement">
+          图 10-32 中的电源电动势分别为 \( \varepsilon_1 \)、\( \varepsilon_2 \)，内阻分别为 \( r_1 \)、\( r_2 \)，用图 10-33 中的电源电动势为 \( \varepsilon \)、内阻为 \( r \) 的电源来等效代替，使两电路中的电流相等而与外电路电阻 \( R \) 无关。求 \( \varepsilon \) 与 \( \varepsilon_1 \)、\( \varepsilon_2 \) 及 \( r \) 与 \( r_1 \)、\( r_2 \) 之间的关系。如果图 10-32 中的电源不只两个，而是 \( n \) 个，电动势分别为 \( \varepsilon_1 \)、\( \varepsilon_2 \)、\( \cdots \)、\( \varepsilon_n \)，内阻分别为 \( r_1 \)、\( r_2 \)、\( \cdots \)、\( r_n \)，则结果如何？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-32.svg" alt="例2 两电源并联">
+          <figcaption>图 10-32　两个电源并联</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="../assets/img/fig10-33.svg" alt="例2 等效电源">
+          <figcaption>图 10-33　等效电源</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>这是典型的电路等效变换的题目，本题中所变换的是电源部分，因此也叫等效电源变换。在图 10-32 中有方程</p>
+          <div class="formula-row">
+            <div class="f-body">\\[ \varepsilon_1 = I_1 r_1 + U \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\\[ \varepsilon_2 = I_2 r_2 + U \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\\[ I = I_1 + I_2 \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>由此方程组可得</p>
+          <div class="formula">\\[ I = \frac{\varepsilon_1 r_2 + \varepsilon_2 r_1}{r_1 r_2} - \frac{r_1 + r_2}{r_1 r_2}\,U \]</div>
+          <p>对图 10-33 中电路有</p>
+          <div class="formula">\\[ I = \frac{\varepsilon - U}{r} \]</div>
+          <p>由于本题要求的两电路中电流相等，而且与 \( R \) 无关，故有</p>
+          <div class="formula">\\[ \frac{1}{r} = \frac{1}{r_1} + \frac{1}{r_2}, \qquad \frac{\varepsilon}{r} = \frac{\varepsilon_1}{r_1} + \frac{\varepsilon_2}{r_2} \]</div>
+          <p>即</p>
+          <div class="formula">\\[ r = \frac{r_1 r_2}{r_1 + r_2}, \qquad \varepsilon = \frac{\varepsilon_1 r_2 + \varepsilon_2 r_1}{r_1 + r_2} \]</div>
+          <p>一个由电源电动势分别为 \( \varepsilon_1 \)、\( \varepsilon_2 \)、\( \cdots \)、\( \varepsilon_n \)，内阻分别为 \( r_1 \)、\( r_2 \)、\( \cdots \)、\( r_n \) 的 \( n \) 个电池并联起来的电池组，同样可以用一个电动势为 \( \varepsilon \)、内阻为 \( r \) 的电源来等效代替，且</p>
+          <div class="formula">\\[ \frac{1}{r} = \frac{1}{r_1} + \frac{1}{r_2} + \cdots + \frac{1}{r_n} \]</div>
+          <div class="formula">\\[ \frac{\varepsilon}{r} = \frac{\varepsilon_1}{r_1} + \frac{\varepsilon_2}{r_2} + \cdots + \frac{\varepsilon_n}{r_n} \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          \( r = \dfrac{r_1 r_2}{r_1 + r_2} \)，\( \varepsilon = \dfrac{\varepsilon_1 r_2 + \varepsilon_2 r_1}{r_1 + r_2} \)；\( n \) 个电源并联时有 \( \dfrac{1}{r} = \sum\dfrac{1}{r_i} \)，\( \dfrac{\varepsilon}{r} = \sum\dfrac{\varepsilon_i}{r_i} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+﻿
+    </article>
+
+    <nav class="page-nav">
+      <a href="s10-7.html">
+        <span class="dir-label">上一节</span>
+        七、等效长度
+      </a>
+      <a class="next" href="s10-9.html">
+        <span class="dir-label">下一节</span>
+        九、等效电阻
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图1-27 绳吊杆加水平拉力 -->
+  <!-- 天花板 -->
+  <line x1="120" y1="36" x2="240" y2="36" stroke="#4b5563" stroke-width="2.5"/>
+  <line x1="132" y1="36" x2="122" y2="22" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="162" y1="36" x2="152" y2="22" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="192" y1="36" x2="182" y2="22" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="222" y1="36" x2="212" y2="22" stroke="#9ca3af" stroke-width="1.1"/>
+  <!-- A 点 -->
+  <circle cx="170" cy="52" r="4" fill="#1f2937"/>
+  <text x="154" y="42" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">A</text>
+  <!-- 绳 AB -->
+  <line x1="170" y1="52" x2="270" y2="220" stroke="#4b5563" stroke-width="2"/>
+  <text x="196" y="112" font-size="14" fill="#4b5563" font-style="italic">T</text>
+  <!-- 木杆 BC -->
+  <line x1="270" y1="220" x2="500" y2="115" stroke="#1f2937" stroke-width="6"/>
+  <!-- x：B 到重心的距离 -->
+  <text x="288" y="208" font-size="14" fill="#1f2937" font-style="italic">x</text>
+  <!-- B、C 点 -->
+  <circle cx="270" cy="220" r="4" fill="#1f2937"/>
+  <text x="256" y="238" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">B</text>
+  <circle cx="500" cy="115" r="4" fill="#1f2937"/>
+  <text x="510" y="108" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">C</text>
+  <!-- 水平拉力 F -->
+  <line x1="500" y1="115" x2="585" y2="115" stroke="#dc2626" stroke-width="2.4"/>
+  <polygon points="585,115 573,119.5 573,110.5" fill="#dc2626"/>
+  <text x="598" y="112" font-size="14" fill="#dc2626" text-anchor="middle" font-style="italic">F</text>
+  <!-- 60° 角（绳 AB 与水平线） -->
+  <line x1="170" y1="52" x2="280" y2="52" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M 225 52 A 55 55 0 0 1 200.3 85.2" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="238" y="72" font-size="13" fill="#1f2937" text-anchor="middle" font-style="italic">60°</text>
+  <!-- 30° 角（木杆 BC 与水平线） -->
+  <line x1="270" y1="220" x2="390" y2="220" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M 325 220 A 55 55 0 0 1 306.3 195.3" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="318" y="198" font-size="13" fill="#1f2937" text-anchor="middle" font-style="italic">30°</text>
+  <!-- 重力 G -->
+  <line x1="347" y1="185" x2="347" y2="250" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="347,250 342,238 352,238" fill="#dc2626"/>
+  <text x="358" y="262" font-size="14" fill="#dc2626" text-anchor="middle" font-style="italic">G</text>
+  <!-- O 点（重心） -->
+  <circle cx="232" cy="150" r="3.5" fill="#1f2937"/>
+  <text x="216" y="142" font-size="13" fill="#1f2937" text-anchor="middle" font-style="italic">O</text>
+  <text x="340" y="338" font-size="14" fill="#6b7280" text-anchor="middle">图 1-27</text>
+</svg>

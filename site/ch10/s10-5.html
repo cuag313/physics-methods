@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>五、等效代换法 | 第十章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="等效代换法：用动量定理求冲量、用动能定理求功、变力做功的等效处理，配合四道例题。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十章 等效法解题技巧</a><span class="sep">/</span>
+      五、等效代换法
+    </nav>
+
+    <article>
+      <h1>五、等效代换法</h1>
+          <p>在物理量的计算中，有时直接求某个量比较困难，但可以转化为求另一个与之等效的量。例如求合外力的冲量可以转化为求动量的增量，求某个力做的功可以转化为求动能的增量等。这种等效代换法常可使求解过程大为简化。</p>
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>竖直圆周运动合外力的冲量</h3>
+                  <p class="problem-statement">
+          用细绳系住质量为 \( m \) 的小球在竖直平面内做圆周运动，已知小球通过最高点时的速度为 \( v_0 \)，圆半径为 \( R \)，求小球从最高点运动到最低点的过程中所受合外力的冲量的大小。
+        </p>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>小球在竖直平面内做变速圆周运动，它所受到的合外力的大小和方向均在不断地发生变化，小球从最高点运动到最低点所用的时间也无法求出，因此不能直接求解小球的冲量大小。但可用等效代换法来求解。根据动量定理，求小球所受合外力的冲量可以转化为求小球动量的增量。要求出小球的动量的增量，只需求出小球通过最低点的速度，而它是可以求出的。</p>
+          <p><span class="label">解</span>设小球通过最低点的速度为 \( v \)，根据机械能守恒定律得</p>
+          <div class="formula">\\[ \frac{1}{2}mv^2 = \frac{1}{2}mv_0^2 + mg \cdot 2R \]</div>
+          <p>所以 \( v = \sqrt{v_0^2 + 4gR} \)。</p>
+          <p>以小球通过最低点的速度为正方向，小球从最高点运动到最低点的过程中，所受合外力的冲量为</p>
+          <div class="formula">\\[ I = mv - (-mv_0) = m(v + v_0) \]</div>
+          <div class="formula">\\[ = m(v_0 + \\sqrt{v_0^2 + 4gR}) \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          合外力的冲量大小为 \( I = m\left(v_0 + \sqrt{v_0^2 + 4gR}\right) \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>斜抛物体的功与动量增量</h3>
+                  <p class="problem-statement">
+          某人将质量为 \( 5\,\mathrm{kg} \) 的物体以 \( 20\,\mathrm{m/s} \) 的速度斜向上抛出，抛射角为 \( 60^\circ \)，求人对物体做的功及抛出后前 \( 4\,\mathrm{s} \) 内物体动量的增量（不计空气阻力）。
+        </p>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>根据功的定义 \( W = Fs\cos\theta \) 不能求出人对物体做的功，但根据动能定理，要求出人对物体做的功只需求出物体动能的增量。</p>
+          <p><span class="label">解</span>人使物体由静止开始运动，加速到速度为 \( 20\,\mathrm{m/s} \)，物体的动能增量为</p>
+          <div class="formula">\\[ \Delta E_k = \frac{1}{2}mv_0^2 \]</div>
+          <p>由动能定理，人对物体做的功为</p>
+          <div class="formula">\\[ W = \Delta E_k = \frac{1}{2}mv_0^2 = \frac{1}{2} \times 5 \times 20^2 = 1000\\,\\mathrm{J} \]</div>
+          <p><b>归纳</b>　求物体的动量的增量时，如果直接用公式 \( \Delta p = p_2 - p_1 \) 来求，就要先根据运动规律求出它在 \( 4\,\mathrm{s} \) 末的速度及动量，再根据矢量运算法则求出 \( \Delta p \)。这虽然是可行的，但求解过程很麻烦。若运用动量定理，要求出做斜抛运动的物体在前 \( 4\,\mathrm{s} \) 内的动量的增量，只需求出物体所受重力在 \( 4\,\mathrm{s} \) 内的冲量即可。这样，运用等效代换法可使求解过程大为简化。</p>
+          <p>由动量定理，物体抛出后前 \( 4\,\mathrm{s} \) 内动量的增量的大小是</p>
+          <div class="formula">\\[ \Delta p = mg\Delta t = 5 \times 10 \times 4 = 200\\,\\mathrm{kg \cdot m/s} \]</div>
+          <p>动量增量的方向与重力的方向相同，即竖直向下。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          人对物体做功 \( 1000\,\mathrm{J} \)；前 \( 4\,\mathrm{s} \) 内动量增量为 \( 200\,\mathrm{kg \cdot m/s} \)，方向竖直向下。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>光滑圆柱体上两球的冲量与功</h3>
+                  <p class="problem-statement">
+          如图 10-23 所示，半径为 \( R \) 的光滑圆柱体，由支架固定在地面上，用一条质量不计的细绳将质量为 \( m \) 和 \( M \) 的小球连接，放在圆柱体上，两小球与圆柱体的中心轴线在同一水平面上，在此位置将两小球由静止释放。小球 \( m \) 从静止到通过圆柱体的最高点的过程中：<br>
+          （1）\( m \) 所受的合外力的冲量的大小是多少？<br>
+          （2）细绳的拉力对 \( m \) 做的功是多少？<br>
+          （3）试讨论：\( m \) 和 \( M \) 在什么条件下，\( m \) 能通过圆柱体的最高点，并对圆柱体有压力？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-23.svg" alt="例3 圆柱体上两球">
+          <figcaption>图 10-23　圆柱体上的两小球</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span><b>（1）</b>小球 \( m \) 在竖直平面内做变速圆周运动，它所受的合外力的大小和方向均在不断地发生变化，小球 \( m \) 从静止运动到最高点的时间也无法求出，不能用 \( I = Ft \) 求解，但可用等效代换法求解。因为根据动量定理 \( I = \Delta p \)，求小球 \( m \) 所受合外力的冲量 \( I \)，可转化为求小球 \( m \) 的动量的增量 \( \Delta p \)。要求动量的增量，只需求出小球通过最高点时的速度。</p>
+          <p>在 \( m \) 与 \( M \) 运动的过程中，\( m \)、\( M \) 与地球组成的系统机械能守恒。以两球最初静止的位置为零势面，则有</p>
+          <div class="formula">\\[ \frac{1}{2}(m+M)v^2 + mgR - Mgh = 0 \]</div>
+          <p>从图 10-23 中可知，\( M \) 下降的高度为</p>
+          <div class="formula">\\[ h = \\frac{\\pi R}{2} \]</div>
+          <p>所以</p>
+          <div class="formula">\\[ \frac{1}{2}(m+M)v^2 + mgR - Mg\frac{\pi R}{2} = 0 \]</div>
+          <p>解得</p>
+          <div class="formula">\\[ v = \sqrt{\frac{Mg\pi R - 2mgR}{m+M}} \]</div>
+          <p>故小球 \( m \) 从静止运动到最高点的过程中所受合外力的冲量的大小是</p>
+          <div class="formula">\\[ I = mv = m\sqrt{\frac{Mg\pi R - 2mgR}{m+M}} \]</div>
+          <p><b>（2）</b>绳的拉力是变力，不能直接用 \( W = Fs\cos\theta \) 来求拉力做的功。小球 \( m \) 在运动过程中只受重力 \( mg \)、绳的拉力 \( T \) 和圆柱体对球的支持力 \( N \) 这三个力作用。在小球从静止到最高点的运动过程中，支持力 \( N \) 不做功，重力做的功可求，而且小球的动量的增量也可求，故可用动能定理求出绳子对小球的拉力做的功。由动能定理有</p>
+          <div class="formula">\\[ W_T + W_G = \Delta E_k = \frac{1}{2}mv^2 \]</div>
+          <p>故绳子对小球拉力做的功为</p>
+          <div class="formula">\\[ W_T = \frac{1}{2}mv^2 + mgR = mgR\left(\frac{\pi M}{2(m+M)} + 1 - \frac{M}{m+M}\right) \]</div>
+          <p><b>（3）</b>要使 \( m \) 在最高点对圆柱体有压力，则圆柱体必对 \( m \) 产生竖直向上的支持力 \( N \)，如图 10-24 所示。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-24.svg" alt="例3 最高点受力">
+          <figcaption>图 10-24　\( m \) 在最高点的受力</figcaption>
+        </figure>
+          <p>由牛顿第二运动定律及圆周运动规律可知</p>
+          <div class="formula">\\[ mg - N = m\frac{v^2}{R} \]</div>
+          <p>要使 \( N > 0 \)，则必须有</p>
+          <div class="formula">\\[ mg > m\frac{v^2}{R} \]</div>
+          <p>即 \( Rg > v^2 \)，代入 \( v^2 \) 的表达式可得 \( M < \dfrac{\pi + 2}{\pi - 2}\,m \)。又 \( m \)、\( M \) 从静止开始释放，要使 \( m \) 通过圆柱体的最高点，必须有 \( v^2 > 0 \)，即 \( M > \dfrac{2}{\pi}\,m \)。故 \( m \)、\( M \) 间的关系为</p>
+          <div class="formula">\\[ \frac{2}{\pi}\,m < M < \frac{\pi+2}{\pi-2}\,m \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          （1）冲量 \( I = m\sqrt{\dfrac{Mg\pi R - 2mgR}{m+M}} \)。（2）拉力做功见解析。（3）\( \dfrac{2}{\pi}m &lt; M &lt; \dfrac{\pi+2}{\pi-2}m \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>链条滑离桌边的速度</h3>
+                  <p class="problem-statement">
+          一均匀链条总长为 \( l \)，放在光滑的桌面上，其中一端下垂，长度为 \( a \)，设开始时链条静止，求松手后链条刚刚离开桌边时的速度（桌高 \( h > l \)）。
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>松手后链条向下滑动，随着链条的滑落，下落部分逐渐增加，这段链条只有重力做功，但这个重力是变力。</p>
+          <p>先看变力的规律：设链条质量为 \( m \)，则单位长度的质量为 \( m/l \)。下落一段 \( x \) 长度时，桌面上一段链条所受下段链条的作用力为</p>
+          <div class="formula">\\[ F = \frac{a+x}{l}\,mg \]</div>
+          <p>从作用力 \( F \) 的变化规律看，与下落的长度 \( x \) 有线性关系。凡是具有线性关系的变力都可以求出算术平均值来计算。故当 \( x = 0 \) 时</p>
+          <div class="formula">\\[ F_1 = \frac{a}{l}\,mg \]</div>
+          <p>当 \( x = l - a \) 时</p>
+          <div class="formula">\\[ F_2 = mg \]</div>
+          <p>所以</p>
+          <div class="formula">\\[ \bar{F} = \frac{F_1 + F_2}{2} = \frac{(a+l)}{2l}\,mg \]</div>
+          <p>因此，当链条下落一段距离 \( (l-a) \) 时，可以将这个变力等效为一个恒力 \( \bar{F} \) 的作用而做功。由动能定理得</p>
+          <div class="formula">\\[ \bar{F}(l-a) = \frac{1}{2}mv^2 \]</div>
+          <p>所以</p>
+          <div class="formula">\\[ v = \sqrt{\frac{(l+a)(l-a)}{l}\,g} = \sqrt{\frac{l^2-a^2}{l}\,g} \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          链条刚刚离开桌边时的速度为 \( v = \sqrt{\dfrac{l^2-a^2}{l}\,g} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s10-4.html">
+        <span class="dir-label">上一节</span>
+        四、运动过程的等效
+      </a>
+      <a class="next" href="s10-6.html">
+        <span class="dir-label">下一节</span>
+        六、状态的等效
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

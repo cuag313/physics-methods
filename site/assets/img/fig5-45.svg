@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="100" y1="280" x2="580" y2="280" stroke="#1f2937" stroke-width="2"/>
+  <line x1="100" y1="360" x2="580" y2="360" stroke="#1f2937" stroke-width="2"/>
+  <path d="M 100 280 Q 100 100 250 280" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <path d="M 100 360 Q 100 180 250 360" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <line x1="150" y1="160" x2="150" y2="240" stroke="#1f2937" stroke-width="4"/>
+  <text x="120" y="150" font-size="13" fill="#1f2937" font-style="italic">A</text>
+  <text x="120" y="260" font-size="13" fill="#1f2937" font-style="italic">B</text>
+  <line x1="400" y1="280" x2="400" y2="360" stroke="#1f2937" stroke-width="4"/>
+  <text x="408" y="275" font-size="13" fill="#1f2937" font-style="italic">C</text>
+  <text x="408" y="380" font-size="13" fill="#1f2937" font-style="italic">D</text>
+  <line x1="150" y1="160" x2="150" y2="280" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="125" y="225" font-size="13" fill="#1f2937" font-style="italic">h</text>
+  <text x="520" y="180" font-size="14" fill="#9ca3af" font-style="italic">B</text>
+  <text x="350" y="200" font-size="13" fill="#9ca3af">×</text>
+  <text x="350" y="235" font-size="13" fill="#9ca3af">×</text>
+  <text x="400" y="200" font-size="13" fill="#9ca3af">×</text>
+  <text x="400" y="235" font-size="13" fill="#9ca3af">×</text>
+  <text x="450" y="200" font-size="13" fill="#9ca3af">×</text>
+  <text x="450" y="235" font-size="13" fill="#9ca3af">×</text>
+  <text x="500" y="200" font-size="13" fill="#9ca3af">×</text>
+  <text x="500" y="235" font-size="13" fill="#9ca3af">×</text>
+  <text x="310" y="395" font-size="14" fill="#6b7280">图 5-45</text>
+</svg>

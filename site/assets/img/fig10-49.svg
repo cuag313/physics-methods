@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-49 exercise 2 -->
+  <circle cx="300" cy="50" r="4" fill="#1f2937"/>
+  <text x="282" y="52" font-size="14" fill="#1f2937" text-anchor="start">A</text>
+  <circle cx="300" cy="130" r="5" fill="#1f2937"/>
+  <text x="308" y="135" font-size="13" fill="#1f2937" text-anchor="start">O</text>
+  <line x1="300" y1="50" x2="300" y2="130" stroke="#6b7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <text x="285" y="95" font-size="11" fill="#1f2937" text-anchor="middle">l/2</text>
+  <line x1="300" y1="50" x2="438.56406460551017" y2="130.0" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="438.56406460551017" cy="130.0" r="16" fill="#ddd6fe" stroke="#1f2937" stroke-width="2"/>
+  <text x="458.56406460551017" y="130.0" font-size="12" fill="#1f2937" text-anchor="start">q,m</text>
+  <line x1="300" y1="50" x2="300" y2="230" stroke="#2563eb" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <path d="M 300.0 134.0 A 34 34 0 0 1 270.6 117.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="245" y="135" font-size="13" fill="#2563eb" text-anchor="start">60°</text>
+  <line x1="100" y1="80" x2="214.0" y2="80.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="220,80 228.0,74.0 228.0,86.0" fill="#2563eb"/>
+  <line x1="100" y1="120" x2="214.0" y2="120.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="220,120 228.0,114.0 228.0,126.0" fill="#2563eb"/>
+  <text x="80" y="108" font-size="14" fill="#2563eb" text-anchor="start" font-style="italic">E</text>
+</svg>

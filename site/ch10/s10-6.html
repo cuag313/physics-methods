@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>六、状态的等效 | 第十章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="状态的等效：非平衡态加惯性力化为平衡态、气体非标准态化为标准态，配合四道例题。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十章 等效法解题技巧</a><span class="sep">/</span>
+      六、状态的等效
+    </nav>
+
+    <article>
+      <h1>六、状态的等效</h1>
+          <p>处于非平衡状态的物体，如果给物体加上一个与其所受合外力平衡的力（此力大小为 \( ma \)，方向与 \( a \) 相反，作用在物体的质心上）后，则该物体的非平衡状态就转变为平衡状态。因此就可以把较为复杂的非平衡状态下动力学问题转变为平衡状态下的力学问题处理，从而使问题得到简化。这种方法常用于处理有关圆周运动的问题。</p>
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>滑翔机的机翼倾角</h3>
+                  <p class="problem-statement">
+          一架滑翔机用 \( 180\,\mathrm{km/h} \) 的速率沿着半径为 \( 1200\,\mathrm{m} \) 的水平圆弧飞行，求机翼与水平面的夹角。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-25.svg" alt="例1 滑翔机">
+          <figcaption>图 10-25　滑翔机的受力与向心力</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>滑翔机在水平面内做匀速圆周运动时，受重力 \( G \) 和升力 \( N \) 的作用。现假设在滑翔机上再加一个力 \( F \)，它的大小等于重力 \( G \) 和升力 \( N \) 的合力，但方向相反，故滑翔机在这三个力的作用下处于平衡状态。因此将滑翔机的匀速圆周运动状态等效变换为平衡状态，使问题变得较为简单，如图 10-25 所示。</p>
+          <p>设机翼与水平方向的夹角为 \( \alpha \)，滑翔机的速率为 \( v \)，则 \( F \) 的大小为</p>
+          <div class="formula-row">
+            <div class="f-body">\\[ F = m\frac{v^2}{r} \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>因为滑翔机在 \( mg \)、\( N \)、\( F \) 三个力作用下处于平衡状态，故根据物体平衡条件可知</p>
+          <div class="formula-row">
+            <div class="f-body">\\[ \sum F_x = F - N\sin\alpha = 0 \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\\[ \sum F_y = N\cos\alpha - mg = 0 \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>由①、②、③式联立得</p>
+          <div class="formula">\\[ \tan\alpha = \frac{v^2}{rg} = \frac{50^2}{1200 \times 10} = 0.2 \]</div>
+          <p>得 \( \alpha = \arctan 0.2 \approx 12^\circ \)。</p>
+          <p>故机翼与水平方向的夹角为 \( 12^\circ \)。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          机翼与水平面的夹角约为 \( 12^\circ \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>旋转圆环上小球的位置</h3>
+                  <p class="problem-statement">
+          如图 10-26 所示，一竖直放置的圆环，半径 \( R \) 为 \( 0.1\,\mathrm{m} \)，以 \( \omega = 2\,\mathrm{rad/s} \) 的转速绕通过圆心的竖直轴旋转，套在圆环上的小球可以无摩擦地滑动。求当小球相对于圆环静止时小球所处的位置。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-26.svg" alt="例2 旋转圆环">
+          <figcaption>图 10-26　旋转圆环上的小球</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>设小球相对圆环静止时，小球和圆心的连线与竖直轴的夹角为 \( \alpha \)，此时小球受到重力 \( mg \) 和圆环对它的弹力 \( N \) 的作用，在这两个力的作用下，小球绕竖直轴做匀速圆周运动。则有</p>
+          <div class="formula-row">
+            <div class="f-body">\\[ F_{\text{向}} = m\omega^2 r = m \cdot 4\pi^2 R\sin\alpha \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>现在小球上加一个与 \( F_{\text{向}} \) 平衡的力 \( F \)，则小球在 \( mg \)、\( N \)、\( F \) 三个力作用下处于平衡状态，由物体平衡条件可知</p>
+          <div class="formula-row">
+            <div class="f-body">\\[ \sum F_x = N\sin\alpha - F = 0 \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\\[ \sum F_y = N\cos\alpha - mg = 0 \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>又 \( F = m \cdot 4\pi^2 R\sin\alpha \)，由①、②、③式联立可得</p>
+          <div class="formula">\\[ \cos\alpha = \frac{g}{4\pi^2 R} = \frac{9.8}{4 \times 3.14^2 \times 2 \times 0.1} = 0.6212 \]</div>
+          <p>所以 \( \alpha = 51^\circ 36\prime \)。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          小球和圆心连线与竖直轴的夹角为 \( 51^\circ 36\prime \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>敞口玻璃瓶中气体的逸出</h3>
+                  <p class="problem-statement">
+          有一个敞口的玻璃瓶，当瓶内空气温度由 \( 27^\circ\mathrm{C} \) 升高到 \( 127^\circ\mathrm{C} \) 时，瓶内剩余的空气是原来的几分之几？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-27.svg" alt="例3 玻璃瓶">
+          <figcaption>图 10-27　敞口玻璃瓶与等效容器</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>这是一个变质量问题，可应用克拉珀龙方程求解。但是如果我们认为逸出的空气并未弥散于空中，而是都进入另一个原是真空的容器内，此容器与瓶相通，且容器的大小恰好使从瓶中逸出的气体进入该容器后产生的压强与剩余气体在瓶中产生的压强相同，就这两个容器而言，内部气体的总质量并无变化。并把逸出去的部分空气的状态等效变为与瓶中空气的压强相等。这样的等效设想对瓶内空气的状态及其变化并无影响，但给解决问题带来很大便利。</p>
+          <p>以 \( 27^\circ\mathrm{C} \) 时瓶内的空气为研究对象，因为瓶口敞开，故瓶内空气压强恒等于外界大气压。假设温度升高时，瓶内逸出的空气进入另一个与瓶子相通的容器内，气体状态变化如图 10-28 所示。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-28.svg" alt="例3 状态变化">
+          <figcaption>图 10-28　气体状态变化</figcaption>
+        </figure>
+          <p>根据盖·吕萨克定律有</p>
+          <div class="formula">\\[ \frac{V_0}{T_0} = \frac{V_0 + V_1}{T_1} \]</div>
+          <p>则</p>
+          <div class="formula">\\[ \frac{V_0}{V_0 + V_1} = \frac{T_0}{T_1} = \frac{300}{400} = \frac{3}{4} \]</div>
+          <p>故留在瓶内的空气是原来的四分之三。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          瓶内剩余的空气是原来的 \( \dfrac{3}{4} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>真空容器内气体分子数的估算</h3>
+                  <p class="problem-statement">
+          有一真空容器，在室温下容器内的压强为 \( 10^{-8}\,\mathrm{Pa} \)，估算该容器内 \( 1\,\mathrm{cm^3} \) 气体中的分子数。
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>要求 \( 1\,\mathrm{cm^3} \) 气体中的分子数，就要想办法与阿伏加德罗常数 \( N_A = 6.02 \times 10^{23}\,/\mathrm{mol} \) 联系起来，而且要知道该气体 \( 1\,\mathrm{cm^3} \) 体积的摩尔数。又知道理想气体在标准状态下的摩尔体积为 \( 22.4\,\mathrm{L} \)，如果把该气体的状态变为标准状态，求出其在标准状态下的体积，就可以求出摩尔数，从而可求出 \( 1\,\mathrm{cm^3} \) 气体中的分子数。</p>
+          <p>以室温下的压强为 \( 10^{-8}\,\mathrm{Pa} \) 的 \( 1\,\mathrm{cm^3} \) 的气体为研究对象，设其经过等压和等温变化变成标准状态，如图 10-28 所示。由理想气体状态方程有</p>
+          <div class="formula">\\[ \frac{p_1 V_1}{T_1} = \frac{p_0 V_0}{T_0} \]</div>
+          <p>因为 \( p_1 = 10^{-8}\,\mathrm{Pa} \)，\( V_1 = 10^{-6}\,\mathrm{L} \)（即 \( 1\,\mathrm{cm^3} \)），\( T_1 = 293\,\mathrm{K} \)，\( p_0 = 10^5\,\mathrm{Pa} \)，\( T_0 = 273\,\mathrm{K} \)，所以</p>
+          <div class="formula">\\[ V_0 = \frac{p_1 V_1 T_0}{p_0 T_1} = \frac{10^{-8} \times 10^{-6} \times 273}{10^5 \times 293} = 0.92 \times 10^{-18}\\,\\mathrm{L} \]</div>
+          <p>摩尔数为 \( \dfrac{V_0}{22.4} \)，故气体的分子数为</p>
+          <div class="formula">\\[ n = \frac{0.92 \times 10^{-18}}{22.4} \times 6.02 \times 10^{23} = 2.7 \times 10^5 \]</div>
+          <p>所以该容器内 \( 1\,\mathrm{cm^3} \) 气体中的分子数应为 \( 2.7 \times 10^5 \) 个。</p>
+          <p>这个例子是将气体的非标准态经过等效变换为标准状态进行求解，从而使问题简化。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          约有 \( 2.7 \times 10^5 \) 个分子。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s10-5.html">
+        <span class="dir-label">上一节</span>
+        五、等效代换法
+      </a>
+      <a class="next" href="s10-7.html">
+        <span class="dir-label">下一节</span>
+        七、等效长度
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

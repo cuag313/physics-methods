@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="320" fill="#fff"/>
+<line x1="340" y1="40" x2="340" y2="80" stroke="#4b5563" stroke-width="2"/>
+<text x="330" y="35" font-size="12" fill="#1f2937" text-anchor="start">K₂</text>
+<line x1="340" y1="80" x2="340" y2="120" stroke="#dc2626" stroke-width="2"/>
+<path d="M 335 80 L 345 84" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<path d="M 335 88 L 345 92" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<path d="M 335 96 L 345 100" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<path d="M 335 104 L 345 108" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<path d="M 335 112 L 345 116" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="310" y="120" width="60" height="40" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<text x="330" y="145" font-size="13" fill="#1f2937" text-anchor="start">m</text>
+<line x1="340" y1="160" x2="340" y2="200" stroke="#dc2626" stroke-width="2"/>
+<path d="M 335 160 L 345 164" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<path d="M 335 168 L 345 172" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<path d="M 335 176 L 345 180" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<path d="M 335 184 L 345 188" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<path d="M 335 192 L 345 196" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="310" y="200" width="60" height="40" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<text x="330" y="225" font-size="13" fill="#1f2937" text-anchor="start">m</text>
+<text x="380" y="140" font-size="12" fill="#1f2937" text-anchor="start">K₁</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-65</text>
+</svg>

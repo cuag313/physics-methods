@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="380" fill="#fff"/>
+<line x1="80" y1="30" x2="80" y2="350" stroke="#4b5563" stroke-width="3"/>
+<line x1="80" y1="30" x2="66" y2="50" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="63" x2="66" y2="83" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="96" x2="66" y2="116" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="129" x2="66" y2="149" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="162" x2="66" y2="182" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="195" x2="66" y2="215" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="228" x2="66" y2="248" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="261" x2="66" y2="281" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="294" x2="66" y2="314" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="327" x2="66" y2="347" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="80" y1="260" x2="520" y2="260" stroke="#1f2937" stroke-width="5"/>
+<text x="75" y="248" font-size="15" fill="#1f2937" text-anchor="start">A</text>
+<text x="528" y="248" font-size="15" fill="#1f2937" text-anchor="start">B</text>
+<line x1="520" y1="260" x2="80" y2="90" stroke="#dc2626" stroke-width="2.5"/>
+<text x="58" y="90" font-size="14" fill="#1f2937" text-anchor="start">C</text>
+<circle cx="300" cy="150" r="4" fill="#2563eb"/>
+<text x="308" y="145" font-size="14" fill="#2563eb" text-anchor="start">D</text>
+<line x1="300" y1="150" x2="300" y2="260" stroke="#dc2626" stroke-width="2.5"/><polygon points="300.0,260.0 295.9,250.9 304.1,250.9" fill="#dc2626"/>
+<text x="308" y="255" font-size="14" fill="#dc2626" font-style="italic" text-anchor="start">G</text>
+<circle cx="300" cy="260" r="4" fill="#1f2937"/>
+<text x="280" y="280" font-size="14" fill="#1f2937" text-anchor="start">P</text>
+<line x1="300" y1="150" x2="300" y2="260" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="100" y="330" font-size="12" fill="#6b7280" text-anchor="start">α₀: tanα₀ = μ（摩擦角）</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-10</text>
+</svg>

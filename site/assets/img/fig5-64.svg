@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="40" y1="340" x2="640" y2="340" stroke="#1f2937" stroke-width="2"/>
+  <line x1="40" y1="200" x2="640" y2="200" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="50" y="192" font-size="12" fill="#2563eb">水面</text>
+  <circle cx="340" cy="200" r="60" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="330" y="205" font-size="13" fill="#1f2937" font-style="italic">r</text>
+  <circle cx="340" cy="100" r="4" fill="#1f2937"/>
+  <text x="325" y="92" font-size="14" fill="#1f2937" font-style="italic">S</text>
+  <line x1="340" y1="100" x2="340" y2="200" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="348" y="155" font-size="13" fill="#1f2937" font-style="italic">h</text>
+  <line x1="220" y1="340" x2="460" y2="340" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="325" y="365" font-size="13" fill="#1f2937" font-style="italic">R</text>
+  <text x="355" y="280" font-size="12" fill="#1f2937" font-style="italic">H</text>
+  <text x="310" y="395" font-size="14" fill="#6b7280">图 5-64</text>
+</svg>

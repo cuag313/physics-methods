@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图4-9 半球面上滑动 -->
+  <line x1="120" y1="230" x2="560" y2="230" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <line x1="120.0" y1="230.0" x2="125.0" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="147.5" y1="230.0" x2="152.5" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="175.0" y1="230.0" x2="180.0" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="202.5" y1="230.0" x2="207.5" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="230.0" y1="230.0" x2="235.0" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="257.5" y1="230.0" x2="262.5" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="285.0" y1="230.0" x2="290.0" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="312.5" y1="230.0" x2="317.5" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="340.0" y1="230.0" x2="345.0" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="367.5" y1="230.0" x2="372.5" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="395.0" y1="230.0" x2="400.0" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="422.5" y1="230.0" x2="427.5" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="450.0" y1="230.0" x2="455.0" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="477.5" y1="230.0" x2="482.5" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="505.0" y1="230.0" x2="510.0" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="532.5" y1="230.0" x2="537.5" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="560.0" y1="230.0" x2="565.0" y2="221.3" stroke="#9ca3af" stroke-width="1"/>
+  <path d="M 210 230 A 130 130 0 0 0 470 230" fill="none" stroke="#1f2937" stroke-width="3"/>
+  <circle cx="340" cy="230" r="3" fill="#9ca3af"/>
+  <circle cx="210" cy="230" r="5" fill="#1f2937"/>
+  <text x="185" y="220" font-size="16" fill="#1f2937" text-anchor="start" font-style="italic">A</text>
+  <line x1="205" y1="200" x2="205.0" y2="234.6" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="205,240 210.4,247.2 199.6,247.2" fill="#2563eb"/>
+  <text x="182" y="195" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">v₀</text>
+  <circle cx="340" cy="360" r="5" fill="#1f2937"/>
+  <text x="340" y="382" font-size="16" fill="#1f2937" text-anchor="middle" font-style="italic">B</text>
+  <line x1="330" y1="368" x2="389.6" y2="368.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="395,368 402.2,362.6 402.2,373.4" fill="#2563eb"/>
+  <text x="405" y="368" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">v</text>
+  <circle cx="470" cy="230" r="5" fill="#1f2937"/>
+  <text x="480" y="220" font-size="16" fill="#1f2937" text-anchor="start" font-style="italic">C</text>
+  <rect x="251.8647006788865" y="298.1352993211135" width="20" height="20" rx="3" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <line x1="261.8647006788865" y1="308.1352993211135" x2="308.8" y2="261.2" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="312.6526452376103,257.3473547623897 313.9,248.4 321.6,256.1" fill="#2563eb"/>
+  <text x="287.6526452376103" y="252.34735476238973" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">N</text>
+  <line x1="261.8647006788865" y1="320.1352993211135" x2="261.9" y2="350.7" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="261.8647006788865,356.1352993211135 267.3,363.3 256.5,363.3" fill="#dc2626"/>
+  <text x="267.8647006788865" y="364.1352993211135" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">mg</text>
+  <line x1="340" y1="230" x2="431.0" y2="139.0" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <text x="398.5" y="165.0" font-size="15" fill="#9ca3af" text-anchor="start" font-style="italic">R</text>
+  <text x="340" y="285" font-size="14" fill="#6b7280" text-anchor="middle">图 4-9</text>
+</svg>

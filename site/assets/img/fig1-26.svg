@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图1-26 以 △OAD 为刚体，O 为转轴的力臂分析 -->
+  <!-- 天花板 -->
+  <line x1="280" y1="40" x2="400" y2="40" stroke="#4b5563" stroke-width="2.5"/>
+  <g stroke="#9ca3af" stroke-width="1.1">
+    <line x1="290" y1="40" x2="282" y2="28"/><line x1="310" y1="40" x2="302" y2="28"/>
+    <line x1="330" y1="40" x2="322" y2="28"/><line x1="350" y1="40" x2="342" y2="28"/>
+    <line x1="370" y1="40" x2="362" y2="28"/><line x1="390" y1="40" x2="382" y2="28"/>
+  </g>
+  <!-- 竖直虚线 O—H -->
+  <line x1="340" y1="55" x2="340" y2="300" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <!-- P 球（圆） -->
+  <circle cx="340" cy="260" r="85" fill="none" stroke="#1f2937" stroke-width="2.2"/>
+  <!-- 水平直径 D—H—A -->
+  <line x1="255" y1="260" x2="425" y2="260" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <!-- H 处直角标 -->
+  <path d="M 340 248 L 352 248 L 352 260" fill="none" stroke="#6b7280" stroke-width="1.2"/>
+  <!-- 点 -->
+  <circle cx="340" cy="55" r="4" fill="#1f2937"/>
+  <text x="332" y="45" font-size="15" fill="#1f2937" font-style="italic">O</text>
+  <circle cx="370" cy="182" r="3.5" fill="#1f2937"/>
+  <text x="378" y="176" font-size="15" fill="#1f2937" font-style="italic">C</text>
+  <circle cx="255" cy="260" r="3.5" fill="#1f2937"/>
+  <text x="238" y="255" font-size="15" fill="#1f2937" font-style="italic">D</text>
+  <circle cx="425" cy="260" r="3.5" fill="#1f2937"/>
+  <text x="432" y="255" font-size="15" fill="#1f2937" font-style="italic">A</text>
+  <text x="344" y="278" font-size="14" fill="#1f2937" font-style="italic">H</text>
+  <!-- 杆 OC、绳 OD -->
+  <line x1="340" y1="55" x2="370" y2="182" stroke="#4b5563" stroke-width="3.5"/>
+  <line x1="340" y1="55" x2="255" y2="260" stroke="#4b5563" stroke-width="2"/>
+  <!-- P 重物（A 处向下） -->
+  <line x1="425" y1="260" x2="425" y2="330" stroke="#4b5563" stroke-width="2"/>
+  <polygon points="425,340 417,324 433,324" fill="#4b5563"/>
+  <text x="437" y="336" font-size="14" fill="#1f2937" font-style="italic">P</text>
+  <!-- Q 重物（D 处向下，带小球） -->
+  <line x1="255" y1="260" x2="255" y2="308" stroke="#4b5563" stroke-width="2"/>
+  <circle cx="255" cy="324" r="15" fill="#e5e7eb" stroke="#4b5563" stroke-width="1.8"/>
+  <text x="234" y="330" font-size="14" fill="#1f2937" font-style="italic">Q</text>
+  <!-- α、β 在 O -->
+  <path d="M 340 100 A 45 45 0 0 1 350 99" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="356" y="98" font-size="13" fill="#2563eb" font-style="italic">α</text>
+  <path d="M 340 100 A 45 45 0 0 0 322 93" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="302" y="96" font-size="13" fill="#2563eb" font-style="italic">β</text>
+  <text x="340" y="388" font-size="14" fill="#6b7280" text-anchor="middle">图 1-26</text>
+</svg>

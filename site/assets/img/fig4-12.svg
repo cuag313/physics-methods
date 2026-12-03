@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图4-12 竖直方向冲量 -->
+  <line x1="320" y1="230" x2="320.0" y2="54.8" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="320,50 315.2,43.6 324.8,43.6" fill="#1f2937"/>
+  <text x="328" y="45" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">y</text>
+  <line x1="400" y1="230" x2="400.0" y2="84.8" stroke="#6b7280" stroke-width="1.2"/>
+  <polygon points="400,80 395.2,73.6 404.8,73.6" fill="#6b7280"/>
+  <text x="408" y="75" font-size="14" fill="#6b7280" text-anchor="start">正</text>
+  <line x1="320" y1="180" x2="320.0" y2="66.0" stroke="#2563eb" stroke-width="3"/>
+  <polygon points="320,60 314.0,52.0 326.0,52.0" fill="#2563eb"/>
+  <text x="280" y="100" font-size="15" fill="#2563eb" text-anchor="middle" font-style="italic">I_N</text>
+  <line x1="320" y1="180" x2="320.0" y2="125.4" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="320,120 314.6,112.8 325.4,112.8" fill="#dc2626"/>
+  <text x="280" y="145" font-size="15" fill="#dc2626" text-anchor="middle" font-style="italic">Δp</text>
+  <line x1="320" y1="180" x2="320.0" y2="244.6" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="320,250 325.4,257.2 314.6,257.2" fill="#dc2626"/>
+  <text x="280" y="230" font-size="15" fill="#dc2626" text-anchor="middle" font-style="italic">I_G</text>
+  <text x="310" y="290" font-size="14" fill="#6b7280" text-anchor="middle">图 4-12</text>
+</svg>

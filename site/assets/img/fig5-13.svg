@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="140" y1="120" x2="540" y2="120" stroke="#1f2937" stroke-width="2"/>
+  <line x1="140" y1="300" x2="540" y2="300" stroke="#1f2937" stroke-width="2"/>
+  <rect x="140" y="120" width="80" height="180" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="148" y="215" font-size="13" fill="#1f2937">电池组</text>
+  <text x="145" y="240" font-size="13" fill="#6b7280">n=40</text>
+  <rect x="460" y="175" width="80" height="50" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="485" y="207" font-size="16" fill="#1f2937" font-style="italic">R</text>
+  <text x="470" y="250" font-size="13" fill="#6b7280">R=5Ω</text>
+  <text x="290" y="105" font-size="13" fill="#1f2937">x 串联</text>
+  <text x="290" y="325" font-size="13" fill="#1f2937">y 并联</text>
+  <text x="280" y="215" font-size="13" fill="#1f2937">ε=1.5V</text>
+  <text x="280" y="238" font-size="13" fill="#1f2937">r=2Ω</text>
+  <text x="310" y="378" font-size="14" fill="#6b7280">图 5-13</text>
+</svg>

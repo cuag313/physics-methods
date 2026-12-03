@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>四、在电磁学中的应用 | 第十二章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="整体法在电磁学中的应用：带电小球系统的动量分析、回旋加速过程的等效处理，配合两道例题。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十二章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十二章 整体法解题技巧</a><span class="sep">/</span>
+      四、在电磁学中的应用
+    </nav>
+
+    <article>
+      <h1>四、在电磁学中的应用</h1>
+
+      <p>在电磁学问题中，整体法同样可以把多个带电体或多个运动阶段视为一个整体或一个等效过程来处理，从而减少中间过程、简化计算。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>三个带电小球的释放与加速度</h3>
+        <p class="problem-statement">
+          在绝缘的平面上固定着质量相同的甲、乙、丙三个带电小球，三球排列在同一直线上，并且甲、乙两球间的距离等于乙、丙两球间的距离，如图 12-13 所示。若使乙、丙两球固定，释放甲球，释放初始时加速度为 \( 1.0\,\mathrm{m/s^2} \)，方向向左；若固定甲、乙两球，释放丙球，释放初始时丙球的加速度为 \( 2.0\,\mathrm{m/s^2} \)，方向向右；若固定甲、丙两球，释放乙球，释放初始时乙球的加速度为多少？方向指向哪里？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig12-13.svg" alt="例1 三个带电小球">
+          <figcaption>图 12-13　甲、乙、丙三个带电小球排列在同一直线上</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>将甲、乙两球视为一个整体，与丙球作用，设相互作用力的大小为 \( F \)，作用时间为 \( \Delta t \)，对甲、乙有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ F \Delta t = m(v_{\text{甲}} - 0) + m(v_{\text{乙}} - 0) \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>\( v_{\text{甲}} \)、\( v_{\text{乙}} \) 为作用后的末速度，方向均向左，且以向左为正方向。对丙有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ -F \Delta t = m(-v_{\text{丙}} - 0) = -mv_{\text{丙}} \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>由 ①、② 得</p>
+          <div class="formula">\[ m a_{\text{甲}} + m a_{\text{乙}} = m a_{\text{丙}} \]</div>
+          <p>即</p>
+          <div class="formula">\[ a_{\text{甲}} + a_{\text{乙}} = a_{\text{丙}} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ a_{\text{乙}} = a_{\text{丙}} - a_{\text{甲}} = 2 - 1 = 1\,\mathrm{m/s^2} \]</div>
+          <p>因为 \( a_{\text{乙}} &gt; 0 \)，所以 \( a_{\text{乙}} \) 的方向跟 \( a_{\text{甲}} \) 相同，水平向左。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>释放乙球时，初始加速度为 \( 1.0\,\mathrm{m/s^2} \)，方向水平向左。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>回旋加速离子到最大能量所需时间</h3>
+        <p class="problem-statement">
+          如图 12-14 所示，回旋加速器 \( D \) 形盒半径为 \( R \)，极间距离为 \( d \)，加速电压为 \( U \)。为了将质量为 \( m \)、电量为 \( q \) 的离子从静止加速到最大能量 \( E_0 \)，求所需的时间是多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig12-14.svg" alt="例2 回旋加速器">
+          <figcaption>图 12-14　回旋加速器示意图</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>根据带电粒子在磁场中做回旋运动的周期公式 \( T = \dfrac{2\pi m}{qB} \)，可知周期与回旋速度和回旋半径无关，只与磁感应强度 \( B \) 和带电粒子的荷质比有关。则可将带电粒子沿螺旋线的非匀变速曲线运动，等效为 \( n \) 个周期均为 \( T \) 的匀速圆周运动。因为每回旋一周，带电粒子被加速两次，能量增加 \( 2qU \)，达到最大能量 \( E_0 \) 所需的回旋周数</p>
+          <div class="formula">\[ n = \frac{E_0}{2qU} \]</div>
+          <p>总时间为</p>
+          <div class="formula">\[ t_B = nT = \frac{\pi m E_0}{q^2 B U} \]</div>
+
+          <p>又由于离子通过电场的电场力的大小恒定，加速度大小也恒定，而带电离子在磁场中运动时，磁场力不改变回旋速率，故离子来回通过电场的非匀变速运动，可以等效为一个初速度为零的匀加速运动，即将多个运动情况等效为一个运动情况来代替——物理过程的整体化，从而减少中间过程。</p>
+
+          <p>将带电离子在电场中加速的运动过程等效为一个初速度为零的匀加速直线运动，由</p>
+          <div class="formula">\[ \frac{1}{2}mv_{\max}^2 = E_0 \]</div>
+          <p>得</p>
+          <div class="formula">\[ v_{\max} = \sqrt{\frac{2E_0}{m}} \]</div>
+          <p>通过电场的总路程为</p>
+          <div class="formula">\[ s = 2nd = \frac{E_0 d}{qU} \]</div>
+          <p>由运动规律</p>
+          <div class="formula">\[ s = \frac{(v_0 + v_t)\,t_E}{2} = \frac{v_{\max}\,t_E}{2} \]</div>
+          <p>得</p>
+          <div class="formula">\[ t_E = \frac{2s}{v_{\max}} = \frac{d\sqrt{2mE_0}}{qU} \]</div>
+
+          <p>因为</p>
+          <div class="formula">\[ R = \frac{mv_{\max}}{qB} = \frac{\sqrt{2mE_0}}{qB} \]</div>
+          <p>即</p>
+          <div class="formula">\[ B = \frac{\sqrt{2mE_0}}{qR} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ t = t_B + t_E = \frac{\sqrt{2mE_0}}{qU} \left( d + \frac{\pi R}{2} \right) \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>所需的时间为 \( \dfrac{\sqrt{2mE_0}}{qU}\left( d + \dfrac{\pi R}{2} \right) \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <div class="summary" id="summary">
+        <span class="label">归纳</span>
+        <p>从以上几例可以看到，运用「整体法」要优越于隔离分析法，它能简化解题过程，减少或消去中间变量，并能简单地解出结果。</p>
+        <p>用整体法分析求解物理题也不是万能的，它只能在一定条件或具有一定特点的问题中适用，即隔离法和整体法不是绝对对立的，而是相对的，相辅相成。所以两种方法的取舍，并无绝对的界限，必须具体分析，灵活运用。一般说来，在孤立守恒的系统中适用，而开放式系统的问题则需要根据具体情况区别对待。所以说，既要善于从局部着手——有很强的显微能力；又要善于纵观全局——有高度的统筹能力。</p>
+        <p>不论是采用隔离法或整体法，一要看构成系统的特点，二要看待求量与已知量的关系，基本原则都是尽可能地减少或避开非待求量。总之，要灵活运用两种分析方法，才能正确、迅速地解决有关的物理问题。</p>
+      </div>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s12-3.html">
+        <span class="dir-label">上一节</span>
+        三、在热学中的应用
+      </a>
+      <a class="next" href="exercise12.html">
+        <span class="dir-label">下一节</span>
+        练习题（十二）
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

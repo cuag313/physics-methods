@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三、巧用对称性求电阻 | 第六章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="巧用对称性求电阻：等势点间的电阻可取掉，立体电阻网络与无限平面方格导线网的等效电阻。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第六章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第六章 对称法解题技巧</a><span class="sep">/</span>
+      三、巧用对称性求电阻
+    </nav>
+
+    <article>
+      <h1>三、巧用对称性求电阻</h1>
+
+      <p>在直流电路中对称性表现为：以电流的流向为轴，各对称点的电势相等，这两点间没有电势差，故连接在这两点间的电阻没有电流通过，这个电阻可以取掉不接，对整个电路的连接也没有影响。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>立体网络的等效电阻</h3>
+        <p class="problem-statement">
+          由 12 个阻值为 \( R \) 的电阻组成一个立体网络，如图 6-11 所示，求 \( AB \) 间的电阻。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-11.svg" alt="例1 立体电阻网络">
+          <figcaption>图 6-11　12 个电阻组成的立体网络</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>先将电路变形为标准的串、并联形式，分析其串、并联关系。</p>
+          <p>将电路展开成平面图，如图 6-12 所示。再将电路变形成平面电路图，如图 6-13 所示，\( a \) 与 \( e \)，\( b \) 与 \( f \) 是对称点，若在 \( A \)、\( B \) 间加电压 \( U \) 时，\( a \) 与 \( e \)，\( b \) 与 \( f \) 分别是等势点，故图 6-13 中的电路又可与图 6-14 所示电路等效。在图 6-14 中，应用串、并联的知识可知，支路 \( acdf \) 的电阻 \( R_1 \) 为 \( 2R \)，支路 \( be \) 间电阻 \( R_2 \) 为 \( R/2 \)，\( af \) 间的电阻 \( R_3 \) 为</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig6-12.svg" alt="例1 展开成平面图">
+            <figcaption>图 6-12　电路展开成平面图</figcaption>
+          </figure>
+
+          <figure class="figure">
+            <img src="../assets/img/fig6-13.svg" alt="例1 变形后的平面电路图">
+            <figcaption>图 6-13　变形成平面电路图</figcaption>
+          </figure>
+
+          <figure class="figure">
+            <img src="../assets/img/fig6-14.svg" alt="例1 等效电路图">
+            <figcaption>图 6-14　利用等势点化简后的等效电路</figcaption>
+          </figure>
+
+          <div class="formula">\[ R_3 = \frac{R_1R_2}{R_1 + R_2} = \frac{2R \cdot \dfrac{R}{2}}{2R + \dfrac{R}{2}} = \frac{2}{5}R \]</div>
+          <p>由图 6-14 中所示的电路图可知 \( AB \) 间的电阻 \( R \) 为</p>
+          <div class="formula">\[ R = \frac{\left(\dfrac{R}{2} + \dfrac{2}{5}R + \dfrac{R}{2}\right)R}{\dfrac{R}{2} + \dfrac{2}{5}R + \dfrac{R}{2} + R} = \frac{7}{12}R \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          \( AB \) 间的电阻为 \( \dfrac{7}{12}R \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>无限平面方格导线网的等效电阻</h3>
+        <p class="problem-statement">
+          有一个无限的平面方格导线网，如图 6-15 所示，连接两个节点导线段的电阻为 \( R \)。如果从 \( A \) 和 \( B \) 接入电路，求此网络的等效电阻 \( R_{AB} \)。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-15.svg" alt="例2 无限平面方格导线网">
+          <figcaption>图 6-15　无限平面方格导线网</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>假若只有一个电极，从它流出的电流为 \( I \)，并把它连到 \( A \) 点，那么由于对称性，在导线网中流向 \( B \) 点的电流强度只有 \( \dfrac{1}{4}I \)，如图 6-16 所示。同样，对加到 \( B \) 点的收集电流 \( I \) 的电极来说，在 \( AB \) 路段上流向 \( B \) 点的电流强度也是 \( \dfrac{1}{4}I \)，如图 6-17 所示。两个电极的电流分布就是各个电极电流分布之和，因此把导线网的 \( A \)、\( B \) 两点连到电源上，通过 \( AB \) 路段的电流为</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig6-16.svg" alt="例2 单电极电流分布">
+            <figcaption>图 6-16　单个电极时的电流分布</figcaption>
+          </figure>
+
+          <figure class="figure">
+            <img src="../assets/img/fig6-17.svg" alt="例2 两电极叠加">
+            <figcaption>图 6-17　两电极电流分布叠加</figcaption>
+          </figure>
+
+          <div class="formula">\[ \frac{1}{4}I + \frac{1}{4}I = \frac{1}{2}I \]</div>
+          <p>那么 \( A \)、\( B \) 两点间的电压为</p>
+          <div class="formula">\[ U_{AB} = R \cdot \frac{1}{2}I = \frac{1}{2}IR \]</div>
+          <p>而所求的等效电阻为</p>
+          <div class="formula">\[ R_{AB} = \frac{U_{AB}}{I} = \frac{1}{2}R \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          此网络的等效电阻 \( R_{AB} = \dfrac{1}{2}R \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <div class="summary" id="summary">
+        <span class="label">注意</span>
+        <p>当 \( A \)、\( B \) 不是导线网的最近两个节点时，问题就复杂多了，计算其等效电阻就非常困难。</p>
+      </div>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s6-2.html">
+        <span class="dir-label">上一节</span>
+        二、巧用弹簧的对称性解题
+      </a>
+      <a class="next" href="s6-4.html">
+        <span class="dir-label">下一节</span>
+        四、对称性在电磁学中的应用
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

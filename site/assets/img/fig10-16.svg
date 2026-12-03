@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-16 equivalent mass -->
+  <text x="180" y="30" font-size="15" fill="#1f2937" text-anchor="middle">(甲)</text>
+  <circle cx="180" cy="80" r="20" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+  <line x1="140" y1="200" x2="160" y2="80" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <line x1="200" y1="80" x2="220" y2="200" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <rect x="110" y="200" width="60" height="50" rx="4" fill="#e0e7ff" stroke="#1f2937" stroke-width="2"/>
+  <text x="140.0" y="230.0" font-size="14" fill="#1f2937" text-anchor="middle">m2</text>
+  <rect x="190" y="200" width="60" height="50" rx="4" fill="#e0e7ff" stroke="#1f2937" stroke-width="2"/>
+  <text x="220.0" y="230.0" font-size="14" fill="#1f2937" text-anchor="middle">m3</text>
+  <text x="460" y="30" font-size="15" fill="#1f2937" text-anchor="middle">(乙)</text>
+  <circle cx="460" cy="80" r="20" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+  <line x1="460" y1="100" x2="460" y2="180" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <rect x="430" y="180" width="60" height="55" rx="4" fill="#e0e7ff" stroke="#1f2937" stroke-width="2"/>
+  <text x="460.0" y="212.5" font-size="14" fill="#1f2937" text-anchor="middle">M0</text>
+</svg>

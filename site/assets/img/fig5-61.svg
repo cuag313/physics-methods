@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <circle cx="340" cy="220" r="120" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <circle cx="340" cy="220" r="3" fill="#1f2937"/>
+  <text x="348" y="215" font-size="13" fill="#1f2937" font-style="italic">O</text>
+  <circle cx="240" cy="60" r="5" fill="#1f2937"/>
+  <text x="225" y="52" font-size="14" fill="#1f2937" font-style="italic">A</text>
+  <line x1="240" y1="60" x2="440" y2="180" stroke="#1f2937" stroke-width="2"/>
+  <text x="355" y="115" font-size="12" fill="#1f2937">AM</text>
+  <circle cx="440" cy="180" r="4" fill="#1f2937"/>
+  <text x="448" y="175" font-size="14" fill="#1f2937" font-style="italic">M</text>
+  <text x="310" y="395" font-size="14" fill="#6b7280">图 5-61</text>
+</svg>

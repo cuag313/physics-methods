@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-27 半圆柱面 -->
+  <path d="M 430.0 240.0 A 130 130 0 0 0 170.0 240.0" fill="none" stroke="#1f2937" stroke-width="3"/>
+  <line x1="170" y1="240" x2="430" y2="240" stroke="#1f2937" stroke-width="2"/>
+  <line x1="300" y1="240" x2="365" y2="175" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="372" y="185" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">R</text>
+  <circle cx="300" cy="240" r="3" fill="#1f2937"/>
+  <circle cx="170" cy="228" r="10" fill="white" stroke="#1f2937" stroke-width="2"/>
+  <text x="152" y="235" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">B</text>
+  <line x1="430" y1="240" x2="430" y2="290" stroke="#1f2937" stroke-width="2"/>
+  <rect x="412" y="290" width="36" height="32" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="422" y="312" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">A</text>
+  <path d="M 167.0 240.0 A 133 133 0 0 1 433.0 240.0" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="340" y="375" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-27</text>
+</svg>

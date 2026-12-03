@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>五、用三角函数求解物理极值 | 第五章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用三角函数求解物理极值：利用三角函数的有界性求极值。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第五章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第五章 求解物理极值问题的十二种方法</a><span class="sep">/</span>
+      五、用三角函数求解物理极值
+    </nav>
+
+    <article>
+      <h1>五、用三角函数求解物理极值</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>绳子张力最小时的角度</h3>
+        <p class="problem-statement">
+          在如图 5-16 所示的三角形支架中，横杠端点挂一重物 \( G \)，杆重为 \( 2G \)，绳 \( AB \) 与横杆的长度相等，横杆始终保持水平。求绳与横杠的夹角 \( \theta \) 多大时，绳子的张力最小？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-16.svg" alt="例1 三角形支架">
+          <figcaption>图 5-16　三角形支架挂重物</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>设绳长为 \( L \)，因横杠处于平衡状态，依题意有</p>
+          <div class="formula">\[ T L \sin\theta = G \cdot \frac{L}{2} + 2G \cdot \frac{L}{2} \cdot \frac{1}{\cos\theta} \]</div>
+          <p>因为 \( OA = 2L \cos\theta \)，所以</p>
+          <div class="formula">\[ T L \sin\theta \cos\theta = (G + 2G) \cdot \frac{L}{2} \]</div>
+          <p>即</p>
+          <div class="formula">\[ T = \frac{3G}{2 \sin\theta \cos\theta} = \frac{3G}{\sin 2\theta} \]</div>
+          <p>当 \( \theta = 45^\circ \) 时，\( \sin 2\theta = \sin 90^\circ = 1 \)，\( T \) 有极小值，且</p>
+          <div class="formula">\[ T_{\min} = 3G \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>绳与横杠的夹角 \( \theta = 45^\circ \) 时，绳子的张力最小，且最小值为 \( 3G \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>砝码与木板保持相对静止的最大速率</h3>
+        <p class="problem-statement">
+          一水平木板上放一砝码，砝码与木板间的摩擦因数为 \( \mu \)。如果手持木板在半径为 \( R \) 的竖直平面内以匀速率 \( v \) 做圆周运动，如图 5-17 所示。为了使砝码与木板间保持相对静止，则做圆周运动的最大速率为多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-17.svg" alt="例2 木板做圆周运动">
+          <figcaption>图 5-17　木板在竖直平面内做圆周运动</figcaption>
+        </figure>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-18.svg" alt="例2 坐标系">
+          <figcaption>图 5-18　砝码受力分析</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>砝码做圆周运动的向心力由重力 \( mg \)、木板的支持力 \( N \) 和木板对它的静摩擦力 \( f \) 三个力的合力提供。取砝码在竖直平面上任一位置，其半径与水平方向的夹角为 \( \theta \)，建立直角坐标系，如图 5-18 所示。依题意有</p>
+          <p>在 \( x \) 方向上：</p>
+          <div class="formula-row">
+            <div class="f-body">\[ f \cos\theta + mg \sin\theta - N \sin\theta = m \frac{v^2}{R} \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>在 \( y \) 方向上：</p>
+          <div class="formula-row">
+            <div class="f-body">\[ N \cos\theta + f \sin\theta = mg \cos\theta \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ f = \mu N \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>由 ①、②、③ 式解得</p>
+          <div class="formula">\[ v^2 \leqslant \frac{\mu R g}{\cos\theta + \mu \sin\theta} \]</div>
+          <p>令 \( \sin\alpha = \dfrac{1}{\sqrt{1 + \mu^2}} \)，且满足条件 \( \sin^2\alpha + \cos^2\alpha = 1 \)，所以</p>
+          <div class="formula">\[ v^2 \leqslant \frac{\mu R g}{\sqrt{1 + \mu^2} \cos(\alpha - \theta)} \]</div>
+          <p>由上式可知，在圆周上各点木板和砝码保持相对静止时做圆周运动的最大速率不同。在各点的最大速率中取一个最小值，当木板与砝码以这一速率做圆周运动时，在圆周的各点均能保证木板与砝码保持相对静止。令</p>
+          <div class="formula">\[ v^2 = \frac{\mu R g}{\sqrt{1 + \mu^2} \cos(\alpha + \theta)} \]</div>
+          <p>当 \( \alpha + \theta = 0 \) 时，\( \cos(\alpha + \theta) = 1 \)，此时 \( v^2 \) 有极小值，且</p>
+          <div class="formula">\[ v^2_{\min} = \frac{\mu R g}{\sqrt{1 + \mu^2}} \]</div>
+          <p>故保持木板与砝码相对静止的最大的圆周运动的速率为</p>
+          <div class="formula">\[ v = \sqrt{\frac{\mu g R}{\sqrt{1 + \mu^2}}} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>为了使砝码与木板保持相对静止，做圆周运动的最大速率为 \( \sqrt{\dfrac{\mu g R}{\sqrt{1 + \mu^2}}} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>罚球射门的最小能量</h3>
+        <p class="problem-statement">
+          足球运动员在 \( 11\,\mathrm{m} \) 远处的罚球点，准确地从球门的横梁下边缘网进一球，横梁下边缘离地面高度 \( h = 2.5\,\mathrm{m} \)，足球质量 \( m = 0.5\,\mathrm{kg} \)。若空气阻力不计，必须传递给这个足球的最小能量 \( E_{\min} \) 是多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-19.svg" alt="例3 罚球射门">
+          <figcaption>图 5-19　足球从罚球点射入球门</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>依题意，足球的运动满足斜抛运动规律，建立直角坐标系如图 5-19 所示，并设足球到球门的距离为 \( s \)，则有</p>
+          <div class="formula">\[ s = v_0 t \cos\alpha \]</div>
+          <div class="formula">\[ h = v_0 t \sin\alpha - \frac{1}{2} g t^2 \]</div>
+          <p>消去 \( t \) 得</p>
+          <div class="formula">\[ v_0^2 = \frac{g s^2}{2 \cos^2\alpha (h - s \tan\alpha)} \]</div>
+          <p>令 \( \tan\varphi = \dfrac{h}{s} \)，则有</p>
+          <div class="formula">\[ v_0^2 = \frac{g s^2}{\sqrt{s^2 + h^2} \sin(2\alpha - \varphi) - h} \]</div>
+          <p>当 \( \sin(2\alpha - \varphi) = 1 \) 时，分母有极大值，故 \( v_0^2 \) 有极小值，且</p>
+          <div class="formula">\[ v_{0\min}^2 = \frac{g s^2}{\sqrt{s^2 + h^2} - h} = g\left(\sqrt{s^2 + h^2} + h\right) \]</div>
+          <p>所以</p>
+          <div class="formula">\[ E_{\min} = \frac{1}{2} m v_{0\min}^2 = \frac{1}{2} \times 0.5 \times 10 \times (\sqrt{121 + 6.25} + 2.5) \]</div>
+          <div class="formula">\[ E_{\min} \approx 34\,\mathrm{J} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>必须传递给这个足球的最小能量为 \( 34\,\mathrm{J} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>防风钩的最佳角度</h3>
+        <p class="problem-statement">
+          如图 5-20 所示，\( OC \) 为俯视的窗口，\( O \) 点为转轴，\( AB \) 为防风钩。\( AB \) 与墙的夹角 \( \alpha \) 为多大时，防风的效果最佳？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-20.svg" alt="例4 防风钩">
+          <figcaption>图 5-20　防风钩示意图</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>防风的最佳效果是指在钩长一定的情况下，钩对窗门的力矩越大越好，即力臂 \( L \) 越大越好。于是问题归结为寻找 \( L \) 最大时的 \( \alpha \) 角。由图 5-20 可知</p>
+          <div class="formula">\[ L = AO \sin\alpha = (a + b) \sin\alpha \cos\alpha \]</div>
+          <p>即</p>
+          <div class="formula">\[ L = \frac{(a + b)}{2} \sin 2\alpha \]</div>
+          <p>当 \( \sin 2\alpha = 1 \)，即 \( 2\alpha = 90^\circ \)，\( \alpha = 45^\circ \) 时，\( L \) 有极大值。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>当 \( AB \) 与墙的夹角 \( \alpha \) 为 \( 45^\circ \) 时，防风的效果最佳。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <!-- ================= 例 5 ================= -->
+      <section class="example" id="ex5">
+        <h3><span class="tag">例 5</span>绳子拉力的最小值</h3>
+        <p class="problem-statement">
+          重量为 \( G \)、半径为 \( R \) 的重球，放在竖直的墙和板 \( AB \) 之间，如图 5-21 所示。\( AB \) 板可绕轴 \( A \) 自由转动，板的 \( B \) 端用水平绳拉住。如果板长为 \( L \)，板与墙间的夹角为 \( \theta \)，板重不计。求：<br>
+          （1）绳子的拉力 \( T \) 为多少？<br>
+          （2）\( \theta \) 角为何值时，绳子的拉力最小？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-21.svg" alt="例5 球在墙与板之间">
+          <figcaption>图 5-21　重球放在墙和板 AB 之间</figcaption>
+        </figure>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-22.svg" alt="例5 力的分解">
+          <figcaption>图 5-22　球对板的压力分解</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>将球和板 \( AB \) 隔离开，将 \( G \) 按作用效果分解，如图 5-22 所示，则球对板的压力为</p>
+          <div class="formula-row">
+            <div class="f-body">\[ N = \frac{G}{\sin\theta} \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>因为板处于平衡状态，以 \( A \) 为轴有</p>
+          <div class="formula">\[ N \cdot AD = T L \cos\theta \]</div>
+          <p>又</p>
+          <div class="formula-row">
+            <div class="f-body">\[ AD = R \cot\frac{\theta}{2} \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>由 ①、② 得</p>
+          <div class="formula">\[ T = \frac{G R \cot\frac{\theta}{2}}{L \sin\theta \cos\theta} = \frac{G R}{2L \sin^2\frac{\theta}{2} \cos\theta} \]</div>
+          <p>整理得</p>
+          <div class="formula">\[ T = \frac{G R}{L[1 - \cos\theta]\cos\theta} \]</div>
+          <p>令 \( u = \cos\theta \)，则</p>
+          <div class="formula">\[ T = \frac{G R}{L \cdot u(1 - u)} \]</div>
+          <p>当 \( u(1 - u) \) 最大时 \( T \) 最小。因为 \( u + (1 - u) = 1 \)（定和），所以当 \( u = 1 - u \) 时，即 \( u = \dfrac{1}{2} \) 时，\( u(1 - u) \) 有极大值。</p>
+          <p>即当 \( \cos\theta = \dfrac{1}{2} \) 时，\( T \) 有最小值，且</p>
+          <div class="formula">\[ T_{\min} = \frac{4 G R}{L} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>（1）绳子的拉力为 \( T = \dfrac{G R}{L(1 - \cos\theta)\cos\theta} \)；（2）当 \( \theta = 60^\circ \) 时，绳子的拉力有最小值 \( \dfrac{4 G R}{L} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s5-4.html">
+        <span class="dir-label">上一节</span>
+        四、用定和求积原理求解物理极值
+      </a>
+      <a class="next" href="s5-6.html">
+        <span class="dir-label">下一节</span>
+        六、用几何法求解物理极值
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <polyline points="220.0,80.0 220.0,120.0 180.0,160.0 180.0,320.0 320.0,320.0 320.0,160.0 280.0,120.0 280.0,80.0 220.0,80.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polyline points="185.0,165.0 315.0,165.0 315.0,315.0 185.0,315.0 185.0,165.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="250" y="250" font-size="16" fill="#2563eb" text-anchor="middle">V₁</text>
+  <text x="250" y="275" font-size="16" fill="#2563eb" text-anchor="middle">m</text>
+  <circle cx="250" cy="50" r="28" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="250" y="55" font-size="13" fill="#2563eb" text-anchor="middle">ΔV</text>
+  <text x="250" y="35" font-size="13" fill="#dc2626" text-anchor="middle">Δm</text>
+  <line x1="250" y1="80" x2="250.0" y2="78.0" stroke="#dc2626" stroke-width="1.5"/>
+  <polygon points="250.0,72.0 247.5,78.0 252.5,78.0" fill="#dc2626"/>
+  <text x="340" y="200" font-size="13" fill="#6b7280" text-anchor="start">图 12-10</text>
+</svg>

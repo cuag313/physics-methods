@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="380" fill="#fff"/>
+<circle cx="300" cy="50" r="4" fill="#1f2937"/>
+<text x="280" y="42" font-size="14" fill="#1f2937" text-anchor="start">O</text>
+<line x1="300" y1="50" x2="500" y2="50" stroke="#1f2937" stroke-width="2"/>
+<circle cx="500" cy="50" r="8" fill="#1f2937"/>
+<text x="512" y="45" font-size="13" fill="#1f2937" text-anchor="start">A</text>
+<rect x="296" y="142" width="8" height="16" fill="#4b5563"/>
+<text x="312" y="155" font-size="13" fill="#1f2937" text-anchor="start">C</text>
+<line x1="300" y1="50" x2="300" y2="250" stroke="#1f2937" stroke-width="2"/>
+<circle cx="300" cy="250" r="8" fill="#1f2937"/>
+<path d="M 300 250 A 100 100 0 0 1 400 150" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+<line x1="320" y1="50" x2="320" y2="150" stroke="#2563eb" stroke-width="1.2"/>
+<text x="328" y="100" font-size="12" fill="#2563eb" font-style="italic" text-anchor="start">h</text>
+<circle cx="300" cy="50" r="8" fill="#dc2626"/>
+<text x="275" y="45" font-size="13" fill="#dc2626" text-anchor="start">B</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-32</text>
+</svg>

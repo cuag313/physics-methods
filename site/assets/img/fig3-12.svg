@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-12 矩形物体 -->
+  <line x1="120" y1="300" x2="580" y2="300" stroke="#4b5563" stroke-width="2"/>
+  <line x1="139.16666666666666" y1="300" x2="133.16666666666666" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="177.5" y1="300" x2="171.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="215.83333333333334" y1="300" x2="209.83333333333334" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="254.16666666666669" y1="300" x2="248.16666666666669" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="292.5" y1="300" x2="286.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="330.83333333333337" y1="300" x2="324.83333333333337" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="369.1666666666667" y1="300" x2="363.1666666666667" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="407.5" y1="300" x2="401.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="445.83333333333337" y1="300" x2="439.83333333333337" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="484.1666666666667" y1="300" x2="478.1666666666667" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="522.5" y1="300" x2="516.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="560.8333333333334" y1="300" x2="554.8333333333334" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <rect x="220" y="260" width="180" height="40" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="300" y="285" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">a</text>
+  <text x="208" y="285" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">b</text>
+  <rect x="440" y="130" width="40" height="170" fill="none" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="455" y="120" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">a</text>
+  <text x="492" y="220" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">b</text>
+  <text x="350" y="345" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-12</text>
+</svg>

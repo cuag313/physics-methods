@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>五、利用 W=Pt 求解变力做功问题 | 第三章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="利用 W=Pt 求解变力做功问题：恒定功率下牵引力做功。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第三章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第三章 求解变力做功问题的八种特殊方法</a><span class="sep">/</span>
+      五、利用 \(W = Pt\) 求解变力做功问题
+    </nav>
+
+    <article>
+      <h1>五、利用 \(W = Pt\) 求解变力做功问题</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>汽车恒定功率行驶——求最大速度</h3>
+        <p class="problem-statement">
+          一辆汽车的质量是 \( 10^4\,\mathrm{kg} \)，该车从静止开始以恒定的功率行驶，经过 \( 40\,\mathrm{s} \)，前进 \( 400\,\mathrm{m} \)，速度达到最大值。如果车受的阻力始终是车重的 \( 0.05 \) 倍，问车的最大速度是多少。
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>汽车在运动过程中，功率恒定，速度增加，所以牵引力不断减小。当减小到与阻力相等时速度达到最大值。汽车所受阻力是恒力，牵引力是变力，牵引力做功不能直接用公式 \( W = Fs \) 来求解，但可用公式 \( W = Pt \) 来求解。因为汽车达到最大速度时牵引力等于阻力，故有</p>
+          <div class="formula">\[ P = Fv_m = fv_m \]</div>
+          <p>牵引力做的功为</p>
+          <div class="formula">\[ W_P = Pt = fv_m t \]</div>
+          <p>设阻力 \( f \) 做的功为 \( W_f \)，由动能定理可知</p>
+          <div class="formula">\[ W_P - W_f = \frac{1}{2}mv_m^2 \]</div>
+          <p>因为</p>
+          <div class="formula">\[ W_P = Fv_m t \]</div>
+          <div class="formula">\[ W_f = fs,\quad f = kmg \]</div>
+          <p>所以</p>
+          <div class="formula">\[ fv_m t - fs = \frac{1}{2}mv_m^2 \]</div>
+          <div class="formula">\[ kmgv_m t - kmgs = \frac{1}{2}mv_m^2 \]</div>
+          <div class="formula">\[ kgv_m t - kgs = \frac{1}{2}v_m^2 \]</div>
+          <p>将 \( k = 0.05 \)、\( g = 10\,\mathrm{m/s^2} \)、\( t = 40\,\mathrm{s} \)、\( s = 400\,\mathrm{m} \) 代入上式中得</p>
+          <div class="formula">\[ v_m^2 - 40v_m + 400 = 0 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ v_m = 20\,\mathrm{m/s} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>此汽车的最大速度为 \( 20\,\mathrm{m/s} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>机车恒定功率起动——求功率和阻力系数</h3>
+        <p class="problem-statement">
+          质量 \( m = 500\,\mathrm{T} \) 的机车，以恒定的功率从静止出发，经 \( t = 5\,\mathrm{min} \) 行驶 \( s = 2.25\,\mathrm{km} \) 后，速度达到最大值 \( v_m = 54\,\mathrm{km/h} \)。试求：<br>
+          （1）机车的功率；<br>
+          （2）机车所受阻力的阻力系数。
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span><b>（1）</b>因机车功率 \( P \) 恒定，牵引力 \( F \) 由大变小直到与阻力 \( f \) 相等，速度达到 \( v_m \)。在机车的运动过程中，牵引力 \( F \) 是变力，变力 \( F \) 做的功不能直接用 \( W = Fs \) 求解，但可用 \( W = Pt \) 求解。况且机车的运动是变加速运动，用牛顿运动定律求解则很困难，用动能定理求解则较为方便。</p>
+          <p>设牵引力 \( F \) 做的功为 \( W_F \)，阻力 \( f \) 做的功为 \( W_f \)，由动能定理可知</p>
+          <div class="formula">\[ W_F - W_f = \Delta E_k \]</div>
+          <div class="formula-row">
+            <div class="f-body">\[ Pt - fs = \frac{1}{2}mv_m^2 \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>当机车速度达到最大值时，机车匀速运动有</p>
+          <div class="formula">\[ F = f \]</div>
+          <p>故有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ P = Fv_m = fv_m \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>将②式代入①式得</p>
+          <div class="formula">\[ Pt - \frac{Ps}{v_m} = \frac{1}{2}mv_m^2 \]</div>
+          <div class="formula">\[ P = \frac{mv_m^3}{2(v_m t - s)} = \frac{500\times 10^3\times 15^3}{2(15\times 300 - 2.25\times 10^3)} = 375\times 10^3\,\mathrm{W} \]</div>
+          <p><b>（2）</b>又因为 \( f = kmg \)，代入②式得</p>
+          <div class="formula">\[ P = kmgv_m \]</div>
+          <p>所以</p>
+          <div class="formula">\[ k = \frac{P}{mgv_m} = \frac{375\times 10^3}{500\times 10^3\times 10\times 15} = 0.005 \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>机车的功率为 \( 375\,\mathrm{kW} \)，阻力系数为 \( 0.005 \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s3-4.html">
+        <span class="dir-label">上一节</span>
+        四、用功能原理求解变力做功问题
+      </a>
+      <a class="next" href="s3-6.html">
+        <span class="dir-label">下一节</span>
+        六、用数列求和公式求解变力做功问题
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

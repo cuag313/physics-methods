@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <path d="M 60 80 L 200 300" fill="none" stroke="#1f2937" stroke-width="3"/>
+  <text x="45" y="72" font-size="15" fill="#1f2937" font-style="italic">A</text>
+  <circle cx="60" cy="80" r="4" fill="#1f2937"/>
+  <line x1="200" y1="300" x2="280" y2="300" stroke="#1f2937" stroke-width="3"/>
+  <text x="225" y="325" font-size="14" fill="#1f2937" font-style="italic">B</text>
+  <path d="M 280 300 A 80 80 0 1 1 440 300" fill="none" stroke="#1f2937" stroke-width="3"/>
+  <path d="M 440 300 L 520 300" fill="none" stroke="#1f2937" stroke-width="3"/>
+  <circle cx="320" cy="222" r="3" fill="#1f2937"/>
+  <text x="300" y="212" font-size="14" fill="#1f2937" font-style="italic">C</text>
+  <circle cx="400" cy="222" r="3" fill="#1f2937"/>
+  <text x="408" y="212" font-size="14" fill="#1f2937" font-style="italic">D</text>
+  <line x1="320" y1="222" x2="400" y2="222" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="528" y="295" font-size="15" fill="#1f2937" font-style="italic">E</text>
+  <line x1="60" y1="80" x2="60" y2="300" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="35" y="195" font-size="15" fill="#1f2937" font-style="italic">h</text>
+  <text x="340" y="350" font-size="14" fill="#1f2937" font-style="italic">R</text>
+  <line x1="40" y1="300" x2="640" y2="300" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="310" y="395" font-size="14" fill="#6b7280">图 5-14</text>
+</svg>

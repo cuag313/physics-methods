@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-22 外力 F-x 图象 -->
+  <line x1="140" y1="220" x2="634.5" y2="220.0" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="640.0,220.0 634.5,225.0 634.5,215.0" fill="#1f2937"/>
+  <text x="650" y="225" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">x(m)</text>
+  <line x1="140" y1="220" x2="140.0" y2="45.5" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="140.0,40.0 145.0,45.5 135.0,45.5" fill="#1f2937"/>
+  <line x1="140" y1="220" x2="140.0" y2="334.5" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="140.0,340.0 135.0,334.5 145.0,334.5" fill="#1f2937"/>
+  <text x="118" y="32" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">F(N)</text>
+  <text x="122" y="240" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">O</text>
+  <text x="108" y="75" font-size="12" fill="#1f2937" text-anchor="start">6</text>
+  <line x1="136" y1="70" x2="144" y2="70" stroke="#1f2937" stroke-width="1"/>
+  <text x="108" y="125" font-size="12" fill="#1f2937" text-anchor="start">4</text>
+  <line x1="136" y1="120" x2="144" y2="120" stroke="#1f2937" stroke-width="1"/>
+  <text x="108" y="175" font-size="12" fill="#1f2937" text-anchor="start">2</text>
+  <line x1="136" y1="170" x2="144" y2="170" stroke="#1f2937" stroke-width="1"/>
+  <text x="108" y="275" font-size="12" fill="#1f2937" text-anchor="start">-2</text>
+  <line x1="136" y1="270" x2="144" y2="270" stroke="#1f2937" stroke-width="1"/>
+  <text x="108" y="325" font-size="12" fill="#1f2937" text-anchor="start">-4</text>
+  <line x1="136" y1="320" x2="144" y2="320" stroke="#1f2937" stroke-width="1"/>
+  <text x="108" y="375" font-size="12" fill="#1f2937" text-anchor="start">-6</text>
+  <line x1="136" y1="370" x2="144" y2="370" stroke="#1f2937" stroke-width="1"/>
+  <text x="205" y="242" font-size="12" fill="#1f2937" text-anchor="start">1</text>
+  <line x1="210" y1="216" x2="210" y2="224" stroke="#1f2937" stroke-width="1"/>
+  <text x="275" y="242" font-size="12" fill="#1f2937" text-anchor="start">2</text>
+  <line x1="280" y1="216" x2="280" y2="224" stroke="#1f2937" stroke-width="1"/>
+  <text x="345" y="242" font-size="12" fill="#1f2937" text-anchor="start">3</text>
+  <line x1="350" y1="216" x2="350" y2="224" stroke="#1f2937" stroke-width="1"/>
+  <text x="415" y="242" font-size="12" fill="#1f2937" text-anchor="start">4</text>
+  <line x1="420" y1="216" x2="420" y2="224" stroke="#1f2937" stroke-width="1"/>
+  <text x="485" y="242" font-size="12" fill="#1f2937" text-anchor="start">5</text>
+  <line x1="490" y1="216" x2="490" y2="224" stroke="#1f2937" stroke-width="1"/>
+  <text x="555" y="242" font-size="12" fill="#1f2937" text-anchor="start">6</text>
+  <line x1="560" y1="216" x2="560" y2="224" stroke="#1f2937" stroke-width="1"/>
+  <line x1="140" y1="70" x2="280" y2="70" stroke="#1f2937" stroke-width="2.5"/>
+  <line x1="280" y1="70" x2="420" y2="320" stroke="#1f2937" stroke-width="2.5"/>
+  <line x1="420" y1="320" x2="560" y2="320" stroke="#1f2937" stroke-width="2.5"/>
+  <circle cx="140" cy="70" r="3" fill="#1f2937"/>
+  <text x="125" y="62" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">A</text>
+  <circle cx="280" cy="70" r="3" fill="#1f2937"/>
+  <text x="275" y="58" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">B</text>
+  <circle cx="364" cy="220" r="3" fill="#1f2937"/>
+  <text x="359" y="238" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">C</text>
+  <circle cx="420" cy="320" r="3" fill="#1f2937"/>
+  <text x="415" y="338" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">D</text>
+  <circle cx="560" cy="320" r="3" fill="#1f2937"/>
+  <text x="568" y="325" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">E</text>
+  <circle cx="420" cy="220" r="3" fill="#1f2937"/>
+  <text x="415" y="212" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">F</text>
+  <circle cx="560" cy="220" r="3" fill="#1f2937"/>
+  <text x="565" y="212" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">G</text>
+  <line x1="364" y1="220" x2="364" y2="70" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="420" y1="320" x2="420" y2="220" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="560" y1="320" x2="560" y2="220" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="340" y="385" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-22</text>
+</svg>

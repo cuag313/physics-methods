@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-17 滑轮组台板 -->
+  <line x1="200" y1="55" x2="500" y2="55" stroke="#4b5563" stroke-width="2"/>
+  <line x1="215.0" y1="55" x2="209.0" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="245.0" y1="55" x2="239.0" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="275.0" y1="55" x2="269.0" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="305.0" y1="55" x2="299.0" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="335.0" y1="55" x2="329.0" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="365.0" y1="55" x2="359.0" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="395.0" y1="55" x2="389.0" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="425.0" y1="55" x2="419.0" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="455.0" y1="55" x2="449.0" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="485.0" y1="55" x2="479.0" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <circle cx="340" cy="110" r="25" fill="none" stroke="#1f2937" stroke-width="2.2"/>
+  <circle cx="340" cy="110" r="3" fill="#1f2937"/>
+  <line x1="340" y1="55" x2="340" y2="85" stroke="#1f2937" stroke-width="3"/>
+  <circle cx="340" cy="270" r="25" fill="none" stroke="#1f2937" stroke-width="2.2"/>
+  <circle cx="340" cy="270" r="3" fill="#1f2937"/>
+  <line x1="275" y1="55" x2="275" y2="270" stroke="#1f2937" stroke-width="2"/>
+  <path d="M 275 270 A 65 38 0 0 0 405 270" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <line x1="405" y1="270" x2="405" y2="110" stroke="#1f2937" stroke-width="2"/>
+  <path d="M 405 110 A 65 38 0 0 1 440 155" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <line x1="440" y1="155" x2="440" y2="290" stroke="#1f2937" stroke-width="2"/>
+  <line x1="340" y1="295" x2="270" y2="340" stroke="#1f2937" stroke-width="2.5"/>
+  <line x1="340" y1="295" x2="410" y2="340" stroke="#1f2937" stroke-width="2.5"/>
+  <line x1="270" y1="340" x2="410" y2="340" stroke="#1f2937" stroke-width="2.5"/>
+  <line x1="340" y1="295" x2="340" y2="270" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="340" cy="310" r="8" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="340" y1="318" x2="340" y2="335" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="340" y1="322" x2="355" y2="310" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="340" y1="322" x2="325" y2="330" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="340" y1="335" x2="330" y2="340" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="340" y1="335" x2="350" y2="340" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="220" y1="270" x2="220" y2="340" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="220" y1="275" x2="220.0" y2="296.1" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="220.0,300.0 216.5,296.1 223.5,296.1" fill="#2563eb"/>
+  <line x1="220" y1="335" x2="220.0" y2="313.9" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="220.0,310.0 223.5,313.9 216.5,313.9" fill="#2563eb"/>
+  <text x="196" y="310" font-size="13" fill="#2563eb" font-style="italic" text-anchor="start">1m</text>
+  <text x="340" y="385" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-17</text>
+</svg>

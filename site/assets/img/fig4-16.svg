@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图4-16 F-t图象 -->
+  <line x1="150" y1="240" x2="150.0" y2="54.8" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="150,50 145.2,43.6 154.8,43.6" fill="#1f2937"/>
+  <line x1="150" y1="240" x2="515.2" y2="240.0" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="520,240 526.4,235.2 526.4,244.8" fill="#1f2937"/>
+  <text x="138" y="45" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">F (N)</text>
+  <text x="525" y="245" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">t (s)</text>
+  <text x="135" y="255" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <line x1="150" y1="240" x2="491.0" y2="85" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+  <line x1="205" y1="237" x2="205" y2="243" stroke="#1f2937" stroke-width="1" stroke-linecap="round"/>
+  <text x="205" y="256" font-size="13" fill="#1f2937" text-anchor="middle">1</text>
+  <line x1="260" y1="237" x2="260" y2="243" stroke="#1f2937" stroke-width="1" stroke-linecap="round"/>
+  <text x="260" y="256" font-size="13" fill="#1f2937" text-anchor="middle">2</text>
+  <line x1="315" y1="237" x2="315" y2="243" stroke="#1f2937" stroke-width="1" stroke-linecap="round"/>
+  <text x="315" y="256" font-size="13" fill="#1f2937" text-anchor="middle">3</text>
+  <line x1="370" y1="237" x2="370" y2="243" stroke="#1f2937" stroke-width="1" stroke-linecap="round"/>
+  <text x="370" y="256" font-size="13" fill="#1f2937" text-anchor="middle">4</text>
+  <line x1="425" y1="237" x2="425" y2="243" stroke="#1f2937" stroke-width="1" stroke-linecap="round"/>
+  <text x="425" y="256" font-size="13" fill="#1f2937" text-anchor="middle">5</text>
+  <line x1="480" y1="237" x2="480" y2="243" stroke="#1f2937" stroke-width="1" stroke-linecap="round"/>
+  <text x="480" y="256" font-size="13" fill="#1f2937" text-anchor="middle">6</text>
+  <line x1="147" y1="190" x2="153" y2="190" stroke="#1f2937" stroke-width="1" stroke-linecap="round"/>
+  <text x="142" y="194" font-size="13" fill="#1f2937" text-anchor="end">10</text>
+  <line x1="147" y1="140" x2="153" y2="140" stroke="#1f2937" stroke-width="1" stroke-linecap="round"/>
+  <text x="142" y="144" font-size="13" fill="#1f2937" text-anchor="end">20</text>
+  <line x1="147" y1="90" x2="153" y2="90" stroke="#1f2937" stroke-width="1" stroke-linecap="round"/>
+  <text x="142" y="94" font-size="13" fill="#1f2937" text-anchor="end">30</text>
+  <line x1="260" y1="240" x2="260" y2="190" stroke="#9ca3af" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <line x1="150" y1="190" x2="260" y2="190" stroke="#9ca3af" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <line x1="480" y1="240" x2="480" y2="90" stroke="#9ca3af" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <line x1="150" y1="90" x2="480" y2="90" stroke="#9ca3af" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <circle cx="260" cy="190" r="3" fill="#1f2937"/>
+  <circle cx="480" cy="90" r="3" fill="#1f2937"/>
+  <text x="330" y="285" font-size="14" fill="#6b7280" text-anchor="middle">图 4-16</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="360" fill="#fff"/>
+<line x1="270" y1="60" x2="270" y2="320" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="330" y1="60" x2="330" y2="320" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="270" y1="320" x2="330" y2="320" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="272" y="140" width="56" height="60" fill="#9ca3af" fill-opacity="0.5" stroke="#4b5563" stroke-width="1"/>
+<text x="340" y="175" font-size="13" fill="#6b7280" font-style="italic" text-anchor="start">h</text>
+<rect x="272" y="200" width="56" height="118" fill="#dbeafe" fill-opacity="0.3"/>
+<text x="340" y="265" font-size="13" fill="#6b7280" font-style="italic" text-anchor="start">a</text>
+<text x="230" y="110" font-size="12" fill="#6b7280" text-anchor="start">开口端</text>
+<line x1="270" y1="60" x2="330" y2="60" stroke="#4b5563" stroke-width="2"/>
+<text x="120" y="175" font-size="13" fill="#1f2937" text-anchor="start">p₁ = H + h</text>
+<text x="120" y="200" font-size="13" fill="#1f2937" text-anchor="start">V₁ = aS</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-34</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="100" y1="80" x2="100" y2="340" stroke="#1f2937" stroke-width="3"/>
+  <circle cx="100" cy="200" r="4" fill="#1f2937"/>
+  <text x="85" y="215" font-size="14" fill="#1f2937" font-style="italic">O</text>
+  <line x1="100" y1="200" x2="440" y2="200" stroke="#1f2937" stroke-width="4"/>
+  <text x="448" y="195" font-size="14" fill="#1f2937" font-style="italic">B</text>
+  <circle cx="280" cy="200" r="4" fill="#1f2937"/>
+  <text x="272" y="222" font-size="13" fill="#1f2937" font-style="italic">C</text>
+  <line x1="280" y1="200" x2="280" y2="290" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="280,290 276,281 284,281" fill="#dc2626"/>
+  <text x="288" y="305" font-size="14" fill="#dc2626" font-style="italic">G</text>
+  <line x1="440" y1="200" x2="540" y2="80" stroke="#1f2937" stroke-width="1.5"/>
+  <path d="M 392.4 172.5 A 55 55 0 0 1 385.0 200.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="385" y="175" font-size="13" fill="#2563eb" font-style="italic">θ</text>
+  <text x="310" y="378" font-size="14" fill="#6b7280">图 5-62</text>
+</svg>

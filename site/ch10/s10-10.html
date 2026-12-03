@@ -1,0 +1,218 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>十、感应电荷的等效计算法 | 第十章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="感应电荷的等效计算法：静电平衡下感应电荷场强的等效求法、镜像法求感应电荷与作用力。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十章 等效法解题技巧</a><span class="sep">/</span>
+      十、感应电荷的等效计算法
+    </nav>
+
+    <article>
+      <h1>十、感应电荷的等效计算法</h1>
+          <p>处于静电平衡状态下的导体，其内部场强处处为零。利用这一特点，可以把感应电荷在导体内某点产生的场强，等效为外电场（点电荷）在该点产生的场强的反向量，从而使问题简化。</p>
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>导体棒内中点处感应电荷的场强</h3>
+                  <p class="problem-statement">
+          长为 \( L \) 的导体棒原不带电，现将一带电量为 \( q \) 的点电荷放在距离棒的左端 \( R \) 处，如图 10-43 所示。当达到静电平衡后，求棒上感应电荷在棒内中点处产生的场强大小。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-43.svg" alt="例1 导体棒感应电荷">
+          <figcaption>图 10-43　点电荷与导体棒</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>要求出棒上感应电荷在棒内中点处产生的场强的大小，就要知道棒上感应电荷的分布规律。但即使我们知道了棒上感应电荷的分布规律，也不能用初等数学的知识来求此感应电荷在棒内中点处场强的大小，但可联系我们所熟悉的物理知识，用等效的方法来求解此问题。</p>
+          <p>当金属棒达到静电平衡后，棒上感应电荷和点电荷 \( q \) 在棒内任何一点所产生的合场强一定为零。可知感应电荷在棒内任一点所产生的场强一定与点电荷 \( q \) 在该处产生的场强大小相等，方向相反。这样，求感应电荷在棒内中点处产生的场强的大小，就可以通过点电荷 \( q \) 在该点产生的场强的大小来等效解决。</p>
+          <p>点电荷 \( q \) 在棒内中点处产生的场强大小为</p>
+          <div class="formula">\\[ E = \frac{kq}{\left(R + \frac{L}{2}\right)^2} \]</div>
+          <p>故棒上感应电荷在棒内中点处产生的场强大小为</p>
+          <div class="formula">\\[ E = \frac{kq}{\left(R + \frac{L}{2}\right)^2} \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          感应电荷在棒内中点处的场强大小为 \( \dfrac{kq}{(R + L/2)^2} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>金属圆盘上感应电荷的附加电场线</h3>
+                  <p class="problem-statement">
+          如图 10-44 所示，在孤立点电荷 \( +Q \) 的电场中，金属圆盘 \( A \) 处于静电平衡状态。若金属圆盘平面与点电荷在同一平面内，画出圆盘内由盘上感应电荷形成的附加电场的三条电力线（用实线表示电力线，要求严格作图），并说明原理。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-44.svg" alt="例2 金属圆盘">
+          <figcaption>图 10-44　点电荷与金属圆盘</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>要画出金属圆盘上的感应电荷在盘内形成的附加电场的电力线，就要知道盘上的感应电荷的分布规律。而题中没有明确告诉我们盘上感应电荷的分布规律，但我们知道，处于静电平衡状态下的导体，其内部场强处处为零，也就是点电荷 \( +Q \) 与金属盘上的感应电荷在圆盘内产生的合场强处处为零，即点电荷在圆盘内某点产生的场强与感应电荷在盘内该点产生的场强大小相等，方向相反。如果用电力线表示这两个场强时，则形状完全相同，但方向恰好相反。因此只要确定出点电荷在圆盘内产生的电场的电力线的形状，也就可以确定出金属圆盘上的感应电荷在盘内产生电场的电力线的形状和方向，如图 10-45 所示。这种方法叫做等效作图法。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-45.svg" alt="例2 等效电力线">
+          <figcaption>图 10-45　感应电荷附加电场的电力线</figcaption>
+        </figure>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          感应电荷附加电场的电力线与点电荷在盘内的电力线形状相同、方向相反，如图 10-45 所示。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>点电荷与接地导体面的镜像法</h3>
+                  <p class="problem-statement">
+          点电荷 \( q \) 距离无限大接地导体面为 \( h \)，如图 10-46 所示。求：<br>
+          （1）总共感应的电荷 \( Q \)；<br>
+          （2）点电荷 \( q \) 与感应电荷 \( Q \) 的作用力。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-46.svg" alt="例3 镜像电荷">
+          <figcaption>图 10-46　点电荷与接地导体面</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>感应电荷以 \( O \) 为圆心、以 \( OA \) 为轴对称分布，这种分布虽然对称，但不均匀，故不易用初等方法求解。但我们可以把感应电荷看作集中在 \( q \) 的镜像对称点 \( q' \) 上。由于导体接地，这两个电荷在平面上各点产生的电势均为零。这样把 \( q \) 与感应电荷在空间的电场分布，等效为 \( q \) 与 \( -q \) 的电场分布（在平面上方）。</p>
+          <p><b>（1）</b>要使平面上的电势各点为零，则等效电荷与点电荷 \( q \) 相对平面对称，在平面下方的 \( B \) 点，且 \( Q = -q \)。</p>
+          <p><b>（2）</b>\( q \) 与感应电荷的作用力等效为 \( q \) 与 \( -q \) 两个点电荷之间的作用力，且</p>
+          <div class="formula">\\[ F = \frac{kq^2}{(2h)^2} = \frac{kq^2}{4h^2} \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          （1）\( Q = -q \)。（2）作用力为 \( \dfrac{kq^2}{4h^2} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>两正交接地导电平面上点电荷的作用力</h3>
+                  <p class="problem-statement">
+          如图 10-47 所示，两块无限大导电平面 \( OA \)、\( OB \) 相互垂直，整个平面接地。现在将点电荷 \( q \) 置于距两平面均为 \( a \) 的点上，试求作用在该点电荷上的作用力的大小。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-47.svg" alt="例4 两正交平面">
+          <figcaption>图 10-47　两正交接地导电平面</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>要求 \( q \) 受到的作用力，则应考虑到两个面上的感应电荷对 \( q \) 的作用力。这些感应电荷也有一定的位置和强弱。引入等效电荷之后，要不影响原电场和电势的分布。</p>
+          <p>为了使 \( OA \) 的电势为零，引入一个点电荷 \( q_1 \)，且 \( q_1 = -q \)，\( q_1 \) 距 \( OA \) 也为 \( a \)。为了使 \( OB \) 电势为零，引入一点电荷 \( q_2 \)，且 \( q_2 = -q \)，距 \( OB \) 也为 \( a \)。但是引入 \( q_2 \) 后，为了使 \( OA \) 电势仍然为零，则必须引入第三个点电荷 \( q_3 \)，且 \( q_3 = +q \)，\( q_3 \) 与 \( q_2 \) 关于 \( OA \) 对称，同理保证 \( OB \) 的电势仍为零，如图 10-48 所示。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-48.svg" alt="例4 镜像电荷系">
+          <figcaption>图 10-48　三个镜像电荷</figcaption>
+        </figure>
+          <p>所以 \( q \) 与感应电荷间的作用力可以等效为 \( q \) 与 \( q_1 \)、\( q_2 \)、\( q_3 \) 之间的作用力。故有</p>
+          <div class="formula">\\[ F = \frac{kq^2}{(2a)^2} + \frac{kq^2}{(2a)^2} - \frac{kq^2}{(2\sqrt{2}\,a)^2} \]</div>
+          <div class="formula">\\[ = \left(2 - \frac{1}{2}\right)\frac{kq^2}{4a^2} = \frac{3kq^2}{8a^2} \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          作用在点电荷上的力的大小为 \( \dfrac{3kq^2}{8a^2} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+﻿
+    </article>
+
+    <nav class="page-nav">
+      <a href="s10-9.html">
+        <span class="dir-label">上一节</span>
+        九、等效电阻
+      </a>
+      <a class="next" href="exercise10.html">
+        <span class="dir-label">下一节</span>
+        练习题（十）
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图1-30 两球两绳悬挂：△OAB 为正三角形，OA=AB=OB -->
+  <!-- 天花板 -->
+  <line x1="280" y1="46" x2="400" y2="46" stroke="#4b5563" stroke-width="2.5"/>
+  <g stroke="#9ca3af" stroke-width="1.1">
+    <line x1="290" y1="46" x2="282" y2="34"/><line x1="315" y1="46" x2="307" y2="34"/>
+    <line x1="340" y1="46" x2="332" y2="34"/><line x1="365" y1="46" x2="357" y2="34"/>
+    <line x1="390" y1="46" x2="382" y2="34"/>
+  </g>
+  <!-- 竖直虚线 O—E—F -->
+  <line x1="340" y1="62" x2="340" y2="260" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <!-- 两球 -->
+  <circle cx="309" cy="196" r="60" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="425" cy="165" r="60" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+  <!-- 点 O、D、C、B、A -->
+  <circle cx="340" cy="62" r="4" fill="#1f2937"/>
+  <text x="332" y="52" font-size="15" fill="#1f2937" font-style="italic">O</text>
+  <circle cx="324" cy="138" r="3" fill="#1f2937"/>
+  <text x="308" y="132" font-size="14" fill="#1f2937" font-style="italic">D</text>
+  <circle cx="383" cy="123" r="3" fill="#1f2937"/>
+  <text x="390" y="116" font-size="14" fill="#1f2937" font-style="italic">C</text>
+  <text x="290" y="208" font-size="15" fill="#1f2937" font-style="italic">B</text>
+  <text x="436" y="172" font-size="15" fill="#1f2937" font-style="italic">A</text>
+  <!-- 绳 OD、OC -->
+  <line x1="340" y1="62" x2="324" y2="138" stroke="#4b5563" stroke-width="2"/>
+  <line x1="340" y1="62" x2="383" y2="123" stroke="#4b5563" stroke-width="2"/>
+  <!-- 三角形 OAB 辅助线 -->
+  <line x1="340" y1="62" x2="309" y2="196" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="340" y1="62" x2="425" y2="165" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="309" y1="196" x2="425" y2="165" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <!-- E、F 垂足 -->
+  <text x="344" y="162" font-size="14" fill="#1f2937" font-style="italic">E</text>
+  <text x="344" y="212" font-size="14" fill="#1f2937" font-style="italic">F</text>
+  <line x1="425" y1="165" x2="340" y2="165" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="309" y1="196" x2="340" y2="196" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M 340 173 L 348 173 L 348 165" fill="none" stroke="#6b7280" stroke-width="1.1"/>
+  <path d="M 340 188 L 332 188 L 332 196" fill="none" stroke="#6b7280" stroke-width="1.1"/>
+  <!-- P 悬于 B、Q 悬于 A -->
+  <line x1="309" y1="256" x2="309" y2="300" stroke="#4b5563" stroke-width="2"/>
+  <polygon points="309,310 301,294 317,294" fill="#4b5563"/>
+  <text x="309" y="328" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">P</text>
+  <line x1="425" y1="225" x2="425" y2="300" stroke="#4b5563" stroke-width="2"/>
+  <polygon points="425,310 417,294 433,294" fill="#4b5563"/>
+  <text x="425" y="328" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">Q</text>
+  <!-- α 在 O（OD 与竖直） -->
+  <path d="M 340 108 A 46 46 0 0 0 328 105" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="312" y="102" font-size="13" fill="#2563eb" font-style="italic">α</text>
+  <!-- β 在 O（竖直与 OC） -->
+  <path d="M 340 108 A 46 46 0 0 1 358 100" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="364" y="96" font-size="13" fill="#2563eb" font-style="italic">β</text>
+  <text x="340" y="368" font-size="14" fill="#6b7280" text-anchor="middle">图 1-30</text>
+</svg>

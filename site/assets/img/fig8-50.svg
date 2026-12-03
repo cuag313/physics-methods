@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="340" fill="#fff"/>
+<line x1="200" y1="220" x2="560" y2="220" stroke="#1f2937" stroke-width="2"/><polygon points="560.0,220.0 550.9,224.1 550.9,215.9" fill="#1f2937"/>
+<text x="570" y="225" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">x</text>
+<circle cx="260" cy="220" r="5" fill="#dc2626"/>
+<circle cx="460" cy="220" r="5" fill="#dc2626"/>
+<text x="248" y="240" font-size="13" fill="#1f2937" text-anchor="start">M</text>
+<text x="465" y="240" font-size="13" fill="#1f2937" text-anchor="start">N</text>
+<path d="M 260 220 A 120 120 0 1 1 460 220" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+<circle cx="360" cy="120" r="4" fill="#1f2937"/>
+<text x="352" y="112" font-size="12" fill="#1f2937" text-anchor="start">O₁</text>
+<line x1="360" y1="120" x2="260" y2="220" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="360" y1="120" x2="460" y2="220" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="345" y="200" font-size="11" fill="#2563eb" font-style="italic" text-anchor="start">R</text>
+<text x="330" y="95" font-size="11" fill="#2563eb" text-anchor="start">120°</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-50</text>
+</svg>

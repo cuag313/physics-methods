@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图1-21 解法二：以 O 为转轴，力臂 AE、CF、BD -->
+  <!-- 天花板 -->
+  <line x1="270" y1="38" x2="410" y2="38" stroke="#4b5563" stroke-width="2.5"/>
+  <g stroke="#9ca3af" stroke-width="1.1">
+    <line x1="280" y1="38" x2="272" y2="26"/><line x1="305" y1="38" x2="297" y2="26"/>
+    <line x1="330" y1="38" x2="322" y2="26"/><line x1="355" y1="38" x2="347" y2="26"/>
+    <line x1="380" y1="38" x2="372" y2="26"/><line x1="405" y1="38" x2="397" y2="26"/>
+  </g>
+  <!-- 竖直虚线（过 O，力臂基准） -->
+  <line x1="340" y1="55" x2="340" y2="330" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <!-- 点 O -->
+  <circle cx="340" cy="55" r="4" fill="#1f2937"/>
+  <text x="332" y="45" font-size="15" fill="#1f2937" font-style="italic">O</text>
+  <!-- 绳 OA、OB -->
+  <line x1="340" y1="55" x2="288" y2="253" stroke="#4b5563" stroke-width="2"/>
+  <line x1="340" y1="55" x2="481" y2="201" stroke="#4b5563" stroke-width="2"/>
+  <!-- 杆 AB -->
+  <line x1="288" y1="253" x2="481" y2="201" stroke="#1f2937" stroke-width="7" stroke-linecap="round"/>
+  <!-- 点 A、B、C -->
+  <circle cx="288" cy="253" r="4" fill="#1f2937"/>
+  <text x="272" y="268" font-size="15" fill="#1f2937" font-style="italic">A</text>
+  <circle cx="481" cy="201" r="4" fill="#1f2937"/>
+  <text x="492" y="198" font-size="15" fill="#1f2937" font-style="italic">B</text>
+  <circle cx="385" cy="227" r="3.5" fill="#1f2937"/>
+  <text x="392" y="232" font-size="14" fill="#1f2937" font-style="italic">C</text>
+  <!-- P 悬于 A、G 悬于 C、Q 悬于 B -->
+  <line x1="288" y1="253" x2="288" y2="312" stroke="#4b5563" stroke-width="2"/>
+  <polygon points="288,322 280,306 296,306" fill="#4b5563"/>
+  <text x="288" y="340" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">P</text>
+  <line x1="385" y1="227" x2="385" y2="312" stroke="#4b5563" stroke-width="2"/>
+  <polygon points="385,322 377,306 393,306" fill="#4b5563"/>
+  <text x="396" y="340" font-size="14" fill="#1f2937" font-style="italic">G</text>
+  <line x1="481" y1="201" x2="481" y2="312" stroke="#4b5563" stroke-width="2"/>
+  <polygon points="481,322 473,306 489,306" fill="#4b5563"/>
+  <text x="481" y="340" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">Q</text>
+  <!-- D、F、E：竖直线上的垂足 -->
+  <text x="346" y="198" font-size="14" fill="#1f2937" font-style="italic">D</text>
+  <text x="346" y="224" font-size="14" fill="#1f2937" font-style="italic">F</text>
+  <text x="346" y="250" font-size="14" fill="#1f2937" font-style="italic">E</text>
+  <!-- 力臂虚线 BD、CF、AE -->
+  <line x1="481" y1="201" x2="340" y2="201" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="385" y1="227" x2="340" y2="227" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="288" y1="253" x2="340" y2="253" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <!-- 直角标 -->
+  <path d="M 340 193 L 348 193 L 348 201" fill="none" stroke="#6b7280" stroke-width="1.1"/>
+  <path d="M 340 219 L 348 219 L 348 227" fill="none" stroke="#6b7280" stroke-width="1.1"/>
+  <path d="M 340 245 L 348 245 L 348 253" fill="none" stroke="#6b7280" stroke-width="1.1"/>
+  <!-- α、β 在 O -->
+  <path d="M 340 110 A 55 55 0 0 0 322 104" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="300" y="100" font-size="13" fill="#2563eb" font-style="italic">α</text>
+  <path d="M 340 110 A 55 55 0 0 1 353 107" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="358" y="104" font-size="13" fill="#2563eb" font-style="italic">β</text>
+  <text x="340" y="388" font-size="14" fill="#6b7280" text-anchor="middle">图 1-21</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图9-5 例4 光滑水平面上的两物体 -->
+  <line x1="40" y1="260" x2="600" y2="260" stroke="#1f2937" stroke-width="2"/>
+  <line x1="40" y1="260" x2="30" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="54" y1="260" x2="44" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="68" y1="260" x2="58" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="82" y1="260" x2="72" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="96" y1="260" x2="86" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="110" y1="260" x2="100" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="124" y1="260" x2="114" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="138" y1="260" x2="128" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="152" y1="260" x2="142" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="166" y1="260" x2="156" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="180" y1="260" x2="170" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="194" y1="260" x2="184" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="208" y1="260" x2="198" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="222" y1="260" x2="212" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="236" y1="260" x2="226" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="250" y1="260" x2="240" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="264" y1="260" x2="254" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="278" y1="260" x2="268" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="292" y1="260" x2="282" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="306" y1="260" x2="296" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="320" y1="260" x2="310" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="334" y1="260" x2="324" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="348" y1="260" x2="338" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="362" y1="260" x2="352" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="376" y1="260" x2="366" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="390" y1="260" x2="380" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="404" y1="260" x2="394" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="418" y1="260" x2="408" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="432" y1="260" x2="422" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="446" y1="260" x2="436" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="460" y1="260" x2="450" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="474" y1="260" x2="464" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="488" y1="260" x2="478" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="502" y1="260" x2="492" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="516" y1="260" x2="506" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="530" y1="260" x2="520" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="544" y1="260" x2="534" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="558" y1="260" x2="548" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="572" y1="260" x2="562" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="586" y1="260" x2="576" y2="272" stroke="#9ca3af" stroke-width="1"/>
+  <rect x="120" y="180" width="140" height="80" rx="4" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+  <text x="178" y="228" font-size="20" fill="#1f2937" text-anchor="middle" font-style="italic">A</text>
+  <text x="178" y="250" font-size="14" fill="#1f2937" text-anchor="middle">m₁</text>
+  <rect x="300" y="180" width="160" height="80" rx="4" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+  <text x="368" y="228" font-size="20" fill="#1f2937" text-anchor="middle" font-style="italic">B</text>
+  <text x="368" y="250" font-size="14" fill="#1f2937" text-anchor="middle">m₂</text>
+  <line x1="470" y1="210" x2="554.0" y2="210.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="560,210 568.0,204.0 568.0,216.0" fill="#dc2626"/>
+  <text x="520" y="196" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">v₀</text>
+  <line x1="100" y1="150" x2="194.0" y2="150.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="200,150 208.0,144.0 208.0,156.0" fill="#dc2626"/>
+  <text x="145" y="136" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">F</text>
+  <text x="320" y="330" font-size="14" fill="#6b7280" text-anchor="middle">图 9-5</text>
+</svg>

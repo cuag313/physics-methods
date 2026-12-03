@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-23 竖立金属棒 -->
+  <line x1="120" y1="320" x2="580" y2="320" stroke="#4b5563" stroke-width="2"/>
+  <line x1="139.16666666666666" y1="320" x2="133.16666666666666" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="177.5" y1="320" x2="171.5" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="215.83333333333334" y1="320" x2="209.83333333333334" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="254.16666666666669" y1="320" x2="248.16666666666669" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="292.5" y1="320" x2="286.5" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="330.83333333333337" y1="320" x2="324.83333333333337" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="369.1666666666667" y1="320" x2="363.1666666666667" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="407.5" y1="320" x2="401.5" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="445.83333333333337" y1="320" x2="439.83333333333337" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="484.1666666666667" y1="320" x2="478.1666666666667" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="522.5" y1="320" x2="516.5" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="560.8333333333334" y1="320" x2="554.8333333333334" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <circle cx="200" cy="320" r="5" fill="#1f2937"/>
+  <text x="178" y="342" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">B</text>
+  <circle cx="480" cy="320" r="5" fill="#1f2937"/>
+  <text x="485" y="342" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">A</text>
+  <line x1="200" y1="320" x2="480" y2="320" stroke="#1f2937" stroke-width="5"/>
+  <line x1="200" y1="320" x2="200" y2="80" stroke="#1f2937" stroke-width="5" stroke-dasharray="7 5"/>
+  <text x="178" y="72" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">A'</text>
+  <path d="M 480.0 320.0 A 280 280 0 0 0 200.0 40.0" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <line x1="200" y1="320" x2="379.98053071223103" y2="105.50755592668617" stroke="#1f2937" stroke-width="5"/>
+  <line x1="379.98053071223103" y1="105.50755592668617" x2="334.4" y2="67.3" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="330.2,63.7 337.6,63.4 331.2,71.1" fill="#dc2626"/>
+  <text x="305.1876419094975" y="51.7263612970611" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">F</text>
+  <line x1="289.9902653561155" y1="212.75377796334308" x2="290.0" y2="277.3" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="290.0,282.8 285.0,277.3 295.0,277.3" fill="#dc2626"/>
+  <text x="297.9902653561155" y="294.75377796334305" font-size="14" fill="#dc2626" font-style="italic" text-anchor="start">mg</text>
+  <line x1="200" y1="320" x2="300" y2="320" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M 255.0 320.0 A 55 55 0 0 0 235.4 277.9" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="262" y="298" font-size="14" fill="#2563eb" font-style="italic" text-anchor="start">θ</text>
+  <text x="340" y="385" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-23</text>
+</svg>

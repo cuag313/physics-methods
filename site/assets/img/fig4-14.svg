@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图4-14 弹簧振子加变力F -->
+  <line x1="80" y1="210" x2="560" y2="210" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <line x1="80.0" y1="210.0" x2="85.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="110.0" y1="210.0" x2="115.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="140.0" y1="210.0" x2="145.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="170.0" y1="210.0" x2="175.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="200.0" y1="210.0" x2="205.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="230.0" y1="210.0" x2="235.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="260.0" y1="210.0" x2="265.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="290.0" y1="210.0" x2="295.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="320.0" y1="210.0" x2="325.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="350.0" y1="210.0" x2="355.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="380.0" y1="210.0" x2="385.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="410.0" y1="210.0" x2="415.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="440.0" y1="210.0" x2="445.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="470.0" y1="210.0" x2="475.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="500.0" y1="210.0" x2="505.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="530.0" y1="210.0" x2="535.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="560.0" y1="210.0" x2="565.0" y2="201.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="80" y1="130" x2="80" y2="220" stroke="#4b5563" stroke-width="3" stroke-linecap="round"/>
+  <line x1="80.0" y1="130.0" x2="70.0" y2="130.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="80.0" y1="148.0" x2="70.0" y2="148.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="80.0" y1="166.0" x2="70.0" y2="166.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="80.0" y1="184.0" x2="70.0" y2="184.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="80.0" y1="202.0" x2="70.0" y2="202.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="80.0" y1="220.0" x2="70.0" y2="220.0" stroke="#9ca3af" stroke-width="1"/>
+  <path d="M 80 175 L 82.9 175 L 94.4 163 L 98.7 187 L 108.8 175 L 111.6 175 L 123.1 163 L 127.4 187 L 137.5 175 L 140.4 175 L 151.9 163 L 156.2 187 L 166.2 175 L 169.1 175 L 180.6 163 L 184.9 187 L 195.0 175 L 197.9 175 L 209.4 163 L 213.7 187 L 223.8 175 L 226.6 175 L 238.1 163 L 242.4 187 L 252.5 175 L 255.4 175 L 266.9 163 L 271.2 187 L 281.2 175 L 284.1 175 L 295.6 163 L 299.9 187 L 310.0 175" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <rect x="310" y="148" width="55" height="55" rx="4" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <circle cx="337" cy="203" r="3" fill="#1f2937"/>
+  <text x="330" y="228" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <line x1="305" y1="145" x2="250.4" y2="145.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="245,145 237.8,150.4 237.8,139.6" fill="#2563eb"/>
+  <text x="270" y="137" font-size="15" fill="#2563eb" text-anchor="middle" font-style="italic">T</text>
+  <line x1="370" y1="145" x2="434.6" y2="145.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="440,145 447.2,139.6 447.2,150.4" fill="#dc2626"/>
+  <text x="410" y="137" font-size="15" fill="#dc2626" text-anchor="middle" font-style="italic">F</text>
+  <line x1="310" y1="185" x2="374.6" y2="185.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="380,185 387.2,179.6 387.2,190.4" fill="#2563eb"/>
+  <text x="355" y="200" font-size="15" fill="#2563eb" text-anchor="middle" font-style="italic">v</text>
+  <text x="310" y="268" font-size="14" fill="#6b7280" text-anchor="middle">图 4-14</text>
+</svg>

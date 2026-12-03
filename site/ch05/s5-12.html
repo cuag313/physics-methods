@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>十二、巧用矢量三角形求物理极值 | 第五章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="巧用矢量三角形求物理极值：利用矢量三角形法简洁直观地求解极值问题。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第五章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第五章 求解物理极值问题的十二种方法</a><span class="sep">/</span>
+      十二、巧用矢量三角形求物理极值
+    </nav>
+    <article>
+      <h1>十二、巧用矢量三角形求物理极值</h1>
+      <p>矢量图，是研究物理问题的重要工具之一，矢量三角形法是矢量合成与分解的基本运算法则之一。灵活运用矢量三角形法求解物理极值问题，比较简洁直观。下面以具体的例题来说明矢量三角形法在求解物理极值问题中的运用技巧。</p>
+
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>渡河的最小位移</h3>
+        <p class="problem-statement">
+          河宽为 \( L \)，船对水的速度为 \( v_1 \)，水的流速为 \( v_2 \)（\( v_1 &gt; v_2 \)），船头指向何方时渡河位移最小？最小位移是多少？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig5-49.svg" alt="例1 渡河">
+          <figcaption>图 5-49　船渡河的速度合成</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>如图 5-49 所示，当 \( v_2 &lt; v_1 \) 时，船的合速度 \( v \) 不能垂直于河岸，而是斜向下游。当合速度 \( v \) 与河岸夹角 \( \alpha \) 最大，即 \( v_1 \) 与河岸夹角 \( \theta \) 最小时，渡河位移最小。现以 \( v_2 \) 的矢尖为圆心，以 \( v_1 \) 大小为半径画圆，当 \( v_1 \) 与圆相切，即 \( v_1 \) 垂直于 \( v \) 时，\( \alpha \) 角最大，渡河位移最小。</p>
+          <div class="formula">\[ s_{\min} = \frac{L}{\sin\alpha} = \frac{L v_1}{\sqrt{v_1^2 - v_2^2}} \]</div>
+          <p>这时船头与河岸夹角为</p>
+          <div class="formula">\[ \theta = \arccos\frac{v_2}{v_1} \]</div>
+          <p>可见，用矢量三角形法求解物理极值问题别出心裁，趣味无穷，极大地简化了解题过程，是一种物理思维的升华。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>船头与河岸夹角为 \( \arccos\dfrac{v_2}{v_1} \) 时渡河位移最小，最小位移为 \( \dfrac{L v_1}{\sqrt{v_1^2 - v_2^2}} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <p>上面介绍了求解物理极值的十二种方法，其实有些极值问题可用多种方法求解。下面举一例说明之。</p>
+
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>追船问题的多种解法</h3>
+        <p class="problem-statement">
+          在一个很大的湖岸边（可视湖岸为直线）停放着一只小船，缆绳突然断开，小船被风刮跑，其方向与湖岸成 \( 15^\circ \) 角，速度为 \( 2.5\,\mathrm{km/h} \)。同时岸上一人从同一地点开始追赶小船，已知他在岸上跑的速度为 \( 4\,\mathrm{km/h} \)，在水中的游速为 \( 2\,\mathrm{km/h} \)。问：此人能否追上小船？小船能被此人追上的最大速度是多少？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig5-50.svg" alt="例2 追船">
+          <figcaption>图 5-50　追船问题示意</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>由于人在水中的游速小于船速，因此，人应该先沿岸跑一段路程后再游水追船，这样才有可能追上小船。设法求出小船被人追上的最大速度 \( v_m \)，再与现有的船速作比较，即可知人能否追上小船。</p>
+          <p><b>解法一（判别式法）：</b>设船速为 \( v \)，人追上船的时间为 \( t \)，设人在岸上跑的时间为整个追赶时间的 \( \lambda \) 倍（\( 0 &lt; \lambda &lt; 1 \)），则人在水中游的时间为 \( (1 - \lambda) \) 倍。由余弦定理得</p>
+          <div class="formula">\[ [2(1 - \lambda)]^2 = (4\lambda)^2 + (vt)^2 - 2 \cdot 4\lambda \cdot vt \cos 15^\circ \]</div>
+          <p>整理后利用判别式 \( \Delta \geqslant 0 \)，可得</p>
+          <div class="formula">\[ v \leqslant 2\sqrt{2}\,\mathrm{km/h} \]</div>
+          <p>可见船被追上的最大速度为 \( 2\sqrt{2}\,\mathrm{km/h} \approx 2.83\,\mathrm{km/h} \)，故人能追上小船。</p>
+          <p><b>解法二（正弦定理法）：</b>设人在水中游的方向与岸成 \( \theta \) 角，由正弦定理得速度之间的关系，利用三角函数有界性求得 \( v \) 的最大值同样为 \( 2\sqrt{2}\,\mathrm{km/h} \)。</p>
+          <p><b>解法三（图象法）：</b>用作图法求出在追上小船的时间内，人在岸上跑和在水中游所能达到的区域边界，由船的速度矢量与边界相交的条件求出最大速度。</p>
+          <p><b>解法四（矢量法）：</b>以船为参照物，人在水中相对船的速度方向恒定不变，利用矢量三角形中几何关系求得最大速度为 \( 2\sqrt{2}\,\mathrm{km/h} \)。</p>
+          <p>以上四种解法都能求解出小船被人追上的最大速度。但解法一、二数学运算较复杂，解法三作图巧妙但一般学生不易想到，解法四计算简单，物理过程清晰，运用了相对运动和矢量合成的知识，技巧性强，是一种较好的方法。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>人能追上小船；小船能被此人追上的最大速度为 \( 2\sqrt{2}\,\mathrm{km/h} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+    </article>
+    <nav class="page-nav">
+      <a href="s5-11.html"><span class="dir-label">上一节</span>十一、用归纳法求解物理极值</a>
+      <a class="next" href="exercise5.html"><span class="dir-label">下一节</span>练习题（五）</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

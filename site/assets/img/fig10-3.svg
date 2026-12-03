@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-3 rod and string -->
+  <circle cx="320" cy="50" r="4" fill="#1f2937"/>
+  <text x="302" y="52" font-size="15" fill="#1f2937" text-anchor="start">O</text>
+  <line x1="320" y1="50" x2="240.0" y2="188.5640646055102" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+  <text x="200.0" y="193.5640646055102" font-size="14" fill="#1f2937" text-anchor="start">C</text>
+  <circle cx="222.0" cy="219.74097914175" r="36" fill="#f8fafc" stroke="#1f2937" stroke-width="2"/>
+  <text x="212.0" y="213.74097914175" font-size="15" fill="#1f2937" text-anchor="start">P</text>
+  <line x1="320" y1="50" x2="450" y2="210" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="450" cy="210" r="36" fill="#f8fafc" stroke="#1f2937" stroke-width="2"/>
+  <text x="458" y="204" font-size="15" fill="#1f2937" text-anchor="start">Q</text>
+  <line x1="320" y1="50" x2="320" y2="300" stroke="#2563eb" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+  <path d="M 320.0 132.0 A 32 32 0 0 1 304.0 127.7" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="264" y="130" font-size="13" fill="#2563eb" text-anchor="start">30°</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <path d="M 190 180 A 110 110 0 0 1 190 179.99" fill="none"/>
+  <path d="M 300 70 A 110 110 0 0 0 300 290" fill="none" stroke="#1f2937" stroke-width="2.2"/>
+  <line x1="90" y1="180" x2="560" y2="180" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="84" y="170" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">C</text>
+  <text x="568" y="170" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">D</text>
+  <text x="278" y="60" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">A</text>
+  <text x="278" y="312" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">B</text>
+  <circle cx="300" cy="180" r="3.5" fill="#1f2937"/>
+  <text x="308" y="202" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <circle cx="230" cy="180" r="3.5" fill="#1f2937"/>
+  <text x="222" y="202" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">P</text>
+  <circle cx="370" cy="180" r="3.5" fill="#1f2937"/>
+  <text x="362" y="202" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">Q</text>
+  <text x="238.3777842341765" y="80.63381171355009" font-size="13" fill="#6b7280" text-anchor="start">+</text>
+  <text x="205.29336293448065" y="99.73511125691242" font-size="13" fill="#6b7280" text-anchor="start">+</text>
+  <text x="180.73720558371176" y="129.0" font-size="13" fill="#6b7280" text-anchor="start">+</text>
+  <text x="167.67114716865711" y="164.89870045663767" font-size="13" fill="#6b7280" text-anchor="start">+</text>
+  <text x="167.67114716865711" y="203.10129954336233" font-size="13" fill="#6b7280" text-anchor="start">+</text>
+  <text x="180.73720558371173" y="239.0" font-size="13" fill="#6b7280" text-anchor="start">+</text>
+  <text x="205.29336293448068" y="268.26488874308757" font-size="13" fill="#6b7280" text-anchor="start">+</text>
+  <text x="238.37778423417643" y="287.3661882864499" font-size="13" fill="#6b7280" text-anchor="start">+</text>
+  <text x="320" y="358" font-size="14" fill="#6b7280" text-anchor="middle">图 11-25</text>
+</svg>

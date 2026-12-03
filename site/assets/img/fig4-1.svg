@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图4-1 水平弹簧振子 -->
+  <line x1="120" y1="200" x2="600" y2="200" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <line x1="120.0" y1="200.0" x2="125.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="150.0" y1="200.0" x2="155.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="180.0" y1="200.0" x2="185.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="210.0" y1="200.0" x2="215.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="240.0" y1="200.0" x2="245.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="270.0" y1="200.0" x2="275.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="300.0" y1="200.0" x2="305.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="330.0" y1="200.0" x2="335.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="360.0" y1="200.0" x2="365.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="390.0" y1="200.0" x2="395.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="420.0" y1="200.0" x2="425.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="450.0" y1="200.0" x2="455.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="480.0" y1="200.0" x2="485.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="510.0" y1="200.0" x2="515.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="540.0" y1="200.0" x2="545.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="570.0" y1="200.0" x2="575.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="600.0" y1="200.0" x2="605.0" y2="191.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="100" y1="130" x2="100" y2="210" stroke="#4b5563" stroke-width="3" stroke-linecap="round"/>
+  <line x1="100.0" y1="130.0" x2="90.0" y2="130.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="100.0" y1="146.0" x2="90.0" y2="146.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="100.0" y1="162.0" x2="90.0" y2="162.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="100.0" y1="178.0" x2="90.0" y2="178.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="100.0" y1="194.0" x2="90.0" y2="194.0" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="100.0" y1="210.0" x2="90.0" y2="210.0" stroke="#9ca3af" stroke-width="1"/>
+  <path d="M 100 170 L 102.4 170 L 112.0 156 L 115.6 184 L 124.0 170 L 126.4 170 L 136.0 156 L 139.6 184 L 148.0 170 L 150.4 170 L 160.0 156 L 163.6 184 L 172.0 170 L 174.4 170 L 184.0 156 L 187.6 184 L 196.0 170 L 198.4 170 L 208.0 156 L 211.6 184 L 220.0 170 L 222.4 170 L 232.0 156 L 235.6 184 L 244.0 170 L 246.4 170 L 256.0 156 L 259.6 184 L 268.0 170 L 270.4 170 L 280.0 156 L 283.6 184 L 292.0 170 L 294.4 170 L 304.0 156 L 307.6 184 L 316.0 170 L 318.4 170 L 328.0 156 L 331.6 184 L 340.0 170" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <rect x="340" y="145" width="50" height="55" rx="4" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="355" y="178" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">m</text>
+  <circle cx="365" cy="200" r="3" fill="#1f2937"/>
+  <text x="358" y="218" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">C</text>
+  <rect x="510" y="145" width="50" height="55" rx="4" fill="none" stroke="#9ca3af" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="525" y="178" font-size="15" fill="#9ca3af" text-anchor="start" font-style="italic">m</text>
+  <circle cx="535" cy="200" r="3" fill="#9ca3af"/>
+  <text x="528" y="218" font-size="15" fill="#9ca3af" text-anchor="start" font-style="italic">B</text>
+  <line x1="395" y1="115" x2="500.2" y2="115.0" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="505,115 511.4,110.2 511.4,119.8" fill="#2563eb"/>
+  <line x1="505" y1="115" x2="399.8" y2="115.0" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="395,115 388.6,119.8 388.6,110.2" fill="#2563eb"/>
+  <text x="450" y="108" font-size="15" fill="#2563eb" text-anchor="middle" font-style="italic">A</text>
+  <text x="350" y="268" font-size="14" fill="#6b7280" text-anchor="middle">图 4-1</text>
+</svg>

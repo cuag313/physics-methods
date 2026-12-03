@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="80" y1="300" x2="520" y2="120" stroke="#1f2937" stroke-width="2"/>
+  <line x1="80" y1="300" x2="560" y2="300" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="80" y1="300" x2="80" y2="180" stroke="#6b7280" stroke-width="1" stroke-dasharray="3,3"/>
+  <path d="M 130 300 A 50 50 0 0 0 126.3 281.1" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="145" y="288" font-size="13" fill="#2563eb" text-anchor="start">30°</text>
+  <polyline points="234.0,215.0 396.8,148.4 396.8,174.8 234.0,241.4 234.0,215.0" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <polyline points="279.6,196.4 396.8,148.4 396.8,174.8 279.6,222.8 279.6,196.4" fill="#94a3b8" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="251.79200000000003" y="197.676" font-size="13" fill="#2563eb" text-anchor="start">L₂</text>
+  <text x="338.192" y="176.376" font-size="12" fill="#1f2937" text-anchor="middle">水银</text>
+  <text x="411.8" y="155.4" font-size="12" fill="#6b7280" text-anchor="start">开口</text>
+</svg>

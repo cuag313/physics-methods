@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>六、用几何法求解物理极值 | 第五章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用几何法求解物理极值：利用几何图形的性质求极值。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第五章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第五章 求解物理极值问题的十二种方法</a><span class="sep">/</span>
+      六、用几何法求解物理极值
+    </nav>
+
+    <article>
+      <h1>六、用几何法求解物理极值</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>挡板放置的最小压力</h3>
+        <p class="problem-statement">
+          如图 5-23 所示，在倾角为 \( \theta = 30^\circ \) 的斜面上，放着一个重为 \( 5\,\mathrm{N} \) 的光滑圆球，圆球被挡板挡住处于平衡状态。问当挡板如何放置时受到球的压力最小？此最小压力是多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-23.svg" alt="例1 球在斜面上被挡板挡住">
+          <figcaption>图 5-23　圆球被挡板挡住</figcaption>
+        </figure>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-24.svg" alt="例1 矢量三角形">
+          <figcaption>图 5-24　闭合矢量三角形</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>因球受重力 \( G \)、斜面支持力 \( Q \)、挡板对球的压力 \( N \) 三个力作用而处于平衡状态，故有</p>
+          <div class="formula">\[ \vec{Q} + \vec{N} + \vec{G} = 0 \]</div>
+          <p>即 \( G \)、\( N \)、\( Q \) 组成闭合矢量三角形。由于 \( G \) 不变，\( Q \) 的方向不变，故对应不同的 \( N \) 时，可作出一系列的闭合矢量三角形，如图 5-24 所示。从图 5-24 中不难看出，当 \( N \perp Q \) 时，即挡板垂直于斜面时，\( N \) 有极小值，且</p>
+          <div class="formula">\[ N_{\min} = G \sin\theta = 5 \times \frac{1}{2} = 2.5\,\mathrm{N} \]</div>
+          <p>由牛顿第三定律可知，挡板受到球的最小压力 \( N' = 2.5\,\mathrm{N} \)。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>当挡板垂直于斜面放置时，挡板受到球的压力最小，此最小压力为 \( 2.5\,\mathrm{N} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>圆柱体滚过台阶的最小力</h3>
+        <p class="problem-statement">
+          半径为 \( 0.25\,\mathrm{m} \)、重 \( 2.0 \times 10^3\,\mathrm{N} \) 的均匀实心圆柱体与一个高为 \( 0.1\,\mathrm{m} \) 的石台阶接触，如图 5-25 所示。为使圆柱体滚过石台阶，应该在圆柱的哪一点、沿哪个方向施力，可以用力最小？这时该力多大？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-25.svg" alt="例2 圆柱体滚过台阶">
+          <figcaption>图 5-25　圆柱体与石台阶接触</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>依题意，以 \( C \) 为转轴，根据有固定转动轴物体的平衡条件可知</p>
+          <div class="formula">\[ \sum M = 0 \]</div>
+          <p>即</p>
+          <div class="formula">\[ F \cdot L = G \cdot OC = \text{常量} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ F = \frac{G \cdot OC}{L} \]</div>
+          <p>要使 \( F \) 最小，则要求 \( L \) 最大，故只有在 \( CO \) 的延长线所交圆周上的 \( D \) 点沿圆的切线方向施力。因为</p>
+          <div class="formula">\[ L_{\max} = CD = 2R \]</div>
+          <p>可知沿切线方向的力 \( F \) 最小，其值为</p>
+          <div class="formula">\[ F_{\min} = \frac{G \cdot OC}{2R} = \frac{2.0 \times 10^3 \times \sqrt{0.25^2 - 0.15^2}}{2 \times 0.25} = 8.0 \times 10^2\,\mathrm{N} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>为使圆柱体滚上台阶，应该在圆柱体的 \( D \) 点沿切线方向施力才能用力最小，力的大小为 \( 8.0 \times 10^2\,\mathrm{N} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>甲车追上乙车前的最远距离</h3>
+        <p class="problem-statement">
+          甲车从静止出发以 \( 0.5\,\mathrm{m/s}^2 \) 的加速度做匀加速运动，这时乙车以 \( 10\,\mathrm{m/s} \) 的速度从后面越过甲车匀速前进。问：甲车追上乙车前两车相距的最远距离是多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-26.svg" alt="例3 速度-时间图象">
+          <figcaption>图 5-26　甲、乙两车的速度-时间图象</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>分别作出甲、乙两车的速度与时间的图象如图 5-26 所示，图线与时间轴所围成的面积表示车的位移，两车相距的距离为</p>
+          <div class="formula">\[ \Delta s = s_{\text{乙}} - s_{\text{甲}} \]</div>
+          <p>从图 5-26 中可以看出，当 \( t = 20\,\mathrm{s} \) 时，两车相距最远，且最大距离就是 \( \triangle OAB \) 的面积，所以</p>
+          <div class="formula">\[ \Delta s_{\max} = S_{\triangle OAB} = \frac{1}{2} \times 20 \times 10 = 100\,\mathrm{m} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>甲车追上乙车前相距的最远距离为 \( 100\,\mathrm{m} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>软导线张开的最大感应电动势</h3>
+        <p class="problem-statement">
+          如图 5-27 所示，有一封闭软导线长为 \( l \)，所张面积为零，置于磁感应强度为 \( B \) 的匀强磁场中。当迅速在 \( t \) 秒内张开，所张曲线围成的平面与磁场垂直时，求所能产生的平均感应电动势的最大值。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-27.svg" alt="例4 软导线在磁场中">
+          <figcaption>图 5-27　封闭软导线置于磁场中</figcaption>
+        </figure>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-28.svg" alt="例4 圆形">
+          <figcaption>图 5-28　周长一定时圆面积最大</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>根据平面几何知识可知，在周长一定的所有封闭平面曲线中，圆周所围成的面积最大，如图 5-28 所示。根据法拉第电磁感应定律</p>
+          <div class="formula">\[ \overline{\varepsilon} = \frac{B \Delta S}{\Delta t} = \frac{B \pi \left(\dfrac{l}{2\pi}\right)^2}{t} = \frac{B l^2}{4 \pi t} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>所能产生的平均感应电动势的最大值为 \( \dfrac{B l^2}{4 \pi t} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s5-5.html">
+        <span class="dir-label">上一节</span>
+        五、用三角函数求解物理极值
+      </a>
+      <a class="next" href="s5-7.html">
+        <span class="dir-label">下一节</span>
+        七、用分式性质求解物理极值
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

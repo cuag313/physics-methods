@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-19 阻力—位移图象 -->
+  <line x1="140" y1="80" x2="634.5" y2="80.0" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="640.0,80.0 634.5,85.0 634.5,75.0" fill="#1f2937"/>
+  <text x="650" y="85" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">x</text>
+  <line x1="140" y1="80" x2="140.0" y2="394.5" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="140.0,400.0 135.0,394.5 145.0,394.5" fill="#1f2937"/>
+  <text x="118" y="72" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">f</text>
+  <text x="122" y="85" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">O</text>
+  <line x1="140.0" y1="80.0" x2="580.0" y2="360.0" stroke="#1f2937" stroke-width="2"/>
+  <text x="242.0" y="72" font-size="12" fill="#1f2937" text-anchor="start">1L</text>
+  <text x="85" y="155.0" font-size="12" fill="#1f2937" text-anchor="start">-1kL</text>
+  <text x="352.0" y="72" font-size="12" fill="#1f2937" text-anchor="start">2L</text>
+  <text x="85" y="225.0" font-size="12" fill="#1f2937" text-anchor="start">-2kL</text>
+  <text x="462.0" y="72" font-size="12" fill="#1f2937" text-anchor="start">3L</text>
+  <text x="85" y="295.0" font-size="12" fill="#1f2937" text-anchor="start">-3kL</text>
+  <text x="572.0" y="72" font-size="12" fill="#1f2937" text-anchor="start">4L</text>
+  <text x="85" y="365.0" font-size="12" fill="#1f2937" text-anchor="start">-4kL</text>
+  <circle cx="250.0" cy="150.0" r="2.5" fill="#1f2937"/>
+  <circle cx="250.0" cy="80" r="2.5" fill="#1f2937"/>
+  <line x1="250.0" y1="150.0" x2="250.0" y2="80" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="253.0" y="162.0" font-size="11" fill="#1f2937" font-style="italic" text-anchor="start">A₍1₎</text>
+  <text x="253.0" y="72" font-size="11" fill="#1f2937" font-style="italic" text-anchor="start">B₍1₎</text>
+  <circle cx="360.0" cy="220.0" r="2.5" fill="#1f2937"/>
+  <circle cx="360.0" cy="80" r="2.5" fill="#1f2937"/>
+  <line x1="360.0" y1="220.0" x2="360.0" y2="80" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="363.0" y="232.0" font-size="11" fill="#1f2937" font-style="italic" text-anchor="start">A₍2₎</text>
+  <text x="363.0" y="72" font-size="11" fill="#1f2937" font-style="italic" text-anchor="start">B₍2₎</text>
+  <circle cx="470.0" cy="290.0" r="2.5" fill="#1f2937"/>
+  <circle cx="470.0" cy="80" r="2.5" fill="#1f2937"/>
+  <line x1="470.0" y1="290.0" x2="470.0" y2="80" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="473.0" y="302.0" font-size="11" fill="#1f2937" font-style="italic" text-anchor="start">A₍3₎</text>
+  <text x="473.0" y="72" font-size="11" fill="#1f2937" font-style="italic" text-anchor="start">B₍3₎</text>
+  <circle cx="580.0" cy="360.0" r="2.5" fill="#1f2937"/>
+  <circle cx="580.0" cy="80" r="2.5" fill="#1f2937"/>
+  <line x1="580.0" y1="360.0" x2="580.0" y2="80" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="583.0" y="372.0" font-size="11" fill="#1f2937" font-style="italic" text-anchor="start">A₍4₎</text>
+  <text x="583.0" y="72" font-size="11" fill="#1f2937" font-style="italic" text-anchor="start">B₍4₎</text>
+  <polygon points="140.0,80 250.0,80 250.0,150.0" fill="#dc2626" opacity="0.15"/>
+  <text x="185.0" y="175.0" font-size="13" fill="#dc2626" font-style="italic" text-anchor="start">S₁</text>
+  <polygon points="250.0,80 360.0,80 360.0,220.0 250.0,150.0" fill="#dc2626" opacity="0.12"/>
+  <text x="295.0" y="280.0" font-size="12" fill="#dc2626" font-style="italic" text-anchor="start">S₍2₎</text>
+  <polygon points="360.0,80 470.0,80 470.0,290.0 360.0,220.0" fill="#dc2626" opacity="0.12"/>
+  <text x="405.0" y="350.0" font-size="12" fill="#dc2626" font-style="italic" text-anchor="start">S₍3₎</text>
+  <polygon points="470.0,80 580.0,80 580.0,360.0 470.0,290.0" fill="#dc2626" opacity="0.12"/>
+  <text x="515.0" y="420.0" font-size="12" fill="#dc2626" font-style="italic" text-anchor="start">S₍4₎</text>
+  <text x="340" y="405" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-19</text>
+</svg>

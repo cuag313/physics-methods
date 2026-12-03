@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>九、用条件法求解物理极值 | 第五章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用条件法求解物理极值：找出存在极大值或极小值的临界条件。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第五章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第五章 求解物理极值问题的十二种方法</a><span class="sep">/</span>
+      九、用条件法求解物理极值
+    </nav>
+    <article>
+      <h1>九、用条件法求解物理极值</h1>
+      <p>应用此法的关键在于找出存在极大值或极小值的临界条件。</p>
+
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>斜面体加速运动的临界加速度</h3>
+        <p class="problem-statement">
+          如图 5-33 所示，一个质量为 \( 0.2\,\mathrm{kg} \) 的球用线吊在倾角为 \( \theta = 45^\circ \) 的斜面体顶端，斜面体静止时球紧靠在斜面上，线与斜面平行，不计摩擦。求：<br>
+          （1）当斜面体向右的加速度至少为何值时，才能使斜面体对球的支持力为零；<br>
+          （2）当斜面体向左的加速度至少为何值时，才能使线对球的拉力为零。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig5-33.svg" alt="例1 球吊在斜面体上">
+          <figcaption>图 5-33　球吊在斜面体顶端</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span><b>（1）</b>当斜面体向右做加速运动，加速度 \( a \) 大于某一临界值 \( a_0 \) 时，球要离开斜面，斜面对球的支持力不再存在。当 \( a = a_0 \) 时，球只受重力和绳的张力作用，如图 5-34 所示。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig5-34.svg" alt="例1 受力分析1">
+            <figcaption>图 5-34　支持力为零时的受力</figcaption>
+          </figure>
+          <div class="formula">\[ T \cos\theta = m a_0 \]</div>
+          <div class="formula">\[ T \sin\theta = m g \]</div>
+          <p>解得 \( a_0 = g \cot\theta = 10 \times 1 = 10\,\mathrm{m/s}^2 \)。</p>
+          <p><b>（2）</b>当斜面体向左加速运动，加速度大于某一临界值 \( a_0' \) 时，线处于松弛状态。当 \( a = a_0' \) 时，球只受重力和斜面体的支持力作用，如图 5-35 所示。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig5-35.svg" alt="例1 受力分析2">
+            <figcaption>图 5-35　拉力为零时的受力</figcaption>
+          </figure>
+          <div class="formula">\[ N \cos\theta = m a_0' \]</div>
+          <div class="formula">\[ N \sin\theta = m g \]</div>
+          <p>解得 \( a_0' = g \cot\theta = 10\,\mathrm{m/s}^2 \)。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>当斜面体向右的加速度至少为 \( 10\,\mathrm{m/s}^2 \) 时，才能使斜面体对球的支持力为零；当斜面体向左的加速度至少为 \( 10\,\mathrm{m/s}^2 \) 时，才能使线对球的拉力为零。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>圆锥面上小球的最大线速度</h3>
+        <p class="problem-statement">
+          一个光滑的圆锥体固定在水平的桌面上，其轴线沿竖直方向，母线与轴线之间的夹角 \( \theta = 30^\circ \)，如图 5-36 所示。一条长为 \( L \) 的绳子（质量不计），一端固定在圆锥体的顶端 \( O \) 处，另一端拴着一个质量为 \( m \) 的小球，绕锥体的轴线在水平面内做匀速圆周运动且始终未离开锥面。求：<br>
+          （1）物体的最大线速度；<br>
+          （2）绳子对物体的最大拉力。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig5-36.svg" alt="例2 圆锥体">
+          <figcaption>图 5-36　小球绕圆锥体轴线做圆周运动</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>物体在锥面上受重力 \( mg \)、绳子的拉力 \( T \) 和锥面的弹力 \( N \)，如图 5-37 所示。线速度最大时，必是物体欲离锥面而未离锥面的临界状态，此时锥面对物体的弹力 \( N = 0 \)。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig5-37.svg" alt="例2 受力分析">
+            <figcaption>图 5-37　小球受力分析</figcaption>
+          </figure>
+          <div class="formula">\[ T \cos\theta = m g \]</div>
+          <div class="formula">\[ T \sin\theta = m \frac{v^2}{L \sin\theta} \]</div>
+          <p>解得</p>
+          <div class="formula">\[ v_{\max} = \sqrt{\frac{g L \sin^2\theta}{\cos\theta}} = \sqrt{\frac{\sqrt{3}}{6} g L} \]</div>
+          <div class="formula">\[ T_{\max} = \frac{m g}{\cos\theta} = \frac{2\sqrt{3}}{3} m g \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>物体的最大线速度为 \( \sqrt{\dfrac{\sqrt{3}}{6} g L} \)；绳子对物体的最大拉力为 \( \dfrac{2\sqrt{3}}{3} m g \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>两木块一起运动的最大水平力</h3>
+        <p class="problem-statement">
+          将一质量为 \( 4\,\mathrm{kg} \) 的木块放在质量为 \( 5\,\mathrm{kg} \) 的木块上面，为了使上面的木块在下面的木块上滑动，必须对上面的木块施以 \( 12\,\mathrm{N} \) 的水平作用力，假设桌面是光滑的。试求：<br>
+          （1）若使两木块一起运动，在下面木块上可施的最大水平力；<br>
+          （2）在最大水平力作用下，使两木块一起运动的最大加速度。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig5-38.svg" alt="例3 两木块">
+          <figcaption>图 5-38　两木块叠放</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>当 \( F = 12\,\mathrm{N} \) 作用在 \( m_1 \) 上时，两木块才能产生相对滑动。设 \( m_1 \) 与 \( m_2 \) 间的静摩擦力为 \( f \)。</p>
+          <p>对 \( m_2 \) 有：\( f = m_2 a \)</p>
+          <p>对 \( m_1 \) 有：\( F - f = m_1 a \)</p>
+          <p>而当 \( F = 12\,\mathrm{N} \) 时，\( m_1 \) 与 \( m_2 \) 产生相对运动，必须满足条件 \( a_1 \geqslant a_2 \)，所以</p>
+          <div class="formula">\[ \frac{F - f}{m_1} \geqslant \frac{f}{m_2} \]</div>
+          <p>即</p>
+          <div class="formula">\[ f \leqslant \frac{m_2}{m_1 + m_2} F = \frac{5}{9} \times 12 = \frac{20}{3}\,\mathrm{N} \]</div>
+          <p>故 \( m_1 \) 与 \( m_2 \) 间最大静摩擦力为 \( f_m = \dfrac{20}{3}\,\mathrm{N} \)。</p>
+          <p>当 \( F \) 作用于 \( m_2 \) 时，如图 5-39 所示。
+        <figure class="figure">
+          <img src="../assets/img/fig5-39.svg" alt="例3 F作用于m2">
+          <figcaption>图 5-39　力作用于下面的木块</figcaption>
+        </figure>
+        对 \( m_1 \) 来说，使之与 \( m_2 \) 一起做加速运动的力就是两木块之间的最大静摩擦力，此时 \( m_1 \) 的加速度最大：</p>
+          <div class="formula">\[ a_{\max} = \frac{f_m}{m_1} = \frac{20/3}{4} = \frac{5}{3} \approx 1.67\,\mathrm{m/s}^2 \]</div>
+          <p>此加速度是两木块一起运动的最大加速度。力 \( F \) 存在一个临界值：</p>
+          <div class="formula">\[ F_m = (m_1 + m_2)\, a_{\max} = 9 \times \frac{5}{3} = 15\,\mathrm{N} \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>在下面木块上可施的最大水平力为 \( 15\,\mathrm{N} \)；最大加速度为 \( 1.67\,\mathrm{m/s}^2 \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>金属棒角速度的取值范围</h3>
+        <p class="problem-statement">
+          如图 5-40 所示，在磁感应强度为 \( B = 1\,\mathrm{T} \) 的匀强磁场中，放置两个同心金属圆环，外环半径 \( R = 30\,\mathrm{cm} \)，内环半径 \( r = 10\,\mathrm{cm} \)。用导线将两环与一个 \( \varepsilon = 2\,\mathrm{V} \)、\( r_0 = 0.5\,\Omega \) 的电源连接，电路中串联的保险丝电阻 \( R_0 = 0.3\,\Omega \)，其熔断电流 \( I_0 = 1\,\mathrm{A} \)，金属棒沿半径方向放置在两环上，电阻与长度成正比，总电阻 \( R_m = 0.3\,\Omega \)。今使之以角速度 \( \omega \) 顺时针方向，以环心 \( O \) 为轴，在环上匀速运动。设圆环、导线电阻及环与棒的接触电阻均忽略不计。问：当开关 \( K \) 接通电路时，要使保险丝不致熔断，金属棒的角速度应在什么范围内？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig5-40.svg" alt="例4 同心金属圆环">
+          <figcaption>图 5-40　同心金属圆环与金属棒</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>电路中有两个电源互为反电动势，分两种情况讨论。</p>
+          <p><b>（1）</b>电源自下而上达到临界值 \( I_0 = 1\,\mathrm{A} \)，则有</p>
+          <div class="formula">\[ I = \frac{\varepsilon - B \omega (R^2 - r^2)/2}{R_0 + R_m/3 + r_0} \]</div>
+          <p>代入数据得 \( \omega_1 = 25\,\mathrm{rad/s} \)。</p>
+          <p><b>（2）</b>电流自上而下达到临界值 \( I_0 = 1\,\mathrm{A} \)，则有</p>
+          <div class="formula">\[ I = \frac{B \omega (R^2 - r^2)/2 - \varepsilon}{R_0 + R_m/3 + r_0} \]</div>
+          <p>代入数据得 \( \omega_2 = 75\,\mathrm{rad/s} \)。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>为保持保险丝不熔断，金属棒的角速度的取值范围为 \( 25\,\mathrm{rad/s} &lt; \omega &lt; 75\,\mathrm{rad/s} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+    </article>
+    <nav class="page-nav">
+      <a href="s5-8.html"><span class="dir-label">上一节</span>八、用解析法求解物理极值</a>
+      <a class="next" href="s5-10.html"><span class="dir-label">下一节</span>十、用分析法求解物理极值</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

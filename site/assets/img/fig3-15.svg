@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-15 定滑轮吊物 -->
+  <line x1="160" y1="340" x2="580" y2="340" stroke="#4b5563" stroke-width="2"/>
+  <line x1="177.5" y1="340" x2="171.5" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="212.5" y1="340" x2="206.5" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="247.5" y1="340" x2="241.5" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="282.5" y1="340" x2="276.5" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="317.5" y1="340" x2="311.5" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="352.5" y1="340" x2="346.5" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="387.5" y1="340" x2="381.5" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="422.5" y1="340" x2="416.5" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="457.5" y1="340" x2="451.5" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="492.5" y1="340" x2="486.5" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="527.5" y1="340" x2="521.5" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="562.5" y1="340" x2="556.5" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="520" y1="100" x2="520" y2="340" stroke="#1f2937" stroke-width="2"/>
+  <line x1="520" y1="340" x2="545" y2="340" stroke="#4b5563" stroke-width="2"/>
+  <line x1="523.125" y1="340" x2="517.125" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="529.375" y1="340" x2="523.375" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="535.625" y1="340" x2="529.625" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="541.875" y1="340" x2="535.875" y2="348" stroke="#4b5563" stroke-width="1"/>
+  <line x1="520" y1="100" x2="545" y2="100" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="300" cy="120" r="25" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="300" cy="120" r="3" fill="#1f2937"/>
+  <line x1="270" y1="85" x2="330" y2="85" stroke="#4b5563" stroke-width="2"/>
+  <line x1="276.0" y1="85" x2="270.0" y2="93" stroke="#4b5563" stroke-width="1"/>
+  <line x1="288.0" y1="85" x2="282.0" y2="93" stroke="#4b5563" stroke-width="1"/>
+  <line x1="300.0" y1="85" x2="294.0" y2="93" stroke="#4b5563" stroke-width="1"/>
+  <line x1="312.0" y1="85" x2="306.0" y2="93" stroke="#4b5563" stroke-width="1"/>
+  <line x1="324.0" y1="85" x2="318.0" y2="93" stroke="#4b5563" stroke-width="1"/>
+  <line x1="300" y1="85" x2="300" y2="95" stroke="#1f2937" stroke-width="3"/>
+  <line x1="300" y1="145" x2="300" y2="300" stroke="#1f2937" stroke-width="2"/>
+  <rect x="275" y="300" width="50" height="40" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="290" y="325" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">M</text>
+  <line x1="325" y1="120" x2="480" y2="120" stroke="#1f2937" stroke-width="2"/>
+  <line x1="480" y1="120" x2="524.5" y2="120.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="530.0,120.0 524.5,125.0 524.5,115.0" fill="#dc2626"/>
+  <text x="510" y="108" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">T</text>
+  <line x1="230" y1="145" x2="230" y2="340" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="230" y1="150" x2="230.0" y2="191.2" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="230.0,195.0 226.5,191.2 233.5,191.2" fill="#2563eb"/>
+  <line x1="230" y1="335" x2="230.0" y2="298.9" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="230.0,295.0 233.5,298.9 226.5,298.9" fill="#2563eb"/>
+  <text x="208" y="250" font-size="15" fill="#2563eb" font-style="italic" text-anchor="start">L</text>
+  <line x1="230" y1="145" x2="300" y2="145" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="350" y="385" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-15</text>
+</svg>

@@ -1,0 +1,544 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>二、估算题的类型及解法 | 第十三章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="估算题的十种类型及解法：模型法、标准值法、取值范围、平均值、实验法、数量级估计等，含 10 道例题。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十三章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="toc-side" aria-label="本节小节目录">
+      <div class="toc-side-title">本节导航</div>
+      <ol>
+        <li><a href="#type1">1. 利用模型 · 例1</a></li>
+        <li><a href="#type2">2. 取标准值 · 例2</a></li>
+        <li><a href="#type3">3. 条件有取值范围 · 例3</a></li>
+        <li><a href="#type4">4. 计算平均值 · 例4</a></li>
+        <li><a href="#type5">5. 条件难于取值 · 例5</a></li>
+        <li><a href="#type6">6. 有假设前提 · 例6</a></li>
+        <li><a href="#type7">7. 考虑主要因素 · 例7</a></li>
+        <li><a href="#type8">8. 实验方法 · 例8</a></li>
+        <li><a href="#type9">9. 数量级定模型 · 例9</a></li>
+        <li><a href="#type10">10. 分析测量误差 · 例10</a></li>
+      </ol>
+    </nav>
+
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十三章 估算题的类型及解法</a><span class="sep">/</span>
+      二、估算题的类型及解法
+    </nav>
+
+    <article>
+      <h1>二、估算题的类型及解法</h1>
+
+      <!-- ========== 类型 1 ========== -->
+      <h3 class="sub" id="type1"><span class="num">1.</span>利用模型的估算题</h3>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>估算金原子与金核的大小</h3>
+        <p class="problem-statement">
+          试估算金原子中 Au 的大小，并从 α 粒子的散射实验中估算金核的大小。设 α 粒子的速度
+          \( v_0 = 1.60 \times 10^7\,\mathrm{m/s} \)，质子质量为 \( 1.67 \times 10^{-27}\,\mathrm{kg} \)，
+          基本电荷量为 \( 1.60 \times 10^{-19}\,\mathrm{C} \)，静电力恒量为
+          \( 9 \times 10^9\,\mathrm{N \cdot m^2/C^2} \)，金的密度为
+          \( 19.3 \times 10^3\,\mathrm{kg/m^3} \)，阿佛加德罗常数 \( N \) 为
+          \( 6.02 \times 10^{23}\,\mathrm{mol^{-1}} \)（计算结果取一位有效数字）。
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>估算金原子大小应先建立如下物理模型：设想金原子是小球体，且紧密挨在一起，由此可得解题思路。</p>
+          <p>（1）一摩尔金原子的体积为摩尔质量 \( \mu \) 与金的密度 \( \rho \) 的比值，即</p>
+          <div class="formula">\[ V = \frac{\mu}{\rho} \]</div>
+          <p>（2）一个金原子的体积为</p>
+          <div class="formula">\[ V_0 = \frac{V}{N} = \frac{\mu}{\rho N} \]</div>
+          <p>（3）一个金原子的半径为</p>
+          <div class="formula">\[ R_{\mathrm{Au}} = \sqrt[3]{\frac{3V_0}{4\pi}} = \sqrt[3]{\frac{3\mu}{4\pi\rho N}} \approx 1 \times 10^{-10}\,\mathrm{m} \]</div>
+          <p>估算金核的大小主要在于想象 α 粒子与金核的「对心碰撞」物理模型，两者之间的库仑斥力使正射而来的 α 粒子在距金核 \( r_0 \) 处停止，这时 α 粒子的动能完全转化为在核电场中的电势能，然后返回散射。由此，为解题铺路搭桥。由</p>
+          <div class="formula">\[ \frac{1}{2} m v_0^2 = \frac{kQq}{r_0} \]</div>
+          <p>得金核的最大半径为</p>
+          <div class="formula">\[ r_0 = \frac{2kQq}{m v_0^2} \]</div>
+          <p>式中 \( Q \) 为金核的电量，代入数据算得</p>
+          <div class="formula">\[ r_0 = 4.26 \times 10^{-14}\,\mathrm{m} \approx 1 \times 10^{-14}\,\mathrm{m} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          α 粒子只能接近金核，不能接触金核，所以金核的半径应在 \( 10^{-14}\,\mathrm{m} \) 以下。
+          可见，金核的大小只相当于金原子大小的万分之一。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ========== 类型 2 ========== -->
+      <h3 class="sub" id="type2"><span class="num">2.</span>取标准值计算的估算题</h3>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>估算地球大气层的总质量</h3>
+        <p class="problem-statement">
+          试估算地球大气层的总质量（取一位有效数字）。
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>本题如能抓住「大气压是由大气重量产生的」这一关键概念进行思考，就能为解题拨开迷雾。
+          同时领悟到题中隐含的两个已知条件：地球的半径 \( R \) 与标准大气压 \( p_0 \) 这两个常数。其思路如下。</p>
+          <p>（1）由压强 \( p = F/S \)，得大气层的重量</p>
+          <div class="formula">\[ G = p_0 S = p_0 \cdot 4\pi R^2 \]</div>
+          <p>（2）标准大气压约等于 10 m 高水柱的压强，即</p>
+          <div class="formula">\[ p_0 \approx 10\,\mathrm{m} \times 10^3\,\mathrm{kg/m^3} = 10^4\,\mathrm{kg/m^2} \]</div>
+          <p>（3）大气层的总质量的千克数近似等于总重量的千克数 \( G \)，故有</p>
+          <div class="formula">\[ M = 10^4\,\mathrm{kg/m^2} \times 4\pi (6.4 \times 10^6)^2\,\mathrm{m^2} \approx 5 \times 10^{18}\,\mathrm{kg} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          地球大气层的总质量约为 \( 5 \times 10^{18}\,\mathrm{kg} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ========== 类型 3 ========== -->
+      <h3 class="sub" id="type3"><span class="num">3.</span>给出的条件有一取值范围的估算题</h3>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>估算低压容器内的分子数</h3>
+        <p class="problem-statement">
+          有一容器，在室温下容器内的气压为 \( 10^{-8}\,\mathrm{Pa} \)，估算容器内
+          \( 1\,\mathrm{cm^3} \) 气体中的分子数。估算时取一位有效数字，1 标准大气压
+          \( \approx 1 \times 10^5\,\mathrm{Pa} \)，阿佛加德罗常数 \( N = 6 \times 10^{23}\,\mathrm{mol^{-1}} \)。
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>本题中给出的条件为「室温」，取值可在常规范围内任选。</p>
+          <p>取室温为 \( 0^\circ\mathrm{C} \)，则分子数 \( N \) 满足（比例法）</p>
+          <div class="formula">\[ N = \frac{pV}{p_0 V_m} \cdot N_{\mathrm{A}} \]</div>
+          <p>故</p>
+          <div class="formula">\[ N = \frac{10^{-8} \times 10^{-6}}{10^5 \times 22.4 \times 10^{-3}} \times 6 \times 10^{23} \approx 2.68 \times 10^6\,\text{个} \approx 3 \times 10^6\,\text{个} \]</div>
+          <p>取室温为 \( 27^\circ\mathrm{C} \)，再运用克拉珀龙方程，计算容器内气体的摩尔数，有</p>
+          <div class="formula">\[ \frac{pV}{RT} = \frac{10^{-8} \times 10^{-6}}{8.31 \times 300} \]</div>
+          <p>再计算气体的分子数</p>
+          <div class="formula">\[ N = \frac{pV}{RT} \cdot N_{\mathrm{A}} = \frac{10^{-8} \times 10^{-6}}{8.31 \times 300} \times 6 \times 10^{23} \approx 2 \times 10^6\,\text{个} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          容器内 \( 1\,\mathrm{cm^3} \) 气体中的分子数约为 \( 10^6 \) 个数量级。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ========== 类型 4 ========== -->
+      <h3 class="sub" id="type4"><span class="num">4.</span>计算平均值的估算题</h3>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>估算鸟对飞机的撞击力</h3>
+        <p class="problem-statement">
+          据报道，1980 年一架英国的战斗机在威尔士上空与一只秃鹰相撞，飞机坠毁。
+          小小的飞鸟撞坏庞大、坚实的飞机，真难以想象。试通过估计，说明鸟类对飞机的飞行的威胁。
+          设飞鸟的质量 \( m = 1\,\mathrm{kg} \)，飞机的飞行速度为 \( v = 800\,\mathrm{m/s} \)，
+          若两者相撞，试估算鸟对飞机的撞击力。
+        </p>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>本题描述的是碰撞现象，自然联系到解题的依据是动量定理，作如下分析。</p>
+          <p>由于飞机质量远大于鸟的质量，鸟的残骸留在飞机里，所以两者共同速度为 \( v \)。</p>
+          <p>设鸟体长为 \( l = 30\,\mathrm{cm} \)，则碰撞时间约为</p>
+          <div class="formula">\[ \Delta t = \frac{l}{v} \]</div>
+          <p>取鸟为研究对象，鸟受的撞击力可由动量定理得出。因为</p>
+          <div class="formula">\[ F \Delta t = mv - 0 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ F = \frac{mv}{\Delta t} = \frac{mv^2}{l} = \frac{1 \times 800^2}{0.3} \approx 2 \times 10^6\,\mathrm{N} \]</div>
+          <p>因撞击力是变力，其峰值比上述值大得多。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          鸟对飞机的撞击力约为 \( 2 \times 10^6\,\mathrm{N} \)，其峰值更大，足以损坏飞机。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <!-- ========== 类型 5 ========== -->
+      <h3 class="sub" id="type5"><span class="num">5.</span>给出条件难于取值的估算题</h3>
+
+      <!-- ================= 例 5 ================= -->
+      <section class="example" id="ex5">
+        <h3><span class="tag">例 5</span>估算手电筒释放的可见光光子数</h3>
+        <p class="problem-statement">
+          功率为 \( 1\,\mathrm{W} \) 的手电筒灯泡大约有 5% 的电能转化为可见光，
+          试估算它 \( 1\,\mathrm{s} \) 可释放出多少个可见光的光子。
+        </p>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>虽然可见光的频率范围是 \( 3.9 \sim 8.6 \times 10^{14}\,\mathrm{Hz} \) 范围，
+          但手电筒灯光的光频包括哪些频率，每种频率的光占灯泡发出的光的百分比为多少均难以确定，
+          所以要估算出光子的确切数目是难以办到的，而且是毫无意义的。
+          但是可见光频率的数量级为 \( 10^{14}\,\mathrm{Hz} \)，因而该灯泡 \( 1\,\mathrm{s} \) 发光的光子的数量级为：</p>
+          <div class="formula">\[ N = \frac{\eta P}{h\nu} = \frac{5\% \times 1 \times 1}{6.63 \times 10^{-34} \times 9 \times 10^{14}} \approx 10^{17}\,\text{个} \]</div>
+          <p>式中 \( P \)、\( \eta \) 为一位数，即灯泡释放光子的数量级是 \( 10^{17} \) 个。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          该灯泡 \( 1\,\mathrm{s} \) 释放的可见光光子数量级为 \( 10^{17} \) 个。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <!-- ========== 类型 6 ========== -->
+      <h3 class="sub" id="type6"><span class="num">6.</span>有假设前提的估算题</h3>
+
+      <!-- ================= 例 6 ================= -->
+      <section class="example" id="ex6">
+        <h3><span class="tag">例 6</span>估算灯泡接在低压电源上的实际功率</h3>
+        <p class="problem-statement">
+          将标号为「\( 220\,\mathrm{V} \)，\( 100\,\mathrm{W} \)」的灯泡接在
+          \( 110\,\mathrm{V} \) 的电源上，其实际功率是多少？
+        </p>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>这类题通常认为灯泡的灯丝的电阻不变，于是根据 \( P = \dfrac{U^2}{R} \) 可知，
+          对纯电阻的灯泡来说，其功率跟电压的平方成正比，于是有</p>
+          <div class="formula">\[ P_{\text{实}} = \left( \frac{U_{\text{实}}}{U_{\text{额}}} \right)^2 P_{\text{额}} = \left( \frac{110}{220} \right)^2 \times 100\,\mathrm{W} = 25\,\mathrm{W} \]</div>
+          <p>该数值只是一个估算值，因为灯泡的灯丝的电阻随温度的升高而升高，
+          所以在 \( 110\,\mathrm{V} \) 时的灯丝电阻较 \( 220\,\mathrm{V} \)（正常白炽状态）下的电阻要小，
+          在 \( 110\,\mathrm{V} \) 时灯泡的实际功率肯定大于 \( 25\,\mathrm{W} \)。
+          同时，不同功率时，灯泡中电能转化为光能的百分比也有变化，
+          所以从亮度的直观看，4 只这样的灯泡接在 \( 110\,\mathrm{V} \) 时跟 1 只接在 \( 220\,\mathrm{V} \) 的灯泡也不一样。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          实际功率约为 \( 25\,\mathrm{W} \)，实际值应大于 \( 25\,\mathrm{W} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <!-- ========== 类型 7 ========== -->
+      <h3 class="sub" id="type7"><span class="num">7.</span>考虑主要因素的估算题</h3>
+
+      <!-- ================= 例 7 ================= -->
+      <section class="example" id="ex7">
+        <h3><span class="tag">例 7</span>估算电流表的读数</h3>
+        <p class="problem-statement">
+          如图 13-1 所示电路，\( U = 1.5\,\mathrm{V} \)，\( R_1 = 1\,\mathrm{k\Omega} \)，
+          \( R_2 = 100\,\Omega \)，\( R_3 = 5\,\mathrm{k\Omega} \)，\( R_4 = 200\,\Omega \)，
+          试估算电流表的读数。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig13-1.svg" alt="例7 电路图">
+          <figcaption>图 13-1　估算电流表读数的电路</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>本题可先估算并联部分的电压，因为 \( (R_3 + R_4) \gg R_2 \)，
+          所以并联部分电阻可估为 \( R_2 \)，其电压</p>
+          <div class="formula">\[ U_{\text{并}} \approx \frac{R_2}{R_1} \cdot U = 1.5 \times 10^{-1}\,\mathrm{V} \]</div>
+          <p>再由于 \( R_3 \gg R_4 \)，所以可忽略 \( R_4 \) 计算电流，所以</p>
+          <div class="formula">\[ I = \frac{U_{\text{并}}}{R_3} = \frac{1.5 \times 10^{-1}}{5 \times 10^3} = 3 \times 10^{-5}\,\mathrm{A} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          电流表的读数约为 \( 3 \times 10^{-5}\,\mathrm{A} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <!-- ========== 类型 8 ========== -->
+      <h3 class="sub" id="type8"><span class="num">8.</span>用实验方法求解的估算题</h3>
+
+      <!-- ================= 例 8 ================= -->
+      <section class="example" id="ex8">
+        <h3><span class="tag">例 8</span>估算黄沙的动摩擦因数</h3>
+        <p class="problem-statement">
+          给你干燥且颗粒均匀的黄沙若干，漏斗一个，坐标纸一张，直尺、三角板各一把，
+          要求根据以上工具估算黄沙的动摩擦因数。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig13-2.svg" alt="例8 黄沙圆锥与砂粒受力分析">
+          <figcaption>图 13-2　圆锥面上一粒砂的受力分析</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>取坐标纸一张平放在水平桌面上，将漏斗固定置于坐标纸的正上方，
+          漏斗口对准坐标纸上一点，记下此点的坐标。将黄沙放入漏斗，经过漏斗后，在坐标纸上堆成一个圆锥。
+          用直尺和三角板量出圆锥的高为 \( h \)，从坐标纸上读出圆锥底面半径 \( R \)。
+          取锥面上一粒砂为研究对象，受力分析如图 13-2 所示。</p>
+          <p>由图 13-2 可知</p>
+          <div class="formula">\[ mg\sin\theta - f = 0 \]</div>
+          <div class="formula">\[ mg\cos\theta - N = 0 \]</div>
+          <div class="formula">\[ f = \mu N \]</div>
+          <p>所以</p>
+          <div class="formula">\[ \mu = \tan\theta = \frac{h}{R} \]</div>
+          <p>因此，只要测出 \( h \) 和 \( R \) 之值，就可估算出黄沙的动摩擦因数。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          黄沙的动摩擦因数 \( \mu = \dfrac{h}{R} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <!-- ========== 类型 9 ========== -->
+      <h3 class="sub" id="type9"><span class="num">9.</span>借助数量级估计，确定物理模型</h3>
+
+      <!-- ================= 例 9 ================= -->
+      <section class="example" id="ex9">
+        <h3><span class="tag">例 9</span>电子束通过交变电场的临界电压</h3>
+        <p class="problem-statement">
+          在真空中速度为 \( v_0 = 6.4 \times 10^7\,\mathrm{m/s} \) 的电子束连续射入两平行极板之间，
+          极板长度为 \( l = 8.0 \times 10^{-1}\,\mathrm{m} \)，间距为 \( d = 5.0 \times 10^{-2}\,\mathrm{m} \)，
+          两极板不带电时，电子束将沿两极板中央通过。在两极板上加一 \( 50\,\mathrm{Hz} \) 的交变电压
+          \( u = u_0 \sin\omega t \)，如果所加电压的最大值 \( u_0 \) 超过某一值时，
+          将开始出现以下现象：电子束有时能通过两极板，有时间断，不能通过。求 \( u_0 \) 的大小。
+        </p>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>乍一看题目，当两极板上加一交变电压后，极板间是一交变电场，
+          电子在竖直方向上的加速度是变化的，按中学物理知识似乎无从着手。
+          但通过数量级估计，可知电子通过平行板间所用时间 \( t = \dfrac{l}{v_0} = 10^{-8}\,\mathrm{s} \)，
+          交变电压的周期 \( T \approx 10^{-2}\,\mathrm{s} \)，所以有 \( t \ll T \)，
+          因此，电子通过平行板时，极板间的电压和场强可看作不变。
+          从以上估算来看，作这种近似是完全必要的，也是合理的。由于电子在两极板间作类似平抛运动，故有</p>
+          <div class="formula">\[ a = \frac{eu}{md}, \qquad t = \frac{l}{v_0}, \qquad y = \frac{1}{2}at^2 \]</div>
+          <p>由以上三式，即可解得</p>
+          <div class="formula">\[ u_0 = \frac{m v_0^2 d^2}{e l^2} \]</div>
+          <p>代入数值得 \( u_0 = 91\,\mathrm{V} \)。</p>
+          <p>由本题可知，数量级估算，对于我们分析物理问题，建立正确的图象是很重要的。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          \( u_0 = 91\,\mathrm{V} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <!-- ========== 类型 10 ========== -->
+      <h3 class="sub" id="type10"><span class="num">10.</span>分析测量误差的估算题</h3>
+
+      <!-- ================= 例 10 ================= -->
+      <section class="example" id="ex10">
+        <h3><span class="tag">例 10</span>安培表内接与外接的选择</h3>
+        <p class="problem-statement">
+          有一量程为 \( 0 \sim 0.6 \sim 3\,\mathrm{A} \) 的安培表（\( 0 \sim 0.6\,\mathrm{A} \) 的内阻为
+          \( 0.125\,\Omega \)，\( 0 \sim 3\,\mathrm{A} \) 的内阻为 \( 0.025\,\Omega \)），
+          一量程为 \( 0 \sim 15\,\mathrm{V} \) 的伏特表（内阻为 \( 1.5 \times 10^4\,\Omega \)），
+          一个电压为 \( 12\,\mathrm{V} \) 的蓄电池，一个额定阻值为 \( 0 \sim 200\,\Omega \) 的滑动变阻器，
+          用这些器材（另有导线、开关）如何来测量一个阻值为几十欧姆的电阻？
+        </p>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>本题需要估算伏特表内阻、安培表内阻与待测电阻值的比值的大小，
+          从而确定安培表是内接还是外接。</p>
+          <p>因为电源电动势为 \( 12\,\mathrm{V} \)，滑动变阻器总阻值为 \( 200\,\Omega \)，
+          开始滑片放在最大位置，待测电阻估值为几十欧，所以电路中电流强度可控制在 \( 0.6\,\mathrm{A} \) 之内。</p>
+          <p>如果伏特表内阻 \( R_V \) 跟待测电阻 \( R_x \) 的比值与待测电阻 \( R_x \) 跟安培表的内阻 \( R_A \) 的比值相等，
+          那么用伏安法测量电阻时，两种测量电路是等效的。这时 \( R_x \) 的值为两种电路的分界阻值，设为 \( r \)，则有</p>
+          <div class="formula">\[ \frac{R_V}{r} = \frac{r}{R_A} \]</div>
+          <p>于是有</p>
+          <div class="formula">\[ r = \sqrt{R_V R_A} = \sqrt{1.5 \times 10^4 \times 0.125} = 43.3\,\Omega \]</div>
+          <p>若 \( R_x &lt; r \)，即 \( R_x \ll R_V \)，则应采用安培表外接法测量电路。</p>
+          <p>若 \( R_x &gt; r \)，即 \( R_x \gg R_A \)，则应采用安培表内接法测量电路。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          由 \( r = 43.3\,\Omega \) 作为分界：待测电阻小于 \( r \) 时用安培表外接法，
+          大于 \( r \) 时用安培表内接法。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <div class="summary" id="summary">
+        <span class="label">归纳</span>
+        <p>以上十种类型的估算题只是物理学习中经常遇到的几种估算题罢了。物理学中应用估算是广泛的，
+        不仅在宏观低速的经典物理中有应用，就是在微观高速的量子力学中也不例外。
+        多数情况下只能算到数量级，有时也能达到一位有效数字。
+        物理学中的估算是指运用正确的物理规律和近似计算方法，对实际问题作出一个恰当的解答，
+        它既不是无根据的猜测，也不是无实际意义地盲目追求高精度，它有其科学根据和应用的价值，不能等闲视之。</p>
+      </div>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s13-1.html">
+        <span class="dir-label">上一节</span>
+        一、解物理估算题的要领
+      </a>
+      <a class="next" href="exercise13.html">
+        <span class="dir-label">下一节</span>
+        练习题（十三）
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="40" y1="300" x2="640" y2="300" stroke="#1f2937" stroke-width="2"/>
+  <rect x="440" y="230" width="90" height="70" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+  <text x="470" y="272" font-size="16" fill="#1f2937" font-style="italic">P</text>
+  <line x1="530" y1="265" x2="610" y2="265" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="610,265 601,269 601,261" fill="#dc2626"/>
+  <text x="615" y="270" font-size="15" fill="#dc2626" font-style="italic">v</text>
+  <path d="M 320 265 L 330 255 L 345 275 L 360 255 L 375 275 L 390 255 L 405 275 L 420 255 L 435 265" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="370" y="240" font-size="14" fill="#2563eb" font-style="italic">k</text>
+  <rect x="220" y="230" width="90" height="70" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+  <text x="250" y="272" font-size="16" fill="#1f2937" font-style="italic">Q</text>
+  <text x="460" y="335" font-size="13" fill="#dc2626" font-style="italic">v_P</text>
+  <text x="255" y="335" font-size="13" fill="#dc2626" font-style="italic">v_Q=0</text>
+  <text x="310" y="378" font-size="14" fill="#6b7280">图 5-15</text>
+</svg>

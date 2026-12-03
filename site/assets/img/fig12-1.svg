@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="60" y1="300" x2="580" y2="300" stroke="#6b7280" stroke-width="1.6"/>
+  <line x1="60.0" y1="300.0" x2="55.6" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="97.14285714285714" y1="300.0" x2="92.74285714285713" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="134.28571428571428" y1="300.0" x2="129.88571428571427" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="171.42857142857144" y1="300.0" x2="167.02857142857144" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="208.57142857142858" y1="300.0" x2="204.17142857142858" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="245.71428571428572" y1="300.0" x2="241.31428571428572" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="282.8571428571429" y1="300.0" x2="278.4571428571429" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="320.0" y1="300.0" x2="315.6" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="357.14285714285717" y1="300.0" x2="352.7428571428572" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="394.28571428571433" y1="300.0" x2="389.88571428571436" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="431.42857142857144" y1="300.0" x2="427.02857142857147" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="468.5714285714286" y1="300.0" x2="464.17142857142863" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="505.7142857142858" y1="300.0" x2="501.3142857142858" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="542.8571428571429" y1="300.0" x2="538.4571428571429" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="580.0" y1="300.0" x2="575.6" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <polyline points="140.0,300.0 320.0,120.0 500.0,300.0 140.0,300.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polyline points="211.4,259.8 251.0,220.2 269.3,238.5 229.7,278.1 211.4,259.8" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="241.0558441227157" y="249.85584412271572" font-size="15" fill="#1f2937" text-anchor="middle">m₁</text>
+  <polyline points="408.6,177.5 442.5,211.4 459.5,194.4 425.6,160.5 408.6,177.5" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="435.4558441227157" y="184.54415587728428" font-size="15" fill="#1f2937" text-anchor="middle">m₂</text>
+  <text x="320" y="108" font-size="15" fill="#1f2937" text-anchor="middle">A</text>
+  <text x="126" y="304" font-size="15" fill="#1f2937" text-anchor="middle">B</text>
+  <text x="514" y="304" font-size="15" fill="#1f2937" text-anchor="middle">C</text>
+</svg>

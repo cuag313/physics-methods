@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-25 匀速圆周运动 -->
+  <polygon points="140,120 540,120 500,320 100,320" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="320" cy="220" r="100" fill="none" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="320" cy="220" r="3" fill="#1f2937"/>
+  <line x1="320" y1="220" x2="420" y2="220" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="355" y="210" font-size="15" fill="#2563eb" font-style="italic" text-anchor="start">r</text>
+  <circle cx="420" cy="220" r="8" fill="white" stroke="#1f2937" stroke-width="2"/>
+  <line x1="428" y1="220" x2="484.5" y2="220.0" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="490.0,220.0 484.5,225.0 484.5,215.0" fill="#dc2626"/>
+  <text x="480" y="208" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">F</text>
+  <text x="320" y="370" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-25</text>
+</svg>

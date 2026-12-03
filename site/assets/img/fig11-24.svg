@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<ellipse cx="220" cy="200" rx="55" ry="115" fill="none" stroke="#1f2937" stroke-width="2.2"/>
+  <line x1="80" y1="200" x2="520" y2="200" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <circle cx="220" cy="85" r="3.5" fill="#1f2937"/>
+  <line x1="220" y1="85" x2="400" y2="200" stroke="#4b5563" stroke-width="2"/>
+  <circle cx="400" cy="200" r="7" fill="#fff" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="410" y="206" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">m</text>
+  <text x="315" y="130" font-size="15" fill="#4b5563" text-anchor="start" font-style="italic">L</text>
+  <text x="220" y="348" font-size="14" fill="#6b7280" text-anchor="middle">图 11-24</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="320" fill="#fff"/>
+<line x1="40" y1="60" x2="640" y2="60" stroke="#4b5563" stroke-width="2"/>
+<line x1="80" y1="200" x2="560" y2="200" stroke="#1f2937" stroke-width="5"/>
+<text x="62" y="190" font-size="15" fill="#1f2937" text-anchor="start">A</text>
+<text x="568" y="190" font-size="15" fill="#1f2937" text-anchor="start">B</text>
+<circle cx="200" cy="200" r="5" fill="#1f2937"/>
+<text x="192" y="225" font-size="15" fill="#1f2937" text-anchor="start">O</text>
+<line x1="180" y1="215" x2="220" y2="215" stroke="#4b5563" stroke-width="2"/>
+<line x1="185" y1="215" x2="175" y2="235" stroke="#4b5563" stroke-width="1.5"/>
+<line x1="195" y1="215" x2="185" y2="235" stroke="#4b5563" stroke-width="1.5"/>
+<line x1="205" y1="215" x2="195" y2="235" stroke="#4b5563" stroke-width="1.5"/>
+<line x1="215" y1="215" x2="205" y2="235" stroke="#4b5563" stroke-width="1.5"/>
+<line x1="560" y1="200" x2="500" y2="60" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="500" cy="60" r="3" fill="#1f2937"/>
+<path d="M 500.0 200.0 A 60 60 0 0 0 508.0 170.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<text x="480" y="175" font-size="13" fill="#2563eb" text-anchor="start">30°</text>
+<line x1="320" y1="200" x2="320" y2="260" stroke="#dc2626" stroke-width="2.5"/><polygon points="320.0,260.0 315.9,250.9 324.1,250.9" fill="#dc2626"/>
+<text x="328" y="255" font-size="14" fill="#dc2626" font-style="italic" text-anchor="start">G</text>
+<circle cx="280" cy="200" r="4" fill="#1f2937"/>
+<line x1="280" y1="200" x2="280" y2="255" stroke="#dc2626" stroke-width="2"/><polygon points="280.0,255.0 275.9,245.9 284.1,245.9" fill="#dc2626"/>
+<text x="288" y="250" font-size="14" fill="#dc2626" font-style="italic" text-anchor="start">N</text>
+<line x1="80" y1="300" x2="200" y2="300" stroke="#2563eb" stroke-width="1.2"/>
+<text x="115" y="315" font-size="12" fill="#2563eb" text-anchor="start">3m</text>
+<line x1="200" y1="300" x2="560" y2="300" stroke="#2563eb" stroke-width="1.2"/>
+<text x="340" y="315" font-size="12" fill="#2563eb" text-anchor="start">9m</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-3</text>
+</svg>

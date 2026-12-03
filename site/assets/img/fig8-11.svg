@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="380" fill="#fff"/>
+<line x1="60" y1="320" x2="620" y2="320" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="150" y1="320" x2="550" y2="140" stroke="#1f2937" stroke-width="5"/>
+<text x="130" y="338" font-size="15" fill="#1f2937" text-anchor="start">A</text>
+<text x="558" y="132" font-size="15" fill="#1f2937" text-anchor="start">B</text>
+<line x1="550" y1="140" x2="550" y2="50" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="520" y1="50" x2="580" y2="50" stroke="#4b5563" stroke-width="2"/>
+<path d="M 250.0 320.0 A 100 100 0 0 0 240.6 362.3" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<text x="250" y="302" font-size="14" fill="#2563eb" font-style="italic" text-anchor="start">α</text>
+<path d="M 490.0 140.0 A 60 60 0 0 0 529.5 83.6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<text x="475" y="155" font-size="14" fill="#2563eb" font-style="italic" text-anchor="start">β</text>
+<line x1="350" y1="230" x2="350" y2="290" stroke="#dc2626" stroke-width="2.5"/><polygon points="350.0,290.0 345.9,280.9 354.1,280.9" fill="#dc2626"/>
+<text x="358" y="288" font-size="14" fill="#dc2626" font-style="italic" text-anchor="start">G</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-11</text>
+</svg>

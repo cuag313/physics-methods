@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图1-17 例4：左、右两半拱分离体受力 -->
+  <!-- 左半拱 A→C：弧 A(75,260)→C(205,130) -->
+  <path d="M 75 260 A 130 130 0 0 1 205 130" fill="none" stroke="#1f2937" stroke-width="5"/>
+  <circle cx="75" cy="260" r="5.5" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="52" y="252" font-size="15" fill="#1f2937" font-style="italic">A</text>
+  <circle cx="205" cy="130" r="5.5" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="197" y="152" font-size="15" fill="#1f2937" font-style="italic">C</text>
+  <!-- 左半拱 C 处：N（指向左上）、F（水平向右） -->
+  <line x1="205" y1="130" x2="152" y2="77" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="143,68 143,86 159,78" fill="#dc2626"/>
+  <text x="128" y="62" font-size="15" fill="#dc2626" font-style="italic">N</text>
+  <line x1="205" y1="130" x2="272" y2="130" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="282,130 266,122 266,138" fill="#dc2626"/>
+  <text x="240" y="118" font-size="15" fill="#dc2626" font-style="italic">F</text>
+  <!-- 右半拱 C→B：弧 C(430,130)→B(560,260) -->
+  <path d="M 430 130 A 130 130 0 0 1 560 260" fill="none" stroke="#1f2937" stroke-width="5"/>
+  <circle cx="430" cy="130" r="5.5" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="422" y="118" font-size="15" fill="#1f2937" font-style="italic">C</text>
+  <circle cx="560" cy="260" r="5.5" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="572" y="256" font-size="15" fill="#1f2937" font-style="italic">B</text>
+  <!-- CB 连线虚线（力作用线） -->
+  <line x1="388" y1="88" x2="602" y2="302" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <!-- N'：C 处沿 CB 指向右下 -->
+  <line x1="430" y1="130" x2="478" y2="178" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="487,187 478,171 467,182" fill="#dc2626"/>
+  <text x="470" y="172" font-size="15" fill="#dc2626" font-style="italic">N</text>
+  <text x="485" y="176" font-size="11" fill="#dc2626" font-style="italic">′</text>
+  <!-- N_B：B 处沿 CB 指向左上 -->
+  <line x1="560" y1="260" x2="512" y2="212" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="503,203 503,221 519,213" fill="#dc2626"/>
+  <text x="468" y="216" font-size="15" fill="#dc2626" font-style="italic">N</text>
+  <text x="483" y="220" font-size="11" fill="#dc2626" font-style="italic">B</text>
+  <text x="310" y="340" font-size="14" fill="#6b7280">图 1-17</text>
+</svg>

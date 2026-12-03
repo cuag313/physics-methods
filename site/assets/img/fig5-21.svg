@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="120" y1="60" x2="120" y2="380" stroke="#1f2937" stroke-width="3"/>
+  <text x="100" y="50" font-size="13" fill="#1f2937">墙</text>
+  <line x1="120" y1="80" x2="420" y2="320" stroke="#1f2937" stroke-width="4"/>
+  <circle cx="120" cy="80" r="4" fill="#1f2937"/>
+  <text x="105" y="72" font-size="15" fill="#1f2937" font-style="italic">A</text>
+  <circle cx="420" cy="320" r="4" fill="#1f2937"/>
+  <text x="428" y="330" font-size="15" fill="#1f2937" font-style="italic">B</text>
+  <circle cx="240" cy="220" r="30" stroke="#1f2937" stroke-width="2" fill="#e5e7eb"/>
+  <text x="230" y="225" font-size="14" fill="#dc2626" font-style="italic">G</text>
+  <line x1="420" y1="320" x2="560" y2="320" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="420" y1="320" x2="560" y2="320" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="560,320 551,324 551,316" fill="#dc2626"/>
+  <text x="565" y="325" font-size="13" fill="#dc2626" font-style="italic">T</text>
+  <path d="M 180.0 80.0 A 60 60 0 0 1 166.6 42.2" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="185" y="115" font-size="14" fill="#2563eb" font-style="italic">θ</text>
+  <text x="310" y="395" font-size="14" fill="#6b7280">图 5-21</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <circle cx="340" cy="200" r="130" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <circle cx="340" cy="200" r="3" fill="#1f2937"/>
+  <text x="348" y="195" font-size="13" fill="#1f2937" font-style="italic">O</text>
+  <line x1="340" y1="70" x2="340" y2="30" stroke="#1f2937" stroke-width="2"/>
+  <rect x="235" y="225" width="30" height="20" fill="#d1d5db" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="220" y="255" font-size="13" fill="#1f2937" font-style="italic">A</text>
+  <rect x="415" y="225" width="30" height="20" fill="#d1d5db" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="430" y="255" font-size="13" fill="#1f2937" font-style="italic">B</text>
+  <line x1="340" y1="200" x2="340" y2="70" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M 302.5 265.0 A 75 75 0 0 1 340.0 275.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="295" y="145" font-size="13" fill="#2563eb" font-style="italic">α</text>
+  <text x="310" y="395" font-size="14" fill="#6b7280">图 5-70</text>
+</svg>

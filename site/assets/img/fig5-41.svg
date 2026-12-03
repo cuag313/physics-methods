@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="40" y1="320" x2="640" y2="320" stroke="#1f2937" stroke-width="2"/>
+  <rect x="260" y="180" width="140" height="140" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="315" y="260" font-size="16" fill="#1f2937" font-style="italic">A</text>
+  <line x1="400" y1="180" x2="480" y2="120" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="480,120 475,129 470,122" fill="#dc2626"/>
+  <text x="485" y="112" font-size="15" fill="#dc2626" font-style="italic">F</text>
+  <line x1="260" y1="345" x2="400" y2="345" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="315" y="365" font-size="14" fill="#1f2937" font-style="italic">a</text>
+  <text x="310" y="390" font-size="14" fill="#6b7280">图 5-41</text>
+</svg>

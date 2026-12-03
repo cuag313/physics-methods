@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-24 ball at top -->
+  <path d="M 180 280 A 140 140 0 1 1 460 280" fill="none" stroke="#4b5563" stroke-width="2.5"/>
+  <line x1="180" y1="280" x2="460" y2="280" stroke="#9ca3af" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <circle cx="320" cy="114" r="26" fill="#e0e7ff" stroke="#1f2937" stroke-width="2"/>
+  <text x="312" y="106" font-size="14" fill="#1f2937" text-anchor="start">m</text>
+  <line x1="320" y1="114" x2="320.0" y2="65.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="320,59 314.0,51.0 326.0,51.0" fill="#dc2626"/>
+  <text x="328" y="74" font-size="12" fill="#dc2626" text-anchor="start">N</text>
+  <line x1="320" y1="114" x2="320.0" y2="163.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="320,169 326.0,177.0 314.0,177.0" fill="#dc2626"/>
+  <text x="328" y="164" font-size="12" fill="#dc2626" text-anchor="start">mg</text>
+  <circle cx="320" cy="280" r="3" fill="#1f2937"/>
+  <text x="328" y="296" font-size="13" fill="#1f2937" text-anchor="start">O</text>
+</svg>

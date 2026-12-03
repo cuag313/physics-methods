@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一、模型的等效 | 第十章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="模型的等效：把球、杆等系统等效为一根棒，用等效模型法巧解平衡问题，配合三道例题。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十章 等效法解题技巧</a><span class="sep">/</span>
+      一、模型的等效
+    </nav>
+
+    <article>
+      <h1>一、模型的等效</h1>
+          <p>把两个（或多个）物体组成的系统，等效为一根具有相同受力效果的棒（或单一模型），往往可以使复杂的平衡问题变得十分简单。下面通过几个例子来说明这种等效模型法。</p>
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>光滑圆球双绳悬挂</h3>
+                  <p class="problem-statement">
+          有两个半径均为 \( r \) 的光滑圆球 \( A \) 和 \( B \)，分别用长为 \( l \) 的细绳悬挂在 \( O \) 点，如图 10-1 所示，\( A \)、\( B \) 的重量分别为 \( P \) 和 \( Q \)，两球平衡时，\( OA \) 线与铅直线间的夹角为 \( 60^\circ \)，求 \( P/Q \) 的值。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-1.svg" alt="例1 双球悬挂">
+          <figcaption>图 10-1　两球悬挂于 O 点</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>本题有多种解法，下面用等效模型法求解。把两球所组成的系统等效为一根长为 \( 2r \)，方位与 \( BA \) 一样，重为 \( P+Q \) 的棒，其重心在 \( O' \) 上，如图 10-2 所示。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-2.svg" alt="例1 等效棒模型">
+          <figcaption>图 10-2　等效为重 \( P+Q \) 的棒</figcaption>
+        </figure>
+          <p>\( O' \) 必在通过 \( O \) 点的竖直线上，因为 \( O \) 在原系统的重心的铅直线上，所以有</p>
+          <div class="formula">\\[ O'A = \frac{Q}{P+Q} \cdot 2r \]</div>
+          <p>对 \( \triangle OO'A \) 运用正弦定理有</p>
+          <div class="formula">\\[ \frac{\sin\alpha}{OA} = \frac{\sin(120^\circ - \alpha)}{O'A} \]</div>
+          <p>而</p>
+          <div class="formula">\\[ \sin\alpha = \frac{\sqrt{3}}{2}\cos\alpha + \frac{1}{2}\sin\alpha \]</div>
+          <p>解得 \( \alpha = 60^\circ \)，于是 \( OA = O'A \)，即</p>
+          <div class="formula">\\[ l + r = \frac{2rQ}{P+Q} \]</div>
+          <p>所以</p>
+          <div class="formula">\\[ \frac{P}{Q} = \frac{r-l}{r+l} \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          两球重量之比 \( \dfrac{P}{Q} = \dfrac{r-l}{r+l} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <p>由上例可知，将圆球作特殊处理后，把它模拟成一根棒，这种模拟虽然改变了原来物体的形状，但是物体所受作用力的效果不变，这是等效法的关键。因此我们在对物理问题进行等效处理时，一定要抓住效果相同这一点，否则等效法就失去了意义。</p>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>细杆悬球与细绳悬球</h3>
+                  <p class="problem-statement">
+          半径为 \( r \) 的 \( P \) 球用一根没有重量的细杆 \( OC \) 悬挂在 \( O \) 点，杆的上方可绕 \( O \) 点自由转动，杆长为 \( L \)，在 \( O \) 点系一根细绳，绳的另一端拴着一个重为 \( Q \) 的球，如图 10-3 所示。当系统达到平衡时，杆 \( OC \) 与竖直方向的夹角为 \( \theta = 30^\circ \)，则 \( P/Q \) 的值为多少？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-3.svg" alt="例2 杆球与绳球">
+          <figcaption>图 10-3　杆 OC 与细绳悬挂两球</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>此题也有多种解法，现用等效模型法求解。</p>
+          <p>这个装置可以等效模拟成 \( AD \) 杆，其重为 \( P+Q \)，其中重心位置在 \( O' \) 处，且 \( O' \) 必在过 \( O \) 点的铅直线上，因为 \( O \) 在原系统的重心的铅直线上，如图 10-4 所示。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-4.svg" alt="例2 等效 AD 杆">
+          <figcaption>图 10-4　等效为重 \( P+Q \) 的 \( AD \) 杆</figcaption>
+        </figure>
+          <p>在 \( \triangle OO'D \) 中，因为 \( OO' \perp AD \)，故 \( \angle O'OD = 90^\circ \)，则</p>
+          <div class="formula">\\[ \sin\theta = \frac{O'D}{OD} \]</div>
+          <p>所以 \( O'D = OD\sin\theta \)，即</p>
+          <div class="formula">\\[ \frac{2rP}{P+Q} = (L+r)\sin 30^\circ \]</div>
+          <p>化简得</p>
+          <div class="formula">\\[ (r-L)Q = (L+r)P \]</div>
+          <p>所以</p>
+          <div class="formula">\\[ \frac{P}{Q} = \frac{r-L}{r+L} \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          \( \dfrac{P}{Q} = \dfrac{r-L}{r+L} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <p>这个例子进一步说明，运用等效法解题时，只要找准了等效的关系，问题便迎刃而解。但模拟所得的物体，其所受各力的效果应与原来的物体一样，否则就会使模拟不等效，把问题的性质搞错。因此在使用等效模拟法解题时要特别谨慎。</p>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>光滑圆筒内两球的压力</h3>
+                  <p class="problem-statement">
+          两个重都是 \( G \)，半径都是 \( r \) 的光滑圆球放在半径为 \( R \)（\( R &lt; 2r \)）的光滑的圆筒形容器内，如图 10-5 所示，求筒壁对球的压力。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-5.svg" alt="例3 圆筒内两球">
+          <figcaption>图 10-5　圆筒形容器内的两球</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>将两球等效模拟成一根长为 \( 2r \)、重为 \( 2G \)、方位与 \( AB \) 一样的棒，其重心位置在 \( O \) 点，如图 10-6 所示。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-6.svg" alt="例3 等效棒">
+          <figcaption>图 10-6　等效为重 \( 2G \) 的棒</figcaption>
+        </figure>
+          <p>以 \( A \) 为转轴，由刚体平衡条件可知</p>
+          <div class="formula">\\[ N_1 \cdot AC = 2G \cdot OB\cos\alpha \]</div>
+          <p>因为 \( BC = 2(R-r) \)，所以</p>
+          <div class="formula">\\[ AC = \sqrt{AB^2 - BC^2} = \sqrt{4r^2 - 4(R-r)^2} = 2\sqrt{2rR - R^2} \]</div>
+          <div class="formula">\\[ \cos\alpha = \frac{BC}{AB} = \frac{R-r}{r} \]</div>
+          <p>解得</p>
+          <div class="formula">\\[ N_1 = \frac{2G(R-r)}{r} \\cdot \\frac{r}{\\sqrt{2rR-R^2}} = \\frac{2G(R-r)}{\\sqrt{2rR-R^2}} \]</div>
+          <p>同理 \( N_2 = N_1 \)，故筒壁对球的压力为 \( \dfrac{2G(R-r)}{\sqrt{2rR-R^2}} \)。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          筒壁对球的压力为 \( \dfrac{2G(R-r)}{\sqrt{2rR-R^2}} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="index.html">
+        <span class="dir-label">上一页</span>
+        第十章目录
+      </a>
+      <a class="next" href="s10-2.html">
+        <span class="dir-label">下一节</span>
+        二、重力的等效
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

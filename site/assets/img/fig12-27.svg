@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="80" y1="100" x2="113.0" y2="100.0" stroke="#6b7280" stroke-width="1.5"/>
+  <polygon points="120.0,100.0 113.0,97.1 113.0,102.9" fill="#6b7280"/>
+  <line x1="140" y1="100" x2="173.0" y2="100.0" stroke="#6b7280" stroke-width="1.5"/>
+  <polygon points="180.0,100.0 173.0,97.1 173.0,102.9" fill="#6b7280"/>
+  <line x1="200" y1="100" x2="233.0" y2="100.0" stroke="#6b7280" stroke-width="1.5"/>
+  <polygon points="240.0,100.0 233.0,97.1 233.0,102.9" fill="#6b7280"/>
+  <line x1="260" y1="100" x2="293.0" y2="100.0" stroke="#6b7280" stroke-width="1.5"/>
+  <polygon points="300.0,100.0 293.0,97.1 293.0,102.9" fill="#6b7280"/>
+  <line x1="320" y1="100" x2="353.0" y2="100.0" stroke="#6b7280" stroke-width="1.5"/>
+  <polygon points="360.0,100.0 353.0,97.1 353.0,102.9" fill="#6b7280"/>
+  <line x1="380" y1="100" x2="413.0" y2="100.0" stroke="#6b7280" stroke-width="1.5"/>
+  <polygon points="420.0,100.0 413.0,97.1 413.0,102.9" fill="#6b7280"/>
+  <line x1="440" y1="100" x2="473.0" y2="100.0" stroke="#6b7280" stroke-width="1.5"/>
+  <polygon points="480.0,100.0 473.0,97.1 473.0,102.9" fill="#6b7280"/>
+  <line x1="500" y1="100" x2="533.0" y2="100.0" stroke="#6b7280" stroke-width="1.5"/>
+  <polygon points="540.0,100.0 533.0,97.1 533.0,102.9" fill="#6b7280"/>
+  <line x1="560" y1="100" x2="593.0" y2="100.0" stroke="#6b7280" stroke-width="1.5"/>
+  <polygon points="600.0,100.0 593.0,97.1 593.0,102.9" fill="#6b7280"/>
+  <text x="50" y="104" font-size="13" fill="#6b7280" text-anchor="start">E</text>
+  <circle cx="150" cy="180" r="4" fill="#1f2937"/>
+  <line x1="150" y1="180" x2="110" y2="260" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="110" cy="260" r="16" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="110" y="266" font-size="10" fill="#1f2937" text-anchor="middle">m₁</text>
+  <line x1="110" y1="260" x2="170" y2="300" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="170" cy="300" r="20" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="170" y="306" font-size="10" fill="#1f2937" text-anchor="middle">m₂</text>
+  <text x="200" y="200" font-size="16" fill="#1f2937" text-anchor="start">A</text>
+  <circle cx="430" cy="180" r="4" fill="#1f2937"/>
+  <line x1="430" y1="180" x2="390" y2="260" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="390" cy="260" r="16" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="390" y="266" font-size="10" fill="#1f2937" text-anchor="middle">m₁</text>
+  <line x1="390" y1="260" x2="450" y2="300" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="450" cy="300" r="20" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="450" y="306" font-size="10" fill="#1f2937" text-anchor="middle">m₂</text>
+  <text x="480" y="200" font-size="16" fill="#1f2937" text-anchor="start">B</text>
+  <circle cx="150" cy="320" r="4" fill="#1f2937"/>
+  <line x1="150" y1="320" x2="110" y2="400" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="110" cy="400" r="16" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="110" y="406" font-size="10" fill="#1f2937" text-anchor="middle">m₁</text>
+  <line x1="110" y1="400" x2="170" y2="440" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="170" cy="440" r="20" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="170" y="446" font-size="10" fill="#1f2937" text-anchor="middle">m₂</text>
+  <text x="200" y="340" font-size="16" fill="#1f2937" text-anchor="start">C</text>
+  <circle cx="430" cy="320" r="4" fill="#1f2937"/>
+  <line x1="430" y1="320" x2="390" y2="400" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="390" cy="400" r="16" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="390" y="406" font-size="10" fill="#1f2937" text-anchor="middle">m₁</text>
+  <line x1="390" y1="400" x2="450" y2="440" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="450" cy="440" r="20" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="450" y="446" font-size="10" fill="#1f2937" text-anchor="middle">m₂</text>
+  <text x="480" y="340" font-size="16" fill="#1f2937" text-anchor="start">D</text>
+</svg>

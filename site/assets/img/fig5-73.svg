@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <circle cx="340" cy="80" r="5" fill="#1f2937"/>
+  <text x="348" y="72" font-size="14" fill="#1f2937" font-style="italic">O</text>
+  <line x1="340" y1="80" x2="240" y2="250" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="240" cy="250" r="14" stroke="#1f2937" stroke-width="2" fill="#e5e7eb"/>
+  <text x="225" y="275" font-size="14" fill="#1f2937" font-style="italic">A</text>
+  <path d="M 240 250 A 210 210 0 0 1 340 290" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="310" y="395" font-size="14" fill="#6b7280">图 5-73</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图9-29 例1 负载线作图 -->
+  <line x1="100" y1="300" x2="440" y2="300" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="448,300 438,295 438,305" fill="#1f2937"/>
+  <line x1="100" y1="300" x2="100" y2="70" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="100,62 95,72 105,72" fill="#1f2937"/>
+  <text x="454" y="305" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">i (mA)</text>
+  <text x="86" y="58" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">U (V)</text>
+  <line x1="170" y1="296" x2="170" y2="304" stroke="#1f2937" stroke-width="1.4"/>
+  <text x="170" y="318" font-size="12" fill="#6b7280" text-anchor="middle">1</text>
+  <line x1="240" y1="296" x2="240" y2="304" stroke="#1f2937" stroke-width="1.4"/>
+  <text x="240" y="318" font-size="12" fill="#6b7280" text-anchor="middle">2</text>
+  <line x1="310" y1="296" x2="310" y2="304" stroke="#1f2937" stroke-width="1.4"/>
+  <text x="310" y="318" font-size="12" fill="#6b7280" text-anchor="middle">3</text>
+  <line x1="380" y1="296" x2="380" y2="304" stroke="#1f2937" stroke-width="1.4"/>
+  <text x="380" y="318" font-size="12" fill="#6b7280" text-anchor="middle">4</text>
+  <line x1="96" y1="240" x2="104" y2="240" stroke="#1f2937" stroke-width="1.4"/>
+  <text x="92" y="244" font-size="12" fill="#6b7280" text-anchor="end">1</text>
+  <line x1="96" y1="180" x2="104" y2="180" stroke="#1f2937" stroke-width="1.4"/>
+  <text x="92" y="184" font-size="12" fill="#6b7280" text-anchor="end">2</text>
+  <line x1="96" y1="120" x2="104" y2="120" stroke="#1f2937" stroke-width="1.4"/>
+  <text x="92" y="124" font-size="12" fill="#6b7280" text-anchor="end">3</text>
+  <path d="M 100.0,300.0 L 107.0,281.5 L 114.0,265.7 L 121.0,252.0 L 128.0,240.0 L 135.0,229.4 L 142.0,220.0 L 149.0,211.6 L 156.0,204.0 L 163.0,197.1 L 170.0,190.9 L 177.0,185.2 L 184.0,180.0 L 191.0,175.2 L 198.0,170.8 L 205.0,166.7 L 212.0,162.9 L 219.0,159.3 L 226.0,156.0 L 233.0,152.9 L 240.0,150.0 L 247.0,147.3 L 254.0,144.7 L 261.0,142.3 L 268.0,140.0 L 275.0,137.8 L 282.0,135.8 L 289.0,133.8 L 296.0,132.0 L 303.0,130.2 L 310.0,128.6" fill="none" stroke="#1f2937" stroke-width="2.3"/>
+  <text x="260.0" y="126.0" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">A</text>
+  <line x1="100" y1="90.0" x2="345.0" y2="300" stroke="#2563eb" stroke-width="2"/>
+  <text x="190.0" y="144.0" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">B</text>
+  <circle cx="205.0" cy="180" r="5" fill="#dc2626"/>
+  <line x1="100" y1="300" x2="324.0" y2="108.0" stroke="#dc2626" stroke-width="2"/>
+  <text x="286.0" y="126.0" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">C</text>
+  <circle cx="310" cy="120" r="5" fill="#dc2626"/>
+  <text x="78" y="305" font-size="13" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <text x="300" y="375" font-size="14" fill="#6b7280" text-anchor="middle">图 9-29</text>
+</svg>

@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一、平衡问题中的临界条件 | 第八章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="平衡问题中的临界条件：绳杆支架最大载荷、木板行走范围、斜面推力范围、摩擦角、平衡稳定性等，例 1–9。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第八章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第八章 利用临界条件解题技巧</a><span class="sep">/</span>
+      一、平衡问题中的临界条件
+    </nav>
+
+    <article>
+      <h1>一、平衡问题中的临界条件</h1>
+
+      <p>在物理习题中，经常出现某些物理量的变化只能在一定范围内发生，一般把范围的端点值称为<b>临界值</b>。还有些物理量在变化过程中出现不同的变化规律，处在不同规律交点处的值往往称之为<b>边界值</b>。利用临界值和边界值来作为求解物理习题思维的起点是一种很有用的思考途径，也可以说是利用临界条件求解。如何利用临界条件或寻求临界条件解题呢？下面就物理习题中经常出现的此类问题进行具体分析。</p>
+
+      <p>因为临界条件一般很难确定，所以本部分在解题时增加了「分析」和「归纳」两部分内容，以帮助读者掌握寻找临界条件的途径。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>绳杆支架的最大悬挂重量</h3>
+        <p class="problem-statement">
+          如图 8-1 所示，绳子 \( AB \) 能承受的最大拉力为 \( 1000\,\mathrm{N} \)，杆 \( AC \) 能承受的最大压力为 \( 2000\,\mathrm{N} \)。问：\( A \) 点最多能悬挂多重的物体（杆、绳的重力不计）？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig8-1.svg" alt="例1 绳杆支架">
+          <figcaption>图 8-1　绳 \( AB \) 与杆 \( AC \) 组成的支架</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>这类支架在不考虑自身重力时，一般采用结点法，即以结点 \( A \) 为研究对象。\( A \) 点受到三个力的作用，如图 8-2 所示：重物的拉力（大小为 \( G \)）、绳 \( AB \) 的拉力 \( T \) 和杆 \( AC \) 的支持力 \( N \)。\( T \) 和 \( N \) 均有临界值，在 \( A \) 点悬挂的重物对绳的拉力和对杆的压力均不能超过其临界值，一旦超过临界值，\( A \) 点的平衡就会被破坏。为此，选 \( T \)、\( N \) 的临界值为突破口。\( A \) 点受三力平衡，由平衡知识可知，这三力中任意两个力的合力与第三力是一对平衡力。如图 8-2 所示，\( N \) 和 \( T \) 的合力大小为 \( G \)。若 \( T \) 取临界值时 \( G \) 的最大值为 \( G_T \)；\( N \) 取最大值时 \( G \) 的最大值为 \( G_N \)，那么 \( A \) 点能悬挂的重物的最大重力是 \( G_T \) 和 \( G_N \) 中的较小值。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig8-2.svg" alt="例1 A点受力分析">
+            <figcaption>图 8-2　\( A \) 点受力图与力三角形</figcaption>
+          </figure>
+
+          <p><span class="label">解</span>以结点 \( A \) 为研究对象，作出其受力图如图 8-2 所示。用力的合成法则求出 \( N \) 和 \( T \) 的合力与 \( G \) 是一对平衡力。在图 8-2 的力三角形中，由正弦定理有</p>
+          <div class="formula">\[ \frac{N}{\sin 60^\circ} = \frac{G}{\sin 75^\circ}, \qquad \frac{T}{\sin 45^\circ} = \frac{G}{\sin 75^\circ} \]</div>
+          <p>当 \( N_x = 2000\,\mathrm{N} \) 时，有</p>
+          <div class="formula">\[ G_N = N_x \frac{\sin 75^\circ}{\sin 60^\circ} = 2000 \times \frac{0.966}{0.866} = 2230\,\mathrm{N} \]</div>
+          <p>当 \( T_x = 1000\,\mathrm{N} \) 时，有</p>
+          <div class="formula">\[ G_T = T_x \frac{\sin 75^\circ}{\sin 45^\circ} = 1000 \times \frac{0.966}{0.707} = 1366\,\mathrm{N} \]</div>
+          <p>当 \( T \) 最大时，重物的重力只能是 \( 1366\,\mathrm{N} \)。若挂上重 \( 2230\,\mathrm{N} \) 的重物时，\( AB \) 绳势必会拉断，故 \( A \) 点最多只能挂重为 \( 1366\,\mathrm{N} \) 的重物。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>\( A \) 点最多能悬挂重为 \( 1366\,\mathrm{N} \) 的物体。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>这是一道利用临界条件作为突破口来求解其他物理量的问题。本题存在着两个临界条件，但实质上只需一个临界条件。利用临界条件求出最大重物的重力值后进行比较，再找出合理的答案。此题解法较多：一种是利用当 \( T \) 取 \( 1000\,\mathrm{N} \) 时，\( N \) 对应的值是 \( N_0 \)，若 \( N_0 \leqslant 2000\,\mathrm{N} \)，则以 \( T = 1000\,\mathrm{N} \) 来求 \( G_x \)；或者是利用 \( N \) 取 \( 2000\,\mathrm{N} \) 时 \( T \) 对应的 \( T_0 \) 与 \( 1000\,\mathrm{N} \) 的关系，来确定两个临界条件中哪个临界条件才是解题的关键。</p>
+      </div>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>人沿木板安全行走的范围</h3>
+        <p class="problem-statement">
+          一均匀木板 \( AB \) 长 \( 12\,\mathrm{m} \)，重 \( 200\,\mathrm{N} \)，距 \( A \) 端 \( 3\,\mathrm{m} \) 处有一固定转动轴 \( O \)，另一端用轻绳悬挂使板呈水平状态，绳与板的夹角为 \( 30^\circ \)，如图 8-3 所示。如果绳能承受的最大拉力为 \( 200\,\mathrm{N} \)，欲使一个重为 \( 600\,\mathrm{N} \) 的人能在该板上安全行走，求人行走的范围。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig8-3.svg" alt="例2 木板与转轴">
+          <figcaption>图 8-3　均匀木板 \( AB \) 与固定转轴 \( O \)</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>人在木板上安全行走，意味着木板的平衡状态不被破坏。以木板为研究对象，对木板的固定转轴只要求合力矩为零。木板除转轴外，共受三个力作用：重力 \( G \)、人对木板的压力 \( N \) 和绳对木板的拉力 \( T \)。因为绳的张力有一定的范围，因而张力 \( T \) 为导致人在木板上安全行走的范围的条件。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig8-4.svg" alt="例2 木板受力图">
+            <figcaption>图 8-4　木板受力图</figcaption>
+          </figure>
+
+          <p><span class="label">解</span>作出木板的受力图如图 8-4 所示。木板重力 \( G = 200\,\mathrm{N} \)，绳的拉力 \( T \)，人对木板的压力 \( N \)。人对木板的压力大小等于人的重力，即 \( N = 600\,\mathrm{N} \)。设人距 \( O \) 点的距离为 \( l \)（人站在 \( O \) 点右侧为正），张力 \( T \) 的力臂</p>
+          <div class="formula">\[ L_T = BO \sin 30^\circ = (12-3) \times \frac{1}{2} = 4.5\,\mathrm{m} \]</div>
+          <p>重力 \( G \) 的力臂</p>
+          <div class="formula">\[ L_G = 6 - 3 = 3\,\mathrm{m} \]</div>
+          <p>由有固定转动轴的平衡条件可得</p>
+          <div class="formula">\[ T L_T - G L_G - N l = 0 \]</div>
+          <div class="formula">\[ T \times 4.5 - 200 \times 3 - 600\,l = 0 \]</div>
+          <p>解得</p>
+          <div class="formula">\[ T = \frac{400}{3}(1 + l)\,\mathrm{N} \]</div>
+          <p>又因为 \( 0 &lt; T \leqslant 200\,\mathrm{N} \)，所以</p>
+          <div class="formula">\[ 0 &lt; \frac{400}{3}(1 + l) \leqslant 200 \]</div>
+          <p>即</p>
+          <div class="formula">\[ -1\,\mathrm{m} &lt; l \leqslant 0.5\,\mathrm{m} \]</div>
+          <p>故人安全行走的范围应是转轴 \( O \) 点左边 \( 1\,\mathrm{m} \) 到转轴右边 \( 0.5\,\mathrm{m} \) 内。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>人安全行走的范围是转轴 \( O \) 左侧 \( 1\,\mathrm{m} \) 到右侧 \( 0.5\,\mathrm{m} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>处理范围一类的习题，一般采用的方法是根据题意所给的条件建立物理方程，然后再根据某一物理量的临界条件建立不等式，最后解得结果。也有不少人不习惯建立不等式，而采取范围端点值建立等式求解，这种作法往往容易把取值范围搞错。</p>
+      </div>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>斜面上水平推力的范围</h3>
+        <p class="problem-statement">
+          一重 \( 100\,\mathrm{N} \) 的物体放在倾角为 \( \theta = 37^\circ \) 的固定斜面上，物体和斜面间摩擦因数为 \( \mu = 0.2 \)。要使物体静止在斜面上，作用在物体上的水平推力 \( F \) 应多大（\( \sin 37^\circ = 0.6 \)，\( \cos 37^\circ = 0.8 \)）？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig8-5.svg" alt="例3 斜面上的物体">
+          <figcaption>图 8-5　斜面上的物体受力图</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>物体静止在斜面上，相对斜面可能有运动趋势。物体除受摩擦力外，还受到重力 \( G \)、斜面支持力 \( N \) 和水平推力 \( F \) 的作用，如图 8-5 所示。建立图示坐标系，若 \( G \) 和 \( F \) 在 \( x \) 轴上分量的代数和为负值，则物体有向 \( x \) 轴负方向运动的趋势，此时静摩擦力向上，\( F \) 具有较小的值。若 \( G \) 和 \( F \) 在 \( x \) 轴上分量的代数和为正值，则物体有向 \( x \) 轴正方向运动的趋势，静摩擦力向下，\( F \) 具有较大的值。由以上分析可知 \( F \) 的大小可在一定范围内变化。</p>
+
+          <p><span class="label">解</span><b>（1）</b>当物体有向 \( x \) 轴负方向运动的趋势时，根据平衡条件得</p>
+          <div class="formula">\[ \sum F_x = F\cos\theta + f - G\sin\theta = 0 \]</div>
+          <div class="formula">\[ \sum F_y = N - F\sin\theta - G\cos\theta = 0 \]</div>
+          <p>由上式可得</p>
+          <div class="formula">\[ f = G\sin\theta - F\cos\theta \]</div>
+          <div class="formula">\[ N = F\sin\theta + G\cos\theta \]</div>
+          <p>而 \( f \leqslant \mu N \)，所以</p>
+          <div class="formula">\[ G\sin\theta - F\cos\theta \leqslant \mu(F\sin\theta + G\cos\theta) \]</div>
+          <div class="formula">\[ F \geqslant \frac{G(\sin\theta - \mu\cos\theta)}{\mu\sin\theta + \cos\theta} = \frac{100 \times (0.6 - 0.8 \times 0.2)}{0.2 \times 0.6 + 0.8} = 47.8\,\mathrm{N} \]</div>
+
+          <p><b>（2）</b>若物体有沿 \( x \) 轴正方向运动的趋势，则根据平衡条件得</p>
+          <div class="formula">\[ \sum F_x = F\cos\theta - f - G\sin\theta = 0 \]</div>
+          <div class="formula">\[ \sum F_y = N - F\sin\theta - G\cos\theta = 0 \]</div>
+          <p>由上式可得</p>
+          <div class="formula">\[ f = F\cos\theta - G\sin\theta \]</div>
+          <div class="formula">\[ N = F\sin\theta + G\cos\theta \]</div>
+          <p>而 \( f \leqslant \mu N \)，即</p>
+          <div class="formula">\[ F\cos\theta - G\sin\theta \leqslant \mu(F\sin\theta + G\cos\theta) \]</div>
+          <div class="formula">\[ F \leqslant \frac{G(\sin\theta + \mu\cos\theta)}{\cos\theta - \mu\sin\theta} = \frac{100 \times (0.6 + 0.2 \times 0.8)}{0.8 - 0.2 \times 0.6} = 111.8\,\mathrm{N} \]</div>
+          <p>故 \( F \) 的范围是 \( 47.8\,\mathrm{N} \leqslant F \leqslant 111.8\,\mathrm{N} \)。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>\( 47.8\,\mathrm{N} \leqslant F \leqslant 111.8\,\mathrm{N} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>一般涉及静摩擦力之类的物理习题，都有可能因静摩擦力在某一范围内变化而使得另一物理量在某一相应范围内变化。而上题除此外，还涉及物体运动趋势方向的变化而导致外力 \( F \) 在更大范围内变化，这是读者应当引起重视的。</p>
+      </div>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>半球面上小物块不下滑的条件</h3>
+        <p class="problem-statement">
+          如图 8-6 所示，一个半径为 \( R \)、重为 \( G \) 的匀质半球体，球面放在桌面上，在半球的平面上放一个小体积的小物块 \( P \)，\( P = G/8 \)，它和半球面之间的摩擦因数为 \( \mu = 0.2 \)。要使小物块放上后不下滑，则小物块的位置离开半球的中心距离 \( x \) 有何要求（半球重心位置在 \( O \) 点下 \( C \) 点，且 \( CO = \frac{3}{8}R \)）？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig8-6.svg" alt="例4 半球体上的小物块">
+          <figcaption>图 8-6　半球体平面上的小物块</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>小物块放到半球面的平面上后，半球面将在小物块的压力作用下，处于图 8-6 所示的位置才能平衡。而此时小物块在半球面上就相当于在斜面上，要使小物块不下滑，则必须使小物块的重力 \( G_P \) 平行于平面的分量不大于物块与平面间的最大静摩擦力，即</p>
+          <div class="formula">\[ P\sin\theta \leqslant \mu P\cos\theta \]</div>
+          <p>而 \( f_m = \mu P\cos\theta \)，显然由这两式可得出 \( \tan\theta \leqslant \mu \)。\( \theta \) 角的大小则由小物块在半球体平面上的位置而确定，找出 \( x \) 与 \( \theta \) 的关系后，就可以求出 \( x \) 的范围。</p>
+
+          <p><span class="label">解</span>由以上分析可知，小物块在半球体平面上不下滑的条件是</p>
+          <div class="formula">\[ \tan\theta \leqslant \mu = 0.2 \]</div>
+          <p>再以半球体和小物块为研究对象，它们受重力 \( G \) 和 \( P \) 及地面支持力 \( N_0 \) 的作用，由于它们处于平衡，对 \( O \) 点力矩代数和为零，有</p>
+          <div class="formula">\[ \sum M_O = G \cdot \frac{3R}{8}\sin\theta - P \cdot x\cos\theta = 0 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ \tan\theta = \frac{8Px}{3GR} = \frac{x}{3R} \]</div>
+          <p>即</p>
+          <div class="formula">\[ \frac{x}{3R} \leqslant 0.2 \]</div>
+          <p>得</p>
+          <div class="formula">\[ x \leqslant 0.6R \]</div>
+          <p>也就是说，要使小物块在半球平面上不下滑，它在半球平面上的位置只能在以 \( O \) 为圆心、以 \( 0.6R \) 为半径的圆平面内。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>\( x \leqslant 0.6R \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>该题中小物块在半球体平面上不下滑由其下滑力（即重力平行于斜面的分量）和静摩擦力的关系确定。导出倾斜角 \( \theta \) 与摩擦因数 \( \mu \) 的关系，然后转移研究对象，寻找 \( \theta \) 角与物块在半球体平面的位置与球心距离 \( x \) 的关系，达到本题所求的目的。在物理解题过程中，转移研究对象的方法是经常要用到的。</p>
+      </div>
+
+      <!-- ================= 例 5 ================= -->
+      <section class="example" id="ex5">
+        <h3><span class="tag">例 5</span>摩擦角与杆的平衡范围</h3>
+        <p class="problem-statement">
+          有一长为 \( l \)、重为 \( G_0 \) 的粗细均匀杆 \( AB \)，\( A \) 端顶在竖直的粗糙的墙壁上，杆端和墙壁间的摩擦因数为 \( \mu \)。\( B \) 端用一强度足够大而不可伸长的绳悬挂，绳的另一端固定在墙壁 \( C \) 点。木杆处于水平状态，绳和杆的夹角为 \( \theta \)，如图 8-7 所示。<br>
+          （1）求杆能保持水平时，\( \mu \) 和 \( \theta \) 应满足的条件。<br>
+          （2）若杆保持平衡时，在杆上某一范围内，悬挂任意重量的重物都不能破坏杆的平衡状态，而在这个范围以外，当重物的重量 \( G \) 足够大时，总可以把平衡破坏。求出这个范围来。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig8-7.svg" alt="例5 杆靠墙绳悬挂">
+          <figcaption>图 8-7　均匀杆 \( AB \) 靠墙、绳悬挂</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>摩擦力与弹力总是互相垂直的，这两力的合力 \( F \) 与弹力 \( N \) 间的夹角为 \( \alpha \)，如图 8-8 所示。因为 \( \tan\alpha = f/N \)，而 \( f \leqslant \mu N \)，所以 \( N\tan\alpha \leqslant \mu N \)，即 \( \tan\alpha \leqslant \mu \)。当弹力 \( N \) 与摩擦力 \( f \) 的合力 \( F \) 与 \( N \) 的方向的夹角 \( \alpha \) 符合 \( \tan\alpha \leqslant \mu \) 时，物体可以平衡。若 \( \tan\alpha &gt; \mu \)，平衡就被破坏。令 \( \mu = \tan\alpha_0 \)，\( \alpha_0 \) 就是<b>摩擦角</b>，\( \alpha &lt; \alpha_0 \) 是平衡态；\( \alpha &gt; \alpha_0 \) 平衡被破坏。现利用摩擦角这一临界条件来分析这道题。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig8-8.svg" alt="摩擦角概念">
+            <figcaption>图 8-8　摩擦角 \( \alpha_0 \)：\( \tan\alpha_0 = \mu \)</figcaption>
+          </figure>
+
+          <p>在第一问中，\( AB \) 杆受力如图 8-9 所示。重力 \( G_0 \) 和绳的张力 \( T \) 的作用线交于 \( D \) 点，那么墙壁对 \( AB \) 杆的作用力 \( F_A \)（也是 \( f \) 和 \( N \) 的合力）必定过 \( D \) 点，否则杆 \( AB \) 就不能平衡。而 \( F_A \) 与 \( N \) 的夹角为 \( \alpha \)，\( \tan\alpha \leqslant \mu \)，再利用几何关系就可以求出 \( \theta \) 和 \( \mu \) 的关系。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig8-9.svg" alt="例5 杆受力分析">
+            <figcaption>图 8-9　三力共点于 \( D \)</figcaption>
+          </figure>
+
+          <p>在第二问中，要求重物 \( G \) 的范围，可以从临界状态来考虑。墙对 \( A \) 点的作用力 \( F_A \) 与杆 \( AB \) 间的夹角已达最大值 \( \alpha_0 \)，且 \( \tan\alpha_0 = \mu \)，\( F_A \) 和 \( T \) 两力的作用线交于 \( D \) 点，\( D \) 点也是临界点。若重物 \( G \) 和杆重 \( G_0 \) 的合力过这一点，则重力 \( G \) 的作用点为位置范围的临界点。而该题中已说明「当重物的重量足够大」，可以理解为很大很大，以致 \( G \) 与 \( G_0 \) 的合力大小接近于 \( G \)，相当于 \( G_0 \) 可以忽略不计。那么重力 \( G \) 的作用线过 \( D \) 点时为临界条件。若重物重力 \( G \) 的作用线交 \( AB \) 于 \( CD \) 之间，平衡会破坏；若重物重力 \( G \) 的作用线交 \( AB \) 于 \( BD \) 之间，则平衡就不会被破坏。如图 8-10 所示。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig8-10.svg" alt="例5 临界状态">
+            <figcaption>图 8-10　临界状态：\( G \) 作用线过 \( D \) 点</figcaption>
+          </figure>
+
+          <p><span class="label">解</span><b>（1）</b>由第一问的分析知，\( F_A \) 与 \( N \) 的夹角为 \( \alpha \)，且 \( \tan\alpha \leqslant \mu \)。在图 8-9 中，\( \triangle ABD \) 是等腰三角形，因为重力 \( G_0 \) 的作用线既是 \( AB \) 边的中线，又是 \( AB \) 边的高，故有 \( \theta = \alpha \)，所以</p>
+          <div class="formula">\[ \tan\theta = \tan\alpha \leqslant \mu \]</div>
+          <p>得</p>
+          <div class="formula">\[ \theta \leqslant \arctan\mu \]</div>
+
+          <p><b>（2）</b>在第二问中，令 \( F_A \) 与杆 \( AB \) 的夹角为 \( \alpha_0 \)，且有 \( \tan\alpha_0 = \mu \)，如图 8-10 所示。若 \( F_A \) 与杆 \( AB \) 的夹角 \( \alpha &gt; \alpha_0 \)，平衡破坏；\( \alpha &lt; \alpha_0 \)，平衡不会破坏。\( F_A \) 与 \( T \) 相交于 \( D \) 点，则 \( G \) 与 \( G_0 \) 的合力一定会过这一点，因为 \( G \gg G_0 \)，故 \( G_0 \) 可不计。也就是说 \( G \) 的作用线过 \( D \) 点。过 \( D \) 点作铅直线交 \( AB \) 于 \( P \) 点，则 \( BP \) 即为所求的范围。由几何知识可知</p>
+          <div class="formula">\[ AP = DP\cot\alpha_0 \]</div>
+          <div class="formula">\[ DP = (l - AP)\tan\theta \]</div>
+          <p>所以</p>
+          <div class="formula">\[ AP = (l - AP)\tan\theta\cot\alpha_0 \]</div>
+          <div class="formula">\[ AP = \frac{l\tan\theta\cot\alpha_0}{1 + \tan\theta\cot\alpha_0} \]</div>
+          <div class="formula">\[ BP = l - AP = \frac{l}{1 + \tan\theta\cot\alpha_0} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          （1）\( \theta \leqslant \arctan\mu \)。<br>
+          （2）从 \( B \) 端起，长度 \( BP = \dfrac{l}{1 + \tan\theta\cot\alpha_0} \)（其中 \( \tan\alpha_0 = \mu \)）的范围内悬挂任意重物都不能破坏平衡。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>此题还有一种常见的解法，就是利用一般物体平衡条件求解，即用 \( \sum F = 0 \) 和 \( \sum M = 0 \) 来求解。但此种方法在本题应用时显得既不直观，也较为繁琐，远不及本题解法简洁、直观。有兴趣的读者可以用一般物体平衡条件求解，然后进行比较，就可以体会出其中差别。本题这种解法利用了 \( N \) 和 \( f \) 的合力 \( F \) 与 \( N \) 的夹角 \( \alpha \) 和 \( \mu \) 的关系，以及共点力作用下的物体平衡条件来求解。</p>
+      </div>
+
+      <!-- ================= 例 6 ================= -->
+      <section class="example" id="ex6">
+        <h3><span class="tag">例 6</span>杆将滑时求摩擦因数</h3>
+        <p class="problem-statement">
+          均质杆 \( AB \)，\( A \) 端放在粗糙的水平面上，\( B \) 端用无重量的细绳拉住，且 \( A \)、\( B \)、\( C \) 三点在同一竖直面内。今测得杆的 \( A \) 端将要向左滑动时图 8-11 所示的 \( \alpha \) 角和 \( \beta \) 角，试求杆与地面的摩擦因数。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig8-11.svg" alt="例6 均质杆">
+          <figcaption>图 8-11　均质杆 \( AB \)，\( A \) 端将要滑动</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>作杆 \( AB \) 的受力图如图 8-12 所示，重力 \( G \) 和绳的拉力 \( T \) 的作用线相交于 \( D \)，那么 \( A \) 点受地面作用力 \( F_A \)（即 \( N \) 和 \( f \) 的合力）的作用线必过 \( D \) 点。而题中已说明此时杆的 \( A \) 端将向左滑动，这就说明了此时的摩擦力 \( f \) 为最大静摩擦力。故有 \( \tan\alpha_0 = \mu \)。若要求 \( \mu \)，可先求 \( \tan\alpha_0 \)。而由图 8-12 可知，\( \angle ADO = \alpha_0 \)，\( \tan\alpha_0 = AO/OD \)。只要能找到 \( AO \) 和 \( OD \) 的比值，就能求出 \( \mu \)。显然，一道力学平衡题转化为一道几何题了。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig8-12.svg" alt="例6 杆受力图">
+            <figcaption>图 8-12　三力共点于 \( D \)</figcaption>
+          </figure>
+
+          <p><span class="label">解</span>令杆长为 \( 2l \)，则 \( AC = l \)。直角三角形 \( AOC \) 与直角三角形 \( BEC \) 全等，故有</p>
+          <div class="formula">\[ EC = CO = AC\sin\alpha = l\sin\alpha \]</div>
+          <div class="formula">\[ EB = AO = AC\cos\alpha = l\cos\alpha \]</div>
+          <div class="formula">\[ DE = EB\cot\beta = l\cos\alpha\cot\beta \]</div>
+          <div class="formula">\[ DO = DE + 2EC = l\cos\alpha\cot\beta + 2l\sin\alpha \]</div>
+          <p>所以</p>
+          <div class="formula">\[ \tan\alpha_0 = \frac{AO}{DO} = \frac{l\cos\alpha}{l\cos\alpha\cot\beta + 2l\sin\alpha} = \frac{\cos\alpha}{\cos\alpha\cot\beta + 2\sin\alpha} \]</div>
+          <p>即</p>
+          <div class="formula">\[ \mu = \tan\alpha_0 = \frac{1}{\cot\beta + 2\tan\alpha} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>\( \mu = \dfrac{1}{\cot\beta + 2\tan\alpha} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>做这一类题目一定要注意物体的受力分析。在以上例题中，利用了一个解平衡问题有益的推论：<b>当一个物体受到 \( n \) 个力的作用而处于平衡状态时，若其中 \( (n-1) \) 个力的作用线相交于一点，那么剩下的这个力的作用线必过这一点</b>。或者是若其中 \( (n-2) \) 个力的作用线相交于一点，那么剩下两力的合力的作用线必过这一点。利用共点力解一般物体的平衡问题时，一定要注意各力之间的几何关系，才能顺利解题。</p>
+      </div>
+
+      <!-- ================= 例 7 ================= -->
+      <section class="example" id="ex7">
+        <h3><span class="tag">例 7</span>斜面上成角度的力的范围</h3>
+        <p class="problem-statement">
+          一个重 \( 1000\,\mathrm{N} \) 的物体放在倾角为 \( 30^\circ \) 的斜面上，物体与斜面间的摩擦因数 \( \mu = \frac{\sqrt{3}}{3} \)。今有一个与斜面平行且与最大倾斜线成 \( 30^\circ \) 角的力 \( F \) 作用于物体上，使物体在斜面上保持静止，如图 8-13 所示，求力 \( F \) 的大小。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig8-13.svg" alt="例7 斜面上的物体">
+          <figcaption>图 8-13　力 \( F \) 与斜面平行、与最大倾斜线成 \( 30^\circ \) 角</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>物体受重力 \( G \)、外力 \( F \)、斜面支持力 \( N \) 和摩擦力 \( f \)。显然，这些力不在同一平面内。将重力 \( G \) 分解成平行于斜面的力 \( G\sin 30^\circ = G/2 \) 和垂直于斜面的分量 \( G\cos 30^\circ = \frac{\sqrt{3}}{2}G \)，如图 8-14 所示。在垂直斜面方向上，物体处于平衡状态，故有 \( N = \frac{\sqrt{3}}{2}G \)；在与斜面平行方向上的力就剩 \( F' \)、\( \frac{G}{2} \) 和 \( f \) 三个力在同一平面内，如图 8-15 所示。要使物体保持静止，则 \( F' \) 和 \( \frac{G}{2} \) 的合力将与 \( f \) 是一对平衡力。当 \( F' \) 的大小变化时，\( F' \) 与 \( \frac{G}{2} \) 的合力大小和方向都会发生变化，但只要其合力大小不大于物体和斜面间的最大静摩擦力，物体总能处于静止状态。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig8-14.svg" alt="力的分解">
+            <figcaption>图 8-14　重力的分解</figcaption>
+          </figure>
+          <figure class="figure">
+            <img src="../assets/img/fig8-15.svg" alt="斜面内的三力">
+            <figcaption>图 8-15　斜面平面内的三力</figcaption>
+          </figure>
+
+          <p><span class="label">解</span>因为 \( N = G\cos 30^\circ = \frac{\sqrt{3}}{2} \times 1000 = 500\sqrt{3}\,\mathrm{N} \)，所以</p>
+          <div class="formula">\[ f_m = \mu N = \frac{\sqrt{3}}{3} \times 500\sqrt{3} = 500\,\mathrm{N} \]</div>
+          <p>在平行于斜面上的三力 \( F' \)、\( \frac{G}{2} \) 和 \( f \) 中，\( F' \) 与 \( \frac{G}{2} \) 的合力总是等于 \( f \)。以 \( 10^2\,\mathrm{N} \) 为单位，故有</p>
+          <div class="formula">\[ f^2 = F'^2 + \left(\frac{G}{2}\right)^2 - 2F' \cdot \frac{G}{2}\cos 30^\circ \]</div>
+          <p>而 \( f \leqslant f_m = 500\,\mathrm{N} \)，令 \( y = F'^2 - \frac{G}{2}F'\cos 30^\circ + \frac{G^2}{4} - f_m^2 \)。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig8-16.svg" alt="二次函数图象">
+            <figcaption>图 8-16　二次函数图象</figcaption>
+          </figure>
+          <p>若 \( y = 0 \)，则方程有两根，解得</p>
+          <div class="formula">\[ F'_1 = 0.288 \times 10^2\,\mathrm{N} \approx 28.8\,\mathrm{N} \]</div>
+          <div class="formula">\[ F'_2 = 0.577 \times 10^2\,\mathrm{N} \approx 57.7\,\mathrm{N} \]</div>
+          <p>作出函数图象如图 8-16 所示。要使 \( y \leqslant 0 \)，则 \( F'_1 \leqslant F' \leqslant F'_2 \)。</p>
+          <p>故当 \( 28.8\,\mathrm{N} \leqslant F \leqslant 57.7\,\mathrm{N} \) 时，物体才能静止在斜面上。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>\( 28.8\,\mathrm{N} \leqslant F \leqslant 57.7\,\mathrm{N} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>这是一道较难的平衡问题。难在当 \( F \) 发生变化时，\( F' \) 与 \( \frac{G}{2} \) 的合力大小和方向都要发生变化，而与之相平衡的摩擦力也要相应地发生变化。有不少学生在求解此题时应用正交分解法，往往都不容易得到正确的结果。只有抓住 \( F' \) 和 \( \frac{G}{2} \) 的合力不大于物体和斜面间的最大静摩擦力这一主要矛盾时，此题才会迎刃而解。在该题结果中，应用了二次函数图象来说明函数式，若要 \( y \leqslant 0 \)，则 \( F \) 的取值范围。从图象上看是非常直观的。</p>
+      </div>
+
+      <!-- ================= 例 8 ================= -->
+      <section class="example" id="ex8">
+        <h3><span class="tag">例 8</span>人沿梯子攀登的最大高度</h3>
+        <p class="problem-statement">
+          长为 \( l \)、重为 \( P \) 的梯子，一端靠在光滑的墙壁上，梯子和地面的夹角为 \( \alpha \)，梯子与地面间的动摩擦因数为 \( \mu \)。问：重为 \( G \) 的人沿梯子能向上攀登的最大高度是多少？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig8-17.svg" alt="例8 梯子">
+          <figcaption>图 8-17　梯子靠墙，人沿梯攀登</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>作出梯子将要滑动时的受力图如图 8-17 所示。此时人距底端的距离为 \( x = BE \)，\( F_A \)（\( N_A \) 和 \( f \) 的合力）与 \( N_B \) 相交于 \( D \) 点，过 \( D \) 点作铅直线交梯子于 \( C \) 点，则梯子的重力 \( P \) 和人的重力 \( G \) 的合力必过 \( C \) 点。由同向平行力的合成可知</p>
+          <div class="formula">\[ \frac{OC}{AC} = \frac{G}{G+P} \]</div>
+          <p>由几何关系可知</p>
+          <div class="formula">\[ OC = \frac{l}{2} - AC \]</div>
+          <p>而</p>
+          <div class="formula">\[ AC = \frac{l\sin\alpha\tan\alpha_0}{\cos\alpha} = l(1 - \mu\tan\alpha)\frac{\tan\alpha}{\cos\alpha} \cdot \cos\alpha \]</div>
+          <p>因为 \( \tan\alpha_0 = \mu \)，所以 \( AC = l - l\mu\tan\alpha \)。将 \( AC \) 代入式中就可以求出 \( x \)，然后再求其高度。</p>
+
+          <p><span class="label">解</span>以梯子和人为研究对象，共受四个力作用：\( N_A \)、\( F_A \)（\( N_A \) 和 \( f \) 的合力）、梯子重力 \( P \)、人重 \( G \)。此时是梯子将滑的临界状态，故有 \( \tan\alpha_0 = \mu \)。</p>
+          <p>又因为</p>
+          <div class="formula">\[ OC = \frac{l}{2} - AC \]</div>
+          <div class="formula">\[ CE = BE - BC = x - \frac{AC}{\cos\alpha} \cdot \cos\alpha \]</div>
+          <div class="formula">\[ AC = l(1 - \mu\tan\alpha) \]</div>
+          <p>由同向平行力合成公式得</p>
+          <div class="formula">\[ \frac{OC}{CE} = \frac{G}{P} \]</div>
+          <p>代入解得</p>
+          <div class="formula">\[ x = l\left[\frac{P + 2G}{2(P+G)} - \frac{\mu\tan\alpha \cdot G}{P+G}\right] \]</div>
+          <p>所以人攀登的高度为</p>
+          <div class="formula">\[ h = x\sin\alpha \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>人沿梯子能向上攀登的最大高度为 \( h = l\sin\alpha\left[\dfrac{P+2G}{2(P+G)} - \dfrac{\mu G\tan\alpha}{P+G}\right] \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>本题应用一般物体平衡条件求解也很容易解出，但远不及这种思路直观。在图 8-17 中，可以很容易地看到两种结果：第一，若人的重力不变，梯底端与地面间的摩擦因数越大，\( \alpha_0 \) 越大，\( D \) 点越近 \( A \) 点，\( C \) 点也相应地趋近 \( A \) 点，\( OC \) 增大，\( CE \) 也相应增大，\( E \) 点也就趋近 \( A \) 点，人沿梯子上升的高度就增大。若摩擦因数变小，则情况相反。第二，若梯底端与地面间的摩擦因数不变，则 \( C \) 点的位置不变，由同向平行力合成可知，\( G \) 越大，\( CE \) 越小，\( E \) 趋近于 \( C \) 点，人沿梯上升高度会减小；若 \( G \) 变小，则人沿梯上升的高度会增大。这两种直观效果是运用一般物体平衡条件求解过程中看不出来的，只能在最后的结果中进行讨论。</p>
+      </div>
+
+      <!-- ================= 例 9 ================= -->
+      <section class="example" id="ex9">
+        <h3><span class="tag">例 9</span>半圆柱顶面物块的平衡种类</h3>
+        <p class="problem-statement">
+          如图 8-18 所示，一个均质物块质量为 \( m \)，静止地立在半圆柱顶面上，试分析 \( h \) 与 \( R \) 满足什么条件时，物块的平衡是稳定平衡？\( h \) 与 \( R \) 满足什么条件时，物块的平衡是不稳定平衡？\( h \) 与 \( R \) 满足什么条件时，物块的平衡是随遇平衡（物块与半圆柱间的摩擦足够大）？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig8-18.svg" alt="例9 半圆柱顶面物块">
+          <figcaption>图 8-18　均质物块立在半圆柱顶面</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>在中学阶段讨论物体平衡的种类的方法往往是：让处于平衡的物体偏离平衡位置后，若物体能回到平衡位置的为稳定平衡；在新位置继续能平衡的为随遇平衡；不能平衡而又将会远离原平衡位置的为不稳定平衡。在本题中，让匀质物块稍偏离原平衡位置 \( A \) 到新的位置 \( B \)，匀质物块的质心为 \( C \)，且有 \( CA = \frac{h}{2} \)，如图 8-19 所示。当重力作用线正好经过 \( B \) 点时，就是物块处于三种状态的临界状态。若重力作用线在 \( AB \) 之间，在重力矩的作用下，物块会回到原来的平衡位置 \( A \)，则为稳定平衡。若重力作用线在 \( AB \) 的右侧，在重力矩作用下，物块会继续偏离 \( A \) 点而不能回到 \( A \) 点，则为不稳定平衡。若重力作用线正好过 \( B \) 点，也就是物块能在 \( B \) 点平衡，则为随遇平衡。由以上分析就很容易找出 \( h \) 与 \( R \) 的关系。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig8-19.svg" alt="例9 平衡分析">
+            <figcaption>图 8-19　物块偏移后的重心位置分析</figcaption>
+          </figure>
+
+          <p><span class="label">解</span>由图 8-19 可知 \( OA = OB = R \)，\( CA \perp N'N' \)，\( OB \perp NN \)，\( CA \parallel OB \)。所以又因为 \( OA \)、\( OB \) 均是铅直线（法线方向），故四边形 \( AOBC \) 是平行四边形，且为菱形。所以 \( CA = CB = R \)。</p>
+          <p>若重力作用线正好过 \( B \) 点，那么 \( C \) 点即为物块的重心，\( CA \) 为 \( N'N' \) 的垂直平分线，故有</p>
+          <div class="formula">\[ CA = \frac{h}{2} = R \]</div>
+          <p>所以 \( h = 2R \)。当 \( h = 2R \) 时，物块在半圆顶上为<b>随遇平衡</b>。</p>
+          <p>若重力作用线在 \( AB \) 之间，此时物块重心在 \( CA \) 之间，即 \( \frac{h}{2} &lt; R \)，所以 \( h &lt; 2R \)。当 \( h &lt; 2R \) 时，物块在半圆顶上为<b>稳定平衡</b>。</p>
+          <p>若重力作用线在 \( AB \) 右侧，此时物块的重心在 \( AC \) 的延长线上，即 \( \frac{h}{2} &gt; R \)，所以 \( h &gt; 2R \)。当 \( h &gt; 2R \) 时，物块在半圆顶上为<b>不稳定平衡</b>。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          \( h &lt; 2R \) 时为稳定平衡；\( h = 2R \) 时为随遇平衡；\( h &gt; 2R \) 时为不稳定平衡。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>本题所用的研究平衡种类的方法是比较典型的。由于本题具有三种平衡的可能性，所以找出其中随遇平衡的特点后，其余两种平衡问题就可迎刃而解。因此本题中的随遇平衡问题，物块重心的位置是典型的边界条件。</p>
+      </div>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="index.html">
+        <span class="dir-label">上一页</span>
+        第八章目录
+      </a>
+      <a class="next" href="s8-2.html">
+        <span class="dir-label">下一节</span>
+        二、运动学中的临界条件
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>二、运用极限思维法探求解题途径 | 第七章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="运用极限思维法探求解题途径：条件不足时将夹角外推到理想极限值求解斜面滑行时间。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第七章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第七章 极限思维法及其在解题中的应用</a><span class="sep">/</span>
+      二、运用极限思维法探求解题途径
+    </nav>
+
+    <article>
+      <h1>二、运用极限思维法探求解题途径</h1>
+
+      <p>在中学物理习题中，有一些题目无法用常规方法求解，因此要寻求新的解题途径，极限思维法就是其途径之一。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>两光滑斜面上小球下滑时间比较</h3>
+        <p class="problem-statement">
+          两光滑斜面的高度相同，乙斜面的总长度和甲斜面的总长度相同，只是由两部分接成，如图 7-4 所示。将两个相同的小球从两斜面的顶端同时释放，不计在接触处的能量损失，问：哪一个先到达底端？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig7-4.svg" alt="例1 甲乙两斜面">
+          <figcaption>图 7-4　甲为直斜面，乙为两段折斜面（高度 \(h\) 相同，总长 \(L\) 相同）</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>设斜面长为 \( L \)，对甲来说，小球运动到斜面底端所用的时间借助于运动学公式容易求得。</p>
+          <p>因为</p>
+          <div class="formula">\[ a = g\sin\alpha = g\,\frac{h}{L} \]</div>
+          <div class="formula-row">
+            <div class="f-body">\[ L = \frac{1}{2}\,a\,t_{\text{甲}}^2 \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>所以</p>
+          <div class="formula">\[ t_{\text{甲}} = \frac{2L}{\sqrt{2gh}} \]</div>
+
+          <p>对乙来说，由于条件不足，无法用常规方法求出小球从斜面上滑下的时间。运用极限思维法进行分析，从乙斜面上两部分连线所成的夹角变化的连续性出发，可知其夹角可以从 \( 90° \) 变化到 \( 180° \)，甲斜面即为乙斜面的一个理想极限值（\( 180° \)），再将乙斜面外推到另一个理想极限值（\( 90° \)）来计算。如图 7-5 所示，此时小球运动的时间可分为两部分，在 \( AB \) 段小球做自由落体运动，其运动时间为</p>
+          <div class="formula">\[ t_1 = \sqrt{\frac{2h}{g}} \]</div>
+
+          <figure class="figure">
+            <img src="../assets/img/fig7-5.svg" alt="例1 极限情况90°">
+            <figcaption>图 7-5　极限值 \( 90° \)：\( AB \) 段自由落体，\( BC \) 段匀速直线运动</figcaption>
+          </figure>
+
+          <p>在 \( BC \) 段小球以速度 \( v = \sqrt{2gh} \) 做匀速直线运动，其运动时间为</p>
+          <div class="formula">\[ t_2 = \frac{L - h}{\sqrt{2gh}} \]</div>
+          <p>故小球运动的总时间为</p>
+          <div class="formula">\[ t_{\text{乙}}' = t_1 + t_2 = \sqrt{\frac{2h}{g}} + \frac{L - h}{\sqrt{2gh}} = \frac{2h + L - h}{\sqrt{2gh}} = \frac{L + h}{\sqrt{2gh}} \]</div>
+          <p>因为 \( L > h \)，所以 \( t_{\text{甲}} > t_{\text{乙}}' \)。</p>
+          <p>又因为图 7-4 中乙斜面中折角大于 \( 90° \) 而小于 \( 180° \)，故小球沿图 7-4 中乙斜面滑行的时间 \( t_{\text{乙}} \) 应满足条件：\( t_{\text{甲}} > t_{\text{乙}} > t_{\text{乙}}' \)。因此，小球沿图 7-4 中乙斜面滑行时先达到底端。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>小球沿乙斜面滑行时先到达底端。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>两斜槽轨道滑块下滑时间比较</h3>
+        <p class="problem-statement">
+          由斜度不同的光滑斜槽连成的轨道 \( ABC \) 和 \( A'B'C' \)，搁在如图 7-6 所示的同一高度 \( h \) 的楼台上，\( ABC \) 和 \( A'B'C' \) 的长度相等，两滑块 \( m_1 \) 和 \( m_2 \) 分别从轨道的顶端 \( A \) 和 \( A' \) 同时由静止开始下滑，问：哪一个滑块先到达底端？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig7-6.svg" alt="例2 两斜槽轨道">
+          <figcaption>图 7-6　甲乙两斜槽轨道搁在同一高度 \( h \) 的楼台上，总长相等</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>对于本题，似乎条件不足，无法直接用常规方法求解，但运用极限思维法却可迎刃而解。</p>
+          <p>从斜槽轨道的夹角 \( \theta \) 变化的连续性出发，将 \( \theta \) 角外推到三个理想的极限情况，即 \( 270° \)、\( 180° \)、\( 90° \)，如图 7-7 所示的甲、乙、丙三种情况。</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig7-7.svg" alt="例2 三种极限情况">
+            <figcaption>图 7-7　三个理想极限情况：\( 270° \)（甲）、\( 180° \)（乙）、\( 90° \)（丙）</figcaption>
+          </figure>
+
+          <p>设斜槽全长为 \( L \)，则由图 7-7 甲可知，\( AB \) 段水平，因滑块初速度为零，滑块不可能到达 \( C \) 点，即滑块到达 \( C \) 点的时间 \( t_1 \) 为无限长。</p>
+          <p>由图 7-7 乙可知，滑块沿 \( ABC \) 斜槽做初速度为零的匀加速直线运动，故有</p>
+          <div class="formula">\[ a = g\sin\alpha = g\,\frac{h}{L} \]</div>
+          <p>且</p>
+          <div class="formula">\[ L = \frac{1}{2}\,a\,t_2^2 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ t_2 = \frac{2L}{\sqrt{2gh}} \]</div>
+          <p>由图 7-7 丙可知，滑块在 \( AB \) 段做自由落体运动，在 \( BC \) 段以速度 \( v = \sqrt{2gh} \) 做匀速直线运动，故有</p>
+          <div class="formula">\[ t_3 = \sqrt{\frac{2h}{g}} + \frac{L - h}{\sqrt{2gh}} = \frac{L + h}{\sqrt{2gh}} \]</div>
+          <p>因为 \( L > h \)，所以 \( t_1 > t_2 > t_3 \)。</p>
+          <p>因此可知，小滑块 \( m_1 \) 沿图 7-6 中甲斜槽滑到底端的时间 \( t_{\text{甲}} \) 应满足条件 \( t_{\text{甲}} > t_3 \)；小滑块 \( m_2 \) 沿图 7-6 中乙斜槽滑到底端的时间 \( t_{\text{乙}} \) 应满足条件 \( t_2 > t_{\text{乙}} > t_3 \)。</p>
+          <p>故有 \( t_{\text{甲}} > t_{\text{乙}} \)，所以小滑块 \( m_2 \) 先滑到斜槽底端。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>小滑块 \( m_2 \) 先滑到斜槽底端。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s7-1.html">
+        <span class="dir-label">上一节</span>
+        一、运用极限思维法提高解题效率
+      </a>
+      <a class="next" href="s7-3.html">
+        <span class="dir-label">下一节</span>
+        三、运用极限思维法寻求解题突破口
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

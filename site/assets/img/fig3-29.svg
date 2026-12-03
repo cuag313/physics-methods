@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-29 圆柱推上台阶 -->
+  <line x1="120" y1="320" x2="620" y2="320" stroke="#4b5563" stroke-width="2"/>
+  <line x1="140.83333333333334" y1="320" x2="134.83333333333334" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="182.5" y1="320" x2="176.5" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="224.16666666666666" y1="320" x2="218.16666666666666" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="265.8333333333333" y1="320" x2="259.8333333333333" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="307.5" y1="320" x2="301.5" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="349.16666666666663" y1="320" x2="343.16666666666663" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="390.8333333333333" y1="320" x2="384.8333333333333" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="432.5" y1="320" x2="426.5" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="474.16666666666663" y1="320" x2="468.16666666666663" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="515.8333333333333" y1="320" x2="509.83333333333326" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="557.5" y1="320" x2="551.5" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="599.1666666666666" y1="320" x2="593.1666666666666" y2="328" stroke="#4b5563" stroke-width="1"/>
+  <line x1="420" y1="320" x2="420" y2="240" stroke="#1f2937" stroke-width="3"/>
+  <line x1="420" y1="240" x2="560" y2="240" stroke="#1f2937" stroke-width="3"/>
+  <line x1="420" y1="240" x2="580" y2="240" stroke="#4b5563" stroke-width="2"/>
+  <line x1="433.3333333333333" y1="240" x2="427.3333333333333" y2="248" stroke="#4b5563" stroke-width="1"/>
+  <line x1="460.0" y1="240" x2="454.0" y2="248" stroke="#4b5563" stroke-width="1"/>
+  <line x1="486.6666666666667" y1="240" x2="480.6666666666667" y2="248" stroke="#4b5563" stroke-width="1"/>
+  <line x1="513.3333333333334" y1="240" x2="507.33333333333337" y2="248" stroke="#4b5563" stroke-width="1"/>
+  <line x1="540.0" y1="240" x2="534.0" y2="248" stroke="#4b5563" stroke-width="1"/>
+  <line x1="566.6666666666667" y1="240" x2="560.6666666666667" y2="248" stroke="#4b5563" stroke-width="1"/>
+  <circle cx="340" cy="220" r="100" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <circle cx="340" cy="220" r="3" fill="#1f2937"/>
+  <line x1="340" y1="220" x2="400" y2="160" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="408" y="168" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">R</text>
+  <line x1="580" y1="240" x2="580" y2="320" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="580" y1="245" x2="580.0" y2="271.1" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="580.0,275.0 576.5,271.1 583.5,271.1" fill="#2563eb"/>
+  <line x1="580" y1="315" x2="580.0" y2="288.9" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="580.0,285.0 583.5,288.9 576.5,288.9" fill="#2563eb"/>
+  <text x="588" y="285" font-size="15" fill="#2563eb" font-style="italic" text-anchor="start">h</text>
+  <text x="360" y="385" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-29</text>
+</svg>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三、用机械能守恒定律求解变力做功问题 | 第三章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用机械能守恒定律求解变力做功问题：重力、弹力变力做功的求解方法。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第三章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第三章 求解变力做功问题的八种特殊方法</a><span class="sep">/</span>
+      三、用机械能守恒定律求解变力做功问题
+    </nav>
+
+    <article>
+      <h1>三、用机械能守恒定律求解变力做功问题</h1>
+
+      <p>如果物体只受重力和弹力作用，或只有重力或弹力做功时，则 \( W_{\text{外}} \) 是重力和弹力做功的总和，动能定理就转化成机械能守恒定律。如果重力和弹力中有一个力是变力时，要求这个变力做的功，则可用机械能守恒定律来求解。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>链条从桌面滑下——求速度和重力的功</h3>
+        <p class="problem-statement">
+          一条长链的长度为 \( a \)，置于光滑水平桌面上，如图 3-9 所示，链的下垂部分的长度为 \( b \)，并由静止开始从桌上滑下，问当链的最后一节离开桌面时，链的速度及在这一过程中重力做的功为多少（\( H > a \)）？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig3-9.svg" alt="例1 链条滑落">
+          <figcaption>图 3-9　链条从桌面滑下：(1) 初状态　(2) 末状态</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>链条在下落过程中，悬垂部分不断增长，因此这部分的质量也不断增大，即这部分的重力是个变力，而整个链条恰好是在这个变力作用下运动，显然，这就涉及到变力做功的问题。但因桌面光滑，链条运动时只有重力做功，故此题可用机械能守恒定律来解。</p>
+          <p>取图 3-9(1) 为初状态，图 3-9(2) 为末状态，取桌面为零势能参考面，则</p>
+          <div class="formula">\[ E_1 = E_{k1} + E_{p1} \]</div>
+          <p>因为链条的初速度为零，所以链条的初动能为零，即 \( E_{k1} = 0 \)。</p>
+          <p>将整条链条分成两部分，由于处于桌面上的那部分的势能为零，因此只有下垂部分有负重力势能。</p>
+          <p>设下垂部分链条的质量为 \( m_0 \)，整条链的质量为 \( m \)，且下垂部分链条的重心离桌面的高度是 \( h \)，有</p>
+          <div class="formula">\[ \frac{m_0}{m} = \frac{b}{a} \]</div>
+          <p>得</p>
+          <div class="formula">\[ m_0 = \frac{b}{a}\,m \]</div>
+          <p>又</p>
+          <div class="formula">\[ h = \frac{b}{2} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ E_{p1} = -m_0 g h = -\frac{b}{a}\,mg\cdot\frac{b}{2} \]</div>
+          <p>则</p>
+          <div class="formula">\[ E_1 = E_{p1} = -mg\,\frac{b^2}{2a} \]</div>
+          <p>又</p>
+          <div class="formula">\[ E_2 = E_{k2} + E_{p2} \]</div>
+          <p>从图 3-9(2) 中可知</p>
+          <div class="formula">\[ E_{p2} = -mg\,\frac{a}{2} \]</div>
+          <p>设此时整条链的速度为 \( v \)，则此时链条的动能为</p>
+          <div class="formula">\[ E_{k2} = \frac{1}{2}mv^2 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ E_2 = E_{k2} + E_{p2} = \frac{1}{2}mv^2 - mg\,\frac{a}{2} \]</div>
+          <p>根据机械能守恒定律有 \( E_1 = E_2 \)，所以</p>
+          <div class="formula">\[ -mg\,\frac{b^2}{2a} = \frac{1}{2}mv^2 - mg\,\frac{a}{2} \]</div>
+          <p>解得</p>
+          <div class="formula">\[ v = \sqrt{\frac{g}{a}(a^2 - b^2)} \]</div>
+          <p>在这一过程中重力做的功为</p>
+          <div class="formula">\[ W_G = \Delta E_k = \frac{1}{2}mv^2 = \frac{1}{2}mg\!\left(a - \frac{b^2}{a}\right) = \frac{mg}{2a}(a^2 - b^2) \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          当最后一节链条离开桌面时链条的速度为 \( \sqrt{\dfrac{g}{a}(a^2 - b^2)} \)，在这一过程中重力做的功为 \( \dfrac{mg}{2a}(a^2 - b^2) \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>光滑斜面压缩弹簧——求弹力做的功</h3>
+        <p class="problem-statement">
+          质量 \( m \) 为 \( 2\,\mathrm{kg} \) 的物体，从光滑斜面的顶端以 \( v_0 \) 为 \( 5\,\mathrm{m/s} \) 的初速度滑下，接触弹簧将弹簧压缩后速度为零。已知 \( h \) 为 \( 5\,\mathrm{m} \)，如图 3-10 所示。求弹簧的弹力对物体所做的功。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig3-10.svg" alt="例2 斜面弹簧">
+          <figcaption>图 3-10　物体沿光滑斜面滑下压缩弹簧</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>由于斜面光滑，故系统机械能守恒，但弹簧的弹力是变力，弹力对物体做负功，此时弹簧的弹性势能增加，且弹力对物体做了多少负功，弹簧的弹性势能就增加了功的负值，故有</p>
+          <div class="formula">\[ \Delta E_p = -W_N \]</div>
+          <p>取 \( BC \) 为重力势能零参考面，弹簧原长处 \( D \) 点为弹性势能零参考面，对初状态 \( A \) 有</p>
+          <div class="formula">\[ E_1 = E_{p1} + E_{k1} = mgh + \frac{1}{2}mv_0^2 \]</div>
+          <p>对末状态 \( B \) 有</p>
+          <div class="formula">\[ E_2 = E_{p2} + E_{k2} = -W_N + 0 \]</div>
+          <p>由机械能守恒定律得 \( E_1 = E_2 \)，所以</p>
+          <div class="formula">\[ W_N = -\!\left(mgh + \frac{1}{2}mv_0^2\right) = -\!\left(2\times 10\times 5 + \frac{1}{2}\times 2\times 5^2\right) = -125\,\mathrm{J} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>弹簧弹力对物体做的功为 \( -125\,\mathrm{J} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>弹簧摆——求弹簧弹力做的功</h3>
+        <p class="problem-statement">
+          如图 3-11 所示，质量为 \( m = 2\,\mathrm{kg} \) 的小球系在轻弹簧的一端，另一端固定在悬点 \( O \) 处。将弹簧拉至水平位置 \( A \) 处由静止释放，小球到达距 \( O \) 点下方 \( h \) 处的 \( B \) 点时速度为 \( 2\,\mathrm{m/s} \)。求小球从 \( A \) 运动到 \( B \) 的过程中弹簧弹力做的功（\( h = 0.5\,\mathrm{m} \)）。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig3-11.svg" alt="例3 弹簧摆">
+          <figcaption>图 3-11　弹簧摆从水平位置 \( A \) 释放到 \( B \) 点</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>小球在运动过程中，只受重力和弹力作用，故系统机械能守恒。以 \( B \) 点为重力势能零势面，\( A \) 点为弹性势能零势面。则在初状态 \( A \) 有</p>
+          <div class="formula">\[ E_1 = E_{k1} + E_{p1} = mgh \]</div>
+          <p>对末状态 \( B \) 有</p>
+          <div class="formula">\[ E_2 = E_{k2} + E_{p2} = \frac{1}{2}mv^2 + E_p \]</div>
+          <p>式中 \( E_p \) 为弹簧的弹性势能。由机械能守恒定律有</p>
+          <div class="formula">\[ E_1 = E_2 \]</div>
+          <p>即</p>
+          <div class="formula">\[ mgh = \frac{1}{2}mv^2 + E_p \]</div>
+          <p>所以</p>
+          <div class="formula">\[ E_p = mgh - \frac{1}{2}mv^2 = 2\times 10\times 0.5 - \frac{1}{2}\times 2\times 2^2 = 6\,\mathrm{J} \]</div>
+          <p>因为弹性势能增加，弹簧弹力做负功。故弹簧弹力做的功为 \( -6\,\mathrm{J} \)。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>小球从 \( A \) 到 \( B \) 的过程中弹簧弹力做的功为 \( -6\,\mathrm{J} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s3-2.html">
+        <span class="dir-label">上一节</span>
+        二、用动能定理求解变力做功问题
+      </a>
+      <a class="next" href="s3-4.html">
+        <span class="dir-label">下一节</span>
+        四、用功能原理求解变力做功问题
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

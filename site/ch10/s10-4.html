@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>四、运动过程的等效 | 第十章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="运动过程的等效：变速运动等效为匀速运动、斜抛分解、电磁感应中的完全非弹性碰撞模型等。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十章 等效法解题技巧</a><span class="sep">/</span>
+      四、运动过程的等效
+    </nav>
+
+    <article>
+      <h1>四、运动过程的等效</h1>
+          <p>把一个复杂的运动过程等效为一个简单的运动过程，是等效法的重要应用之一。例如把变速运动等效为匀速运动，把斜抛运动作另一种分解，把电磁感应中的双棒问题等效为力学中的碰撞问题等。</p>
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>先匀加速后匀减速的等效匀速运动</h3>
+                  <p class="problem-statement">
+          一质点由 \( A \) 处从静止出发沿直线 \( AB \) 运动，先以加速度 \( a_1 \) 做匀加速运动，接着又以加速度 \( a_2 \) 做匀减速运动，到达 \( B \) 处时恰好停止，且 \( AB \) 的全长为 \( s \)，求通过 \( AB \) 所用的时间。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-18.svg" alt="例1 运动过程等效">
+          <figcaption>图 10-18　先加速后减速的直线运动</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>先作简图如图 10-18 所示。在质点从 \( A \) 到 \( B \) 的过程中是做变速运动，先匀加速后匀减速，则在 \( A \)、\( B \) 之间一定存在着最大速度 \( v \) 的一点 \( C \)。设 \( AC \) 为 \( s_1 \)、时间为 \( t_1 \)，\( BC \) 为 \( s_2 \)、时间为 \( t_2 \)。根据匀变速运动的特点可知，\( AC \) 段的平均速度为 \( \bar{v}_1 = \dfrac{v}{2} \)，而 \( BC \) 段的平均速度也为 \( \bar{v}_2 = \dfrac{v}{2} \)，可见 \( \bar{v}_1 = \bar{v}_2 \)，故质点在 \( AB \) 上的运动可以看作一个以速度 \( \dfrac{v}{2} \) 的匀速运动，即把一个变速运动的过程等效为一个匀速运动的过程，其速度为 \( \dfrac{v}{2} \)。</p>
+          <p><span class="label">解</span>质点通过 \( AB \) 所用的时间为</p>
+          <div class="formula">\\[ t = \frac{s}{v/2} = \frac{2s}{v} \]</div>
+          <p>因为 \( v = a_1 t_1 \)，\( v = a_2 t_2 \)，所以</p>
+          <div class="formula">\\[ t_1 = \frac{v}{a_1}, \quad t_2 = \frac{v}{a_2} \]</div>
+          <div class="formula">\\[ t = t_1 + t_2 = v\left(\frac{1}{a_1} + \frac{1}{a_2}\right) \]</div>
+          <p>又因为</p>
+          <div class="formula">\\[ s = \frac{v}{2}(t_1 + t_2) = \frac{v^2}{2}\left(\frac{1}{a_1} + \frac{1}{a_2}\right) \]</div>
+          <p>所以</p>
+          <div class="formula">\\[ v = \sqrt{\frac{2a_1 a_2 s}{a_1 + a_2}} \]</div>
+          <p>故</p>
+          <div class="formula">\\[ t = \frac{2s}{v} = \sqrt{\frac{2s(a_1 + a_2)}{a_1 a_2}} \]</div>
+          <p><b>说明</b>　利用等效思维的方法，本题也可以设想在某一时刻 \( A \) 地有一质点以 \( a_1 \) 的加速度沿直线向 \( B \) 运动，在另一时刻 \( B \) 地有一质点以 \( a_2 \) 的加速度向 \( A \) 运动，两个质点在 \( C \) 处相遇，且速率相等，由运动学方程有</p>
+          <div class="formula-row">
+            <div class="f-body">\\[ s = \frac{1}{2}a_1 t^2 + \frac{1}{2}a_2 t^2 \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\\[ a_1 t = a_2 t \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>由①、②可得同样的结果。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          通过 \( AB \) 所用的时间为 \( t = \sqrt{\dfrac{2s(a_1+a_2)}{a_1 a_2}} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>山坡上的斜抛运动</h3>
+                  <p class="problem-statement">
+          如图 10-19 所示，在仰角为 \( 30^\circ \) 的山坡上 \( A \) 点，一炮弹以初速度 \( v_0 \) 与水平方向成 \( 30^\circ \) 角发射，弹头落在山坡上的 \( B \) 点，求 \( AB \) 间的距离 \( s \)。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-19.svg" alt="例2 山坡斜抛">
+          <figcaption>图 10-19　山坡上的斜抛运动</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>本题的运动过程是斜抛运动，因此，如何分解斜抛运动是解题关键。按常规是把斜抛运动分解成水平方向的匀速直线运动和竖直方向的上抛运动。对本题，如果这样分解的话，求解较为复杂。</p>
+          <p>如果把此斜抛运动分解为沿抛出方向的匀速直线运动和竖直方向的自由落体运动，就会使解题大为简化。</p>
+          <p>在图 10-19 中，过 \( B \) 点作铅直线 \( BC \)，作 \( v_0 \) 的延长线交 \( BC \) 于 \( C \) 点，则由几何知识可知：\( \triangle ABC \) 为等边三角形。</p>
+          <p>设弹头从 \( A \) 到 \( B \) 经历的时间为 \( t \)，根据匀速直线运动的规律有</p>
+          <div class="formula-row">
+            <div class="f-body">\\[ s\cos 30^\circ = v_0 t \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>根据自由落体运动的规律有</p>
+          <div class="formula-row">
+            <div class="f-body">\\[ s\sin 30^\circ = \frac{1}{2}gt^2 \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>又因为 \( s = AC \)，由①、②得</p>
+          <div class="formula">\\[ t = \frac{2v_0\sin 30^\circ}{g} = \frac{v_0}{g} \]</div>
+          <p>故 \( AB \) 间的距离为</p>
+          <div class="formula">\\[ s = \frac{v_0 t}{\cos 30^\circ} = \frac{v_0^2}{g\cos 30^\circ} = \frac{2\sqrt{3}\,v_0^2}{3g} \]</div>
+          <p>本题虽有多种解法，但上述解法是最简便的。它一方面灵活运用了等效方法，另一方面培养了解题技巧，达到了举一反三的效果。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          \( AB \) 间的距离为 \( s = \dfrac{2\sqrt{3}\,v_0^2}{3g} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>双金属棒在磁场中的运动</h3>
+                  <p class="problem-statement">
+          如图 10-20 所示，质量为 \( m_a \) 的金属棒 \( a \) 从高为 \( h \) 处自由地从静止开始沿光滑的平行金属轨道下滑。轨道水平部分处于竖直向下的匀强磁场中，在水平轨道上放着另一根金属棒 \( b \)，已知 \( a \)、\( b \) 两棒质量之比为 \( 2:1 \)，电阻之比是 \( 1:2 \)。<br>
+          （1）若两棒始终没有相碰，求它们的最终速度（设水平轨道足够长）。<br>
+          （2）在上述过程中，两棒上放出的热量各是多少（轨道电阻忽略不计）？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-20.svg" alt="例3 双棒轨道">
+          <figcaption>图 10-20　金属棒沿轨道下滑进入磁场</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span><b>（1）</b>金属棒 \( a \) 沿弧形轨道下滑到水平轨道前机械能守恒。当棒 \( a \) 滑到水平轨道进入磁场后，两棒和轨道组成的闭合回路中就有感应电流通过，于是受磁场力的作用，棒 \( a \) 做减速运动，棒 \( b \) 从静止开始做加速运动，直到它们的速度相等（此时感应电流也减小到零），故可将此过程等效为力学中的“完全非弹性碰撞”过程。</p>
+          <p>设金属棒 \( a \) 下滑到水平轨道时的速度为 \( v_0 \)，由机械能守恒定律得</p>
+          <div class="formula">\\[ m_a g h = \frac{1}{2}m_a v_0^2 \]</div>
+          <p>所以 \( v_0 = \sqrt{2gh} \)。</p>
+          <p>从棒 \( a \) 进入匀强磁场到两棒以相同的速度运动的过程中，两棒组成的系统所受合外力为零（因为通过两棒的感应电流相等，所受的安培力的数值也相等，但方向相反），水平方向动量守恒。设它们的最终速度为 \( v \)，由动量守恒定律可得</p>
+          <div class="formula">\\[ (m_a + m_b)v = m_a v_0 \]</div>
+          <p>因为 \( m_a : m_b = 2:1 \)，所以</p>
+          <div class="formula">\\[ v = \frac{2}{3}v_0 = \frac{2}{3}\sqrt{2gh} \]</div>
+          <p><b>（2）</b>从棒 \( a \) 进入磁场到两棒速度相等的过程中，通过两棒的感应电流的大小是随时间而变化的，由最大值逐渐减小到零。我们无法根据焦耳定律求出棒上放出的热量，但从另一角度考虑，这一过程类似“完全非弹性碰撞”过程，由于磁场力做功，一部分机械能转化为感应电流的电能，这些电能又转化为内能，因而两棒放出热量。这样求两棒放出的热量问题就可以等效转化为求机械能的减少量问题。</p>
+          <p>根据能量转换和守恒定律，两棒上放出的总热量等于机械能的减少量</p>
+          <div class="formula">\\[ Q = m_a g h - \frac{1}{2}(m_a + m_b)v^2 = m_a g h - \frac{1}{2} \\cdot 3m_b \\cdot \\frac{4}{9} \\cdot 2gh = \\frac{1}{3}m_a g h \]</div>
+          <p>由于两棒中通过的感应电流大小总相等，故棒上放出的热量与它们的电阻成正比。棒 \( a \) 放出的热量为</p>
+          <div class="formula">\\[ Q_a = \\frac{R_a}{R_a + R_b} Q = \\frac{1}{3} Q = \\frac{1}{9} m_a g h \]</div>
+          <p>棒 \( b \) 放出的热量为</p>
+          <div class="formula">\\[ Q_b = \\frac{R_b}{R_a + R_b} Q = \\frac{2}{3} Q = \\frac{2}{9} m_a g h \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          （1）最终速度 \( v = \dfrac{2}{3}\sqrt{2gh} \)。（2）棒 \( a \) 放热 \( \dfrac{1}{9}m_a g h \)，棒 \( b \) 放热 \( \dfrac{2}{9}m_a g h \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>小球与地面反复碰撞的总时间</h3>
+                  <p class="problem-statement">
+          一球从高 \( h \) 处自由落下，掉在地板上，设球与地面碰撞的恢复系数为 \( e \)，求小球经多长时间停止跳动。
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>此题可用等差数列知识求解。若将这个运动过程等效为一个有阻力作用的运动过程，则求解十分方便。</p>
+          <p>设小球从高 \( h \) 处下落接触地面时速度为 \( v_1 \)，反弹回的速度为 \( v_2 \)，则由题意知</p>
+          <div class="formula">\\[ v_2 = e v_1 \]</div>
+          <p>则这个碰撞过程中的动量变化为</p>
+          <div class="formula">\\[ \\Delta p = m v_2 - (-m v_1) = m v_1 (1+e) \]</div>
+          <p>而小球第二次落地前的速度与第一次碰撞后弹回的速度 \( v_2 \) 大小相等，这个过程可以等效为一个大小恒定的阻力 \( f \) 作用的过程。把重力等效到阻力中去，等效为碰撞前后速度不变，而是在上、下过程中受阻力的冲量使速度发生变化，且认为阻力方向始终与运动方向相反。</p>
+          <p>因为有阻力 \( f \) 的作用，使小球动量发生了变化，作用时间为第一次上升到第二次碰撞前这段时间，设为 \( t_1 \)，由动量定理，可知</p>
+          <div class="formula-row">
+            <div class="f-body">\\[ -f t_1 = \\Delta p = m v_2 - (-m v_1) = -m v_1(1 - e) \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>设小球第一次弹回的高度为 \( h_1 \)，则有</p>
+          <div class="formula">\\[ v_1 = \\sqrt{2gh}, \\quad v_2 = \\sqrt{2gh_1} \]</div>
+          <div class="formula">\\[ h_1 = e^2 h \]</div>
+          <p>所以</p>
+          <div class="formula">\\[ t_1 = \\frac{2e}{1-e}\\sqrt{\\frac{2h}{g}} \]</div>
+          <p>小球第一次碰撞到停止的过程中，动量变化为 \( m v_1 \)，经过的时间为 \( t_2 \)，则有</p>
+          <div class="formula">\\[ -f t_2 = 0 - m v_1 \]</div>
+          <p>由此可得小球从开始下落到停止所经历的总时间为</p>
+          <div class="formula">\\[ t = \\sqrt{\\frac{2h}{g}} + t_1 + t_2 = \\frac{1+e}{1-e}\\sqrt{\\frac{2h}{g}} \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          小球从开始下落到停止所经历的时间为 \( t = \dfrac{1+e}{1-e}\sqrt{\dfrac{2h}{g}} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <!-- ================= 例 5 ================= -->
+      <section class="example" id="ex5">
+        <h3><span class="tag">例 5</span>带电粒子在脉动电压与磁场中的运动</h3>
+                  <p class="problem-statement">
+          如图 10-21 所示，两块水平放置的金属板长为 \( l = 1.40\,\mathrm{m} \)，间距为 \( d = 30\,\mathrm{cm} \)，两板间有 \( B = 1.25\,\mathrm{T} \)、方向垂直纸面向里的匀强磁场和图示的脉动电压。当 \( t = 0 \) 时，质量 \( m = 2.00 \times 10^{-8}\,\mathrm{kg} \)、电量 \( q = 1.00 \times 10^{-2}\,\mathrm{C} \) 的正粒子，以速度 \( v_0 = 4.00 \times 10^{1}\,\mathrm{m/s} \) 从两板中央水平射入，不计重力。试分析：<br>
+          （1）粒子在两板间如何运动？会不会碰到极板上？<br>
+          （2）粒子在两板间的运动时间是多少？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-21.svg" alt="例5 平行板与磁场">
+          <figcaption>图 10-21　平行板间脉动电压与磁场</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span><b>（1）</b>在 \( 0 \sim 10^{-4}\,\mathrm{s} \) 内，粒子同时受到方向相反的电场力和洛伦兹力的作用，大小分别为</p>
+          <div class="formula">\\[ F = qE = q\\frac{U}{d} = 5 \\times 10^{-7}\\,\\mathrm{N} \]</div>
+          <div class="formula">\\[ f = Bqv_0 = 5 \\times 10^{-7}\\,\\mathrm{N} \]</div>
+          <p>因为 \( F = f \)，所以粒子做匀速直线运动，相应的位移为</p>
+          <div class="formula">\\[ x_1 = v_0 t = 0.4\\,\\mathrm{m} \]</div>
+          <p>在 \( 10^{-4} \sim 2 \times 10^{-4}\,\mathrm{s} \) 内无电场，粒子在洛伦兹力作用下做匀速圆周运动，半径为</p>
+          <div class="formula">\\[ R = \\frac{mv_0}{Bq} = 6.4 \\times 10^{-2}\\,\\mathrm{m} < \\frac{d}{2} \]</div>
+          <p>运动周期为</p>
+          <div class="formula">\\[ T = \\frac{2\\pi m}{Bq} = 10^{-4}\\,\\mathrm{s} \]</div>
+          <p>所以，粒子不会打到极板上；并在无电场时间内，恰好在磁场中运动一周。当两板间又周期性加上电压时，粒子又重复上述运动，轨迹如图 10-22 所示。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-22.svg" alt="例5 粒子轨迹">
+          <figcaption>图 10-22　粒子在两板间的轨迹</figcaption>
+        </figure>
+          <p><b>（2）</b>粒子在极板间匀速运动的总时间为</p>
+          <div class="formula">\\[ t_1 = \\frac{l}{v_0} = 3.5 \\times 10^{-2}\\,\\mathrm{s} \]</div>
+          <p>而匀速圆周运动的时间为</p>
+          <div class="formula">\\[ t_2 = 3T = 3 \\times 10^{-4}\\,\\mathrm{s} \]</div>
+          <p>所以，在两板间运动的总时间为</p>
+          <div class="formula">\\[ t = t_1 + t_2 = 6.5 \\times 10^{-2}\\,\\mathrm{s} \]</div>
+          <p><b>归纳</b>　在本题的分析中，应用了等效思维和形象思维：将粒子的复杂运动等效为两个简单运动；利用轨迹图，形象、直观地反映粒子在两极板间的运动及其所需的时间。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          （1）粒子做匀速直线运动与匀速圆周运动的交替运动，不会碰到极板。（2）运动时间约 \( 6.5 \times 10^{-2}\,\mathrm{s} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s10-3.html">
+        <span class="dir-label">上一节</span>
+        三、等效质量
+      </a>
+      <a class="next" href="s10-5.html">
+        <span class="dir-label">下一节</span>
+        五、等效代换法
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

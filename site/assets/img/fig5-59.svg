@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <rect x="280" y="60" width="80" height="320" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <rect x="282" y="180" width="76" height="60" fill="#94a3b8" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="365" y="215" font-size="13" fill="#1f2937" font-style="italic">h</text>
+  <line x1="320" y1="240" x2="320" y2="375" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="365" y="310" font-size="13" fill="#1f2937" font-style="italic">l</text>
+  <text x="310" y="395" font-size="14" fill="#6b7280">图 5-59</text>
+</svg>

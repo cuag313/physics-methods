@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>五、热学中的临界条件 | 第八章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="热学中的临界条件：水银不流出条件、继续倒水银不外流条件，例 1–2。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第八章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第八章 利用临界条件解题技巧</a><span class="sep">/</span>
+      五、热学中的临界条件
+    </nav>
+
+    <article>
+      <h1>五、热学中的临界条件</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>玻璃管倒置水银不流出的条件</h3>
+        <p class="problem-statement">
+          一端开口、一端封闭的长为 \( l \) 的均匀直玻璃管，内有一段长为 \( h \) 的水银柱封闭了一段空气柱。当玻璃管的开口端向上竖直放置时，空气柱长为 \( a \)。求当缓慢地转动玻璃管，当玻璃管开口端竖直向下时，水银不流出，则管中水银柱长度 \( h \) 必须满足什么条件（此时此地的大气压 \( p_0 = H \) 水银柱）？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig8-34.svg" alt="例1 开口向上">
+          <figcaption>图 8-34　开口端竖直向上</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>玻璃管的开口竖直向上时，如图 8-34 所示。当玻璃管的开口转到竖直向下时，水银的一端刚好到达管口而没有流出，是水银不流出的<b>临界状态</b>，如图 8-35 所示。对于图 8-34 有 \( p_1 = H + h \)，\( V_1 = aS \)；对于图 8-35 有 \( p_2 = H - h \)，\( V_2 = (l - h)S \)。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig8-35.svg" alt="例1 开口向下">
+            <figcaption>图 8-35　开口端竖直向下（临界状态）</figcaption>
+          </figure>
+          <p>所以 \( p_1 V_1 = (H+h)aS \)，\( p_2 V_2 = (H-h)(l-h)S \)。若 \( p_1 V_1 = p_2 V_2 \)，水银刚好不流出；若 \( p_1 V_1 &gt; p_2 V_2 \)，这说明 \( p_2 \) 和 \( V_2 \) 的值均小，\( V_2 \) 变大，水银要外流，水银流出后 \( p_2 \) 的值也增大，故当 \( p_1 V_1 &gt; p_2 V_2 \) 时水银要外流；若 \( p_1 V_1 &lt; p_2 V_2 \)，这说明 \( V_2 \) 的值大了，水银上升，将远离管口，\( V_2 \) 值变小，\( p_2 \) 不变，水银不会流出。综上所述，要使水银不外流，则需 \( p_1 V_1 \leqslant p_2 V_2 \)。</p>
+
+          <p><span class="label">解</span>水银不外流的条件为</p>
+          <div class="formula">\[ p_1 V_1 \leqslant p_2 V_2 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ (H+h)aS \leqslant (H-h)(l-h)S \]</div>
+          <p>化简为</p>
+          <div class="formula">\[ h^2 - (H+l+a)h + H(l-a) \geqslant 0 \]</div>
+          <p>由二次方程求根公式可知 \( h^2 - (H+l+a)h + H(l-a) = 0 \) 有两根</p>
+          <div class="formula">\[ h_1 = \frac{(H+l+a) - \sqrt{(H+l+a)^2 - 4H(l-a)}}{2} \]</div>
+          <div class="formula">\[ h_2 = \frac{(H+l+a) + \sqrt{(H+l+a)^2 - 4H(l-a)}}{2} \]</div>
+          <p>令 \( y = h^2 - (H+l+a)h + H(l-a) \)，作出关于 \( y - h \) 的函数图象如图 8-36 所示。当 \( y \geqslant 0 \) 时，有 \( h \leqslant h_1 \) 或 \( h \geqslant h_2 \)（注意：若 \( l - a &lt; 0 \) 等情形，须结合题意判断解的合理性）。若是题中的 \( H \)、\( l \)、\( a \) 都有具体数据，请注意求得的解一定要合理。</p>
+          <figure class="figure">
+            <img src="../assets/img/fig8-36.svg" alt="函数图象">
+            <figcaption>图 8-36　二次函数图象</figcaption>
+          </figure>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>\( h \leqslant h_1 \) 或 \( h \geqslant h_2 \)（\( h_1 \)、\( h_2 \) 如上式，须结合题意取合理值）。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>本题中的临界状态是开口端竖直向下、水银柱下端刚与管口相齐时，被封闭的气体的体积和压强的乘积，即 \( p_2 V_2 \) 与初始状态 \( p_1 V_1 \) 的关系式不易确定。很多学生都知道 \( p_1 V_1 = p_2 V_2 \) 是水银刚好不流出的条件，但是 \( p_1 V_1 &gt; p_2 V_2 \) 和 \( p_1 V_1 &lt; p_2 V_2 \) 两个不等式，哪一个是水银不流出的条件呢？学生就不容易判断了。这就要求在分析两式中 \( p_2 V_2 \) 趋近 \( p_1 V_1 \) 时，水银柱是怎样运动的，然后再作判断。</p>
+      </div>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>继续倒入水银不外流的条件</h3>
+        <p class="problem-statement">
+          一端封闭的玻璃管开口向上，管内有一段高为 \( h \) 的水银柱将一定量的空气封闭在管中，空气柱长度为 \( l \)，这时水银柱上面刚好与管口相齐。如果实验时大气压为 \( H \) 水银柱，问管中空气柱长度满足什么条件时，继续向管内倒入水银，水银不会流出管口？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig8-37.svg" alt="例2 开口向上倒水银">
+          <figcaption>图 8-37　继续倒入水银的临界状态</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">分析</span>如图 8-37 所示，若倒入水银后管内水银柱的高度增加 \( \Delta h \)，对封闭的气体来说压强增加 \( \Delta h \) 水银柱，其体积就相应地减小，设其体积压缩 \( \Delta l \) 长气柱。由题意可知：当 \( \Delta h &gt; \Delta l \) 时，水银将外流；当 \( \Delta h &lt; \Delta l \) 时，水银不会外流；当 \( \Delta h = \Delta l \) 时，这是水银刚好不外流的<b>临界条件</b>。再运用玻意耳定律求解。</p>
+
+          <p><span class="label">解</span>由图 8-37 可知</p>
+          <div class="formula">\[ p_1 = (H + h)\,\text{水银柱}，\quad V_1 = lS \]</div>
+          <div class="formula">\[ p_2 = (H + h + \Delta h)\,\text{水银柱}，\quad V_2 = (l - \Delta l)S \]</div>
+          <p>由玻意耳定律 \( p_1 V_1 = p_2 V_2 \)，得</p>
+          <div class="formula">\[ (H + h)l = (H + h + \Delta h)(l - \Delta l) \]</div>
+          <p>展开后整理得</p>
+          <div class="formula">\[ l = H + h + \frac{\Delta h \cdot \Delta l}{\Delta h} \]</div>
+          <p>而 \( \Delta l &gt; 0 \)，即 \( l &gt; H + h \)。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>\( l &gt; H + h \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <div class="summary">
+        <span class="label">归纳</span>
+        <p>这道题也可以从玻意耳定律的 \( p-V \) 图象中反映出来，如图 8-38 所示。由于 \( p \) 和 \( V \) 都用相应的长度量来表示，气体的 \( p-V \) 图象被 \( p = V \) 直线分成两部分。在 \( p = V \) 图线以上部分，压强增加 \( \Delta h \)，气体体积相应地减小了 \( \Delta l \)，由图可知 \( \Delta h &gt; \Delta l \)；在 \( p = V \) 图线以下部分，压强增加 \( \Delta h' \)（\( \Delta h' = \Delta l' \)），气体体积相应地减小了 \( \Delta l' \)，由图可知 \( \Delta h' &lt; \Delta l' \)。可见，\( p = V \) 与 \( pV = C \) 两图线的交点是<b>临界点</b>，这一点也应该对应着该题的初始状态，即 \( p = (H+h) \) 水银柱，\( V = l \) 长气柱。要使注入水银不外流，则 \( p &lt; V \)，即 \( l &gt; H + h \)。请注意 \( p \) 和 \( V \) 均以长度代表其大小，故可有如 \( p = V \)、\( p &lt; V \) 之类的表示。另外，\( pV = C \) 的 \( p-V \) 图象是关于 \( p = V \) 对称的。</p>
+      </div>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s8-4.html">
+        <span class="dir-label">上一节</span>
+        四、波动中的临界条件
+      </a>
+      <a class="next" href="s8-6.html">
+        <span class="dir-label">下一节</span>
+        六、电磁学中的临界条件
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

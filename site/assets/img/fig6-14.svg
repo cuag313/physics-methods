@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="420" fill="#fff"/>
+
+<path d="M 160.0,330.0 L 160.0,312.0 L 168.0,308.6 L 152.0,305.2 L 168.0,301.8 L 152.0,298.4 L 168.0,295.0 L 160.0,278.0 L 160.0,240.0" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M 160.0,160.0 L 160.0,142.0 L 168.0,138.6 L 152.0,135.2 L 168.0,131.8 L 152.0,128.4 L 168.0,125.0 L 160.0,108.0 L 160.0,100.0" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M 280.0,160.0 L 280.0,142.0 L 288.0,138.6 L 272.0,135.2 L 288.0,131.8 L 272.0,128.4 L 288.0,125.0 L 280.0,108.0 L 280.0,100.0" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M 280.0,240.0 L 280.0,258.0 L 272.0,261.4 L 288.0,264.8 L 272.0,268.2 L 288.0,271.6 L 272.0,275.0 L 280.0,292.0 L 280.0,330.0" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M 160.0,100.0 L 178.0,100.0 L 181.4,108.0 L 184.8,92.0 L 188.2,108.0 L 191.6,92.0 L 195.0,108.0 L 212.0,100.0 L 280.0,100.0" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M 160.0,240.0 L 178.0,240.0 L 181.4,248.0 L 184.8,232.0 L 188.2,248.0 L 191.6,232.0 L 195.0,248.0 L 212.0,240.0 L 280.0,240.0" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M 160.0,330.0 L 178.0,330.0 L 181.4,338.0 L 184.8,322.0 L 188.2,338.0 L 191.6,322.0 L 195.0,338.0 L 212.0,330.0 L 280.0,330.0" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linejoin="round"/>
+<line x1="120.0" y1="330.0" x2="160.0" y2="330.0" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="280.0" y1="330.0" x2="330.0" y2="330.0" stroke="#1f2937" stroke-width="1.6"/>
+<circle cx="112.0" cy="330.0" r="3.2" fill="#1f2937"/><text x="98.0" y="336.0" font-size="13" text-anchor="middle" fill="#1f2937" >A</text>
+<circle cx="338.0" cy="330.0" r="3.2" fill="#1f2937"/><text x="352.0" y="336.0" font-size="13" text-anchor="middle" fill="#1f2937" >B</text>
+<text x="146.0" y="88.0" font-size="13" text-anchor="middle" fill="#1f2937" >c</text>
+<text x="296.0" y="88.0" font-size="13" text-anchor="middle" fill="#1f2937" >d</text>
+<text x="140.0" y="232.0" font-size="13" text-anchor="middle" fill="#1f2937" >a</text>
+<text x="222.0" y="226.0" font-size="13" text-anchor="middle" fill="#1f2937" >e</text>
+<text x="296.0" y="232.0" font-size="13" text-anchor="middle" fill="#1f2937" >b</text>
+<text x="222.0" y="322.0" font-size="13" text-anchor="middle" fill="#1f2937" >f</text>
+</svg>

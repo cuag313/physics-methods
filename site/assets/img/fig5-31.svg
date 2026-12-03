@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="80" y1="360" x2="520" y2="100" stroke="#1f2937" stroke-width="3"/>
+  <line x1="80" y1="360" x2="600" y2="360" stroke="#1f2937" stroke-width="2"/>
+  <path d="M 145.0 360.0 A 65 65 0 0 1 136.3 327.5" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="160" y="350" font-size="14" fill="#2563eb">30°</text>
+  <circle cx="80" cy="360" r="5" fill="#1f2937"/>
+  <text x="60" y="382" font-size="15" fill="#1f2937" font-style="italic">O</text>
+  <path d="M 80 360 Q 220 100 380 200" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="80" y1="360" x2="160" y2="255" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="160,255 158,265 151,260" fill="#dc2626"/>
+  <text x="163" y="248" font-size="15" fill="#dc2626" font-style="italic">v₀</text>
+  <line x1="80" y1="360" x2="180" y2="360" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M 135.0 360.0 A 55 55 0 0 1 107.5 312.4" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="142" y="325" font-size="13" fill="#2563eb">60°</text>
+  <circle cx="300" cy="155" r="4" fill="#1f2937"/>
+  <text x="308" y="148" font-size="15" fill="#1f2937" font-style="italic">B</text>
+  <text x="310" y="395" font-size="14" fill="#6b7280">图 5-31</text>
+</svg>

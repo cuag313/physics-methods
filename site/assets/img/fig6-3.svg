@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="420" fill="#fff"/>
+<line x1="260.0" y1="90.0" x2="260.0" y2="330.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="260.0" y1="330.0" x2="410.0" y2="330.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="410.0" y1="90.0" x2="410.0" y2="330.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="410.0" cy="90.0" r="4" fill="#1f2937"/><text x="422.0" y="94.0" font-size="13" text-anchor="middle" fill="#1f2937" >v<tspan font-style="italic" font-size="11">0</tspan></text>
+<line x1="360.0" y1="72.0" x2="402.0" y2="72.0" stroke="#1f2937" stroke-width="1.4"/>
+<polygon points="402.0,72.0 394.2,76.5 394.2,67.5" fill="#1f2937"/>
+<text x="380.0" y="64.0" font-size="12" text-anchor="middle" fill="#1f2937" >v<tspan font-style="italic" font-size="11">0</tspan></text>
+<path d="M 410 90 Q 350 108 260 150" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M 260 150 Q 320 168 410 210" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M 410 210 Q 350 228 260 270" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M 260 270 Q 320 288 410 330" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<circle cx="410.0" cy="330.0" r="3.5" fill="#1f2937"/>
+<line x1="446.0" y1="90.0" x2="446.0" y2="330.0" stroke="#1f2937" stroke-width="1.2"/>
+<polygon points="446.0,330.0 441.5,322.2 450.5,322.2" fill="#1f2937"/>
+<text x="462.0" y="210.0" font-size="13" text-anchor="middle" fill="#1f2937" >H</text>
+<line x1="260.0" y1="360.0" x2="410.0" y2="360.0" stroke="#1f2937" stroke-width="1.2"/>
+<polygon points="410.0,360.0 402.2,364.5 402.2,355.5" fill="#1f2937"/>
+<text x="335.0" y="380.0" font-size="13" text-anchor="middle" fill="#1f2937" >d</text>
+</svg>

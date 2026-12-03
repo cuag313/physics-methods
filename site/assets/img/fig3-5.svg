@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-5 弯曲轨道 -->
+  <line x1="200" y1="300" x2="620" y2="300" stroke="#4b5563" stroke-width="2"/>
+  <line x1="217.5" y1="300" x2="211.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="252.5" y1="300" x2="246.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="287.5" y1="300" x2="281.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="322.5" y1="300" x2="316.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="357.5" y1="300" x2="351.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="392.5" y1="300" x2="386.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="427.5" y1="300" x2="421.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="462.5" y1="300" x2="456.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="497.5" y1="300" x2="491.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="532.5" y1="300" x2="526.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="567.5" y1="300" x2="561.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <line x1="602.5" y1="300" x2="596.5" y2="308" stroke="#4b5563" stroke-width="1"/>
+  <path d="M 220 120 Q 320 300 560 300" fill="none" stroke="#1f2937" stroke-width="3"/>
+  <circle cx="220" cy="120" r="5" fill="#1f2937"/>
+  <text x="205" y="112" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">A</text>
+  <circle cx="560" cy="300" r="5" fill="#1f2937"/>
+  <text x="570" y="295" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">B</text>
+  <line x1="180" y1="120" x2="180" y2="300" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="180" y1="125" x2="180.0" y2="150.6" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="180.0,155.0 176.0,150.6 184.0,150.6" fill="#2563eb"/>
+  <line x1="180" y1="295" x2="180.0" y2="269.4" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="180.0,265.0 184.0,269.4 176.0,269.4" fill="#2563eb"/>
+  <text x="158" y="215" font-size="15" fill="#2563eb" font-style="italic" text-anchor="start">h</text>
+  <line x1="180" y1="120" x2="220" y2="120" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="180" y1="300" x2="200" y2="300" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="380" y="355" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-5</text>
+</svg>

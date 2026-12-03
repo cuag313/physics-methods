@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="340" y1="80" x2="180" y2="340" stroke="#1f2937" stroke-width="2.5"/>
+  <line x1="340" y1="80" x2="500" y2="340" stroke="#1f2937" stroke-width="2.5"/>
+  <line x1="180" y1="340" x2="500" y2="340" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="340" cy="80" r="4" fill="#1f2937"/>
+  <text x="348" y="72" font-size="14" fill="#1f2937" font-style="italic">O</text>
+  <line x1="340" y1="80" x2="340" y2="340" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M 340.0 165.0 A 45 45 0 0 1 368.9 154.5" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="355" y="160" font-size="13" fill="#2563eb">30°</text>
+  <circle cx="430" cy="210" r="12" stroke="#1f2937" stroke-width="2" fill="#e5e7eb"/>
+  <line x1="340" y1="80" x2="430" y2="210" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="395" y="140" font-size="13" fill="#1f2937" font-style="italic">L</text>
+  <text x="310" y="395" font-size="14" fill="#6b7280">图 5-36</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-9 charged ball in E -->
+  <circle cx="320" cy="40" r="4" fill="#1f2937"/>
+  <text x="302" y="42" font-size="14" fill="#1f2937" text-anchor="start">O</text>
+  <line x1="320" y1="40" x2="387.4291868148642" y2="206.89309382202174" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="387.4291868148642" cy="206.89309382202174" r="16" fill="#ddd6fe" stroke="#1f2937" stroke-width="2"/>
+  <text x="409.4291868148642" y="206.89309382202174" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">m</text>
+  <line x1="120" y1="70" x2="254.0" y2="70.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="260,70 268.0,64.0 268.0,76.0" fill="#2563eb"/>
+  <line x1="120" y1="110" x2="254.0" y2="110.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="260,110 268.0,104.0 268.0,116.0" fill="#2563eb"/>
+  <line x1="120" y1="150" x2="254.0" y2="150.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="260,150 268.0,144.0 268.0,156.0" fill="#2563eb"/>
+  <text x="100" y="108" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">E</text>
+  <line x1="387.4291868148642" y1="206.89309382202174" x2="451.4" y2="206.9" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="457.4291868148642,206.89309382202174 465.4,200.9 465.4,212.9" fill="#dc2626"/>
+  <text x="437.4291868148642" y="198.89309382202174" font-size="13" fill="#dc2626" text-anchor="start">F</text>
+  <line x1="387.4291868148642" y1="206.89309382202174" x2="387.4" y2="265.9" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="387.4291868148642,271.89309382202174 393.4,279.9 381.4,279.9" fill="#dc2626"/>
+  <text x="395.4291868148642" y="266.89309382202174" font-size="12" fill="#dc2626" text-anchor="start">mg</text>
+  <line x1="320" y1="40" x2="320" y2="240" stroke="#2563eb" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <path d="M 320.0 115.0 A 30 30 0 0 1 308.8 112.8" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="272" y="110" font-size="13" fill="#2563eb" text-anchor="start">θ</text>
+</svg>

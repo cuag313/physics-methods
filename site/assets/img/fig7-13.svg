@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图7-13 M下落：m₁、m₂、m₃在光滑桌面 -->
+  <line x1="40" y1="200" x2="420" y2="200" stroke="#9ca3af" stroke-width="2"/>
+  <line x1="40" y1="200" x2="40" y2="220" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="420" y1="200" x2="420" y2="220" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="230" y="220" font-size="12" fill="#9ca3af">光滑水平桌面</text>
+  <line x1="420" y1="200" x2="420" y2="100" stroke="#1f2937" stroke-width="2"/>
+  <line x1="420" y1="100" x2="440" y2="100" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="440" cy="110" r="12" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="440" cy="110" r="3" fill="#1f2937"/>
+  <rect x="80" y="165" width="60" height="35" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="110" y="188" font-size="14" fill="#1f2937" font-style="italic">m₁</text>
+  <rect x="170" y="165" width="60" height="35" fill="#d1d5db" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="200" y="188" font-size="14" fill="#1f2937" font-style="italic">m₂</text>
+  <rect x="260" y="165" width="60" height="35" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="290" y="188" font-size="14" fill="#1f2937" font-style="italic">m₃</text>
+  <line x1="140" y1="182" x2="170" y2="182" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="230" y1="182" x2="260" y2="182" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="320" y1="182" x2="428" y2="115" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="440" y1="122" x2="440" y2="250" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="415" y="250" width="50" height="40" fill="#d1d5db" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="440" y="275" font-size="15" fill="#1f2937" font-style="italic">M</text>
+  <line x1="480" y1="200" x2="480" y2="250" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="472" y1="200" x2="488" y2="200" stroke="#9ca3af" stroke-width="1.2"/>
+  <line x1="472" y1="250" x2="488" y2="250" stroke="#9ca3af" stroke-width="1.2"/>
+  <text x="498" y="230" font-size="14" fill="#1f2937" text-anchor="start">h</text>
+</svg>

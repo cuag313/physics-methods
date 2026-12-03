@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一、巧用运动的对称性解题 | 第六章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="巧用运动的对称性解题：竖直上抛、平抛、斜抛的可逆性，半球台抛球、杯内弹性碰撞、无底井碰撞、电场中摆球等例题。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第六章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第六章 对称法解题技巧</a><span class="sep">/</span>
+      一、巧用运动的对称性解题
+    </nav>
+
+    <article>
+      <h1>一、巧用运动的对称性解题</h1>
+
+      <p>竖直上抛运动、平抛运动、斜抛运动在不计空气阻力的作用下，由运动的对称性可知，其运动具有可逆性。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>半球形台顶点的抛球问题</h3>
+        <p class="problem-statement">
+          一光滑的半球形台，半径为 \( R \)，固定在地面上，如图 6-1 所示。问在台下平地上何处以何速度（大小和方向）抛出小球，才能使它恰好停在半球形台的顶点（不计空气阻力）？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-1.svg" alt="例1 半球形台与小球轨迹">
+          <figcaption>图 6-1　光滑半球形台与小球的运动</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>本题如果从斜抛运动的角度出发去考虑，解起来十分复杂，甚至无从着手。倘若把问题反过来考虑，设想一球从半球台顶点由静止开始下滑，则不难用机械能守恒定律与斜下抛运动规律求出它以何速度（大小和方向）落到平地上何处，由运动的对称性，它的逆过程就是本题所要求的。</p>
+          <p>设小球从半球台顶点 \( A \) 由静止下滑，到 \( B \) 点脱离半球台后做斜下抛运动到 \( C \) 点落地，从 \( A \) 点到 \( B \) 点，由机械能守恒有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ \frac{1}{2}mv_B^2 = mgR(1 - \cos\theta) \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>在 \( B \) 点脱离球面时，小球与半球面间的压力 \( N = 0 \)，由向心力公式得</p>
+          <div class="formula-row">
+            <div class="f-body">\[ mg\cos\theta = m\frac{v_B^2}{R} \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>由①、②两式得</p>
+          <div class="formula-row">
+            <div class="f-body">\[ \cos\theta = \frac{2}{3} \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ v_B = \sqrt{\frac{2}{3}gR} \]</div>
+            <div class="f-tag">④</div>
+          </div>
+          <p>因为 \( \sin\theta = \sqrt{1 - \cos^2\theta} = \dfrac{\sqrt{5}}{3} \)，所以</p>
+          <div class="formula-row">
+            <div class="f-body">\[ OD = R\sin\theta = \frac{\sqrt{5}}{3}R \]</div>
+            <div class="f-tag">⑤</div>
+          </div>
+          <p>小球在 \( BC \) 段做斜下抛运动，设时间为 \( t \)，有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ DC = v_{Bx}t = v_Bt\cos\theta = \frac{2}{3}t\sqrt{\frac{2}{3}gR} \]</div>
+            <div class="f-tag">⑥</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ BD = v_{By}t + \frac{1}{2}gt^2 = \frac{\sqrt{5}}{3}t\sqrt{\frac{2}{3}gR} + \frac{1}{2}gt^2 \]</div>
+            <div class="f-tag">⑦</div>
+          </div>
+          <p>又</p>
+          <div class="formula-row">
+            <div class="f-body">\[ BD = R\cos\theta = \frac{2}{3}R \]</div>
+            <div class="f-tag">⑧</div>
+          </div>
+          <p>由⑥、⑦、⑧得</p>
+          <div class="formula">\[ DC = \frac{4}{27}(\sqrt{23} - \sqrt{5})R \]</div>
+          <p>所以</p>
+          <div class="formula">\[ OC = OD + DC = \frac{\sqrt{5}}{3}R + \frac{4}{27}(\sqrt{23} - \sqrt{5})R = \frac{4\sqrt{23} + 5\sqrt{5}}{27}R \]</div>
+          <div class="formula-row">
+            <div class="f-body">\[ OC = \frac{4\sqrt{23} + 5\sqrt{5}}{27}R \]</div>
+            <div class="f-tag">⑨</div>
+          </div>
+          <p>落地速度可由机械能守恒定律求解。因为</p>
+          <div class="formula">\[ \frac{1}{2}mv_C^2 = mgR \]</div>
+          <p>所以</p>
+          <div class="formula-row">
+            <div class="f-body">\[ v_C = \sqrt{2gR} \]</div>
+            <div class="f-tag">⑩</div>
+          </div>
+          <p>又 \( v_{Cx} = v_{Bx} = \dfrac{2}{3}\sqrt{\dfrac{2}{3}gR} \)，则</p>
+          <div class="formula">\[ v_{Cy} = \sqrt{v_C^2 - v_{Cx}^2} = \sqrt{2gR - \frac{8}{27}gR} = \sqrt{\frac{46}{27}gR} \]</div>
+          <p>所以 \( v_C \) 与水平方向的夹角为</p>
+          <div class="formula">\[ \tan\alpha = \frac{v_{Cy}}{v_{Cx}} = \frac{\sqrt{\dfrac{46}{27}Rg}}{\sqrt{\dfrac{8}{27}Rg}} = \frac{\sqrt{23}}{2} \]</div>
+          <p>所以</p>
+          <div class="formula-row">
+            <div class="f-body">\[ \alpha = 67^\circ 21' \]</div>
+            <div class="f-tag">⑪</div>
+          </div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          由运动的对称性（半球面是光滑的），根据⑨、⑩、⑪可知，在平地上距球心 \( O \) 点 \( \dfrac{4\sqrt{23} + 5\sqrt{5}}{27}R \) 处以 \( \sqrt{2gR} \) 的初速度，沿与水平方向成 \( 67^\circ 21' \) 的仰角向半球顶点 \( A \) 抛出小球，就能使小球恰好停在半球形台顶点 \( A \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>半圆环轨道的抛球问题</h3>
+        <p class="problem-statement">
+          有一个由斜面和竖直放置的半径为 \( 2.5\,\mathrm{m} \) 的半圆环组成的光滑轨道，如图 6-2 所示。要想在水平地面上抛出一小球，使它在半圆环的最高点 \( A \) 处平滑地（无碰撞地）进入环形轨道，再沿斜面上升到离地面 \( 10\,\mathrm{m} \) 高的 \( B \) 点，应在平地上何处、以何速度、何抛射角抛出小球（不计空气阻力）？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-2.svg" alt="例2 斜面与半圆环轨道">
+          <figcaption>图 6-2　斜面和竖直半圆环组成的光滑轨道</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>由于轨道光滑，可不计空气阻力。由运动的对称性可知，设小球从 \( B \) 点由静止沿斜面下滑，经过半圆环，从 \( A \) 点水平飞出，落到 \( C \) 点。求出小球落到 \( C \) 点时的速度（大小和方向）及水平位移 \( CD \)。在 \( C \) 点以落地速度斜上抛一小球，就可到达 \( B \) 点。</p>
+          <p>设小球在 \( A \) 点的速度为 \( v_A \)，以地面为重力势能零势面，则由机械能守恒定律可知</p>
+          <div class="formula-row">
+            <div class="f-body">\[ mgh = \frac{1}{2}mv_A^2 + mg \cdot 2R \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ mgh = \frac{1}{2}mv_C^2 \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>由①、②得</p>
+          <div class="formula">\[ v_A = \sqrt{2gh - 4gR} = 10\,\mathrm{m/s} \]</div>
+          <div class="formula">\[ v_C = \sqrt{2gh} = 10\sqrt{2}\,\mathrm{m/s} \]</div>
+          <p>在 \( AC \) 段，小球做平抛运动，设小球运动所经历的时间为 \( t \)，则由平抛运动规律可知</p>
+          <div class="formula-row">
+            <div class="f-body">\[ 2R = \frac{1}{2}gt^2 \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ CD = v_At \]</div>
+            <div class="f-tag">④</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ v_{Cx} = v_A \]</div>
+            <div class="f-tag">⑤</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ v_{Cy} = gt \]</div>
+            <div class="f-tag">⑥</div>
+          </div>
+          <p>解得 \( CD = 10\,\mathrm{m} \)，\( v_{Cx} = 10\,\mathrm{m/s} \)，\( v_{Cy} = 10\,\mathrm{m/s} \)。</p>
+          <p>所以</p>
+          <div class="formula">\[ \tan\alpha = \frac{v_{Cy}}{v_{Cx}} = \frac{10}{10} = 1 \]</div>
+          <p>因为 \( \alpha &lt; 90^\circ \)，所以 \( \alpha = 45^\circ \)。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          在距 \( D \) 点 \( 10\,\mathrm{m} \) 远处的 \( C \) 点，以 \( 10\,\mathrm{m/s} \) 的初速度与地面成 \( 45^\circ \) 的仰角，斜上抛出一小球就能到达 \( B \) 点。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>杯内弹性碰撞的平抛等效</h3>
+        <p class="problem-statement">
+          一个杯子的直径是 \( d \)，高为 \( H \)，如图 6-3 所示。今有一小球在杯口沿直径方向向杯内抛出，到达杯底时的位置与抛出时的位置在同一直线上，小球与杯碰撞 \( n \) 次且是弹性碰撞，如杯壁是光滑的，求小球抛出时的初速度。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-3.svg" alt="例3 杯内小球的碰撞">
+          <figcaption>图 6-3　小球在杯内与杯壁发生 n 次弹性碰撞</figcaption>
+        </figure>
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-4.svg" alt="例3 展开后的平抛运动">
+          <figcaption>图 6-4　碰撞展开后等效为平抛运动</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>因为杯壁是光滑的，且小球与杯壁的碰撞是弹性的。由运动的对称性可知，小球的运动可以看成为平抛运动。如图 6-4 所示，小球在水平方向移动的路程为 \( nd \)，由平抛运动规律可知</p>
+          <div class="formula">\[ \begin{cases} nd = v_0 t \\ H = \dfrac{1}{2}gt^2 \end{cases} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ v_0 = \frac{nd}{2H}\sqrt{2gH} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          小球抛出时的初速度为 \( \dfrac{nd}{2H}\sqrt{2gH} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>无底井内弹性碰撞的深度</h3>
+        <p class="problem-statement">
+          如图 6-5 所示，设想有一个沿竖直方向打的无底井，井的横截面为一个圆，半径为 \( R \)，井壁光滑。有一弹性小球，从井口以水平速度 \( v_0 \) 抛出与井内壁发生弹性碰撞，求小球与井壁发生第 \( n \) 次碰撞处的深度。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-5.svg" alt="例4 无底井内的弹性碰撞">
+          <figcaption>图 6-5　小球在无底井内与井壁的弹性碰撞</figcaption>
+        </figure>
+
+
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-6.svg" alt="例4 碰撞前后速度的对称分解">
+          <figcaption>图 6-6　碰撞前后速度的对称性</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>如图 6-6 所示，设小球与井壁碰撞前的速度为 \( v \)，把 \( v \) 分解成水平分量 \( v_1 \) 和竖直分量 \( v_2 \)。因为是弹性碰撞，所以在水平方向上小球以原速率弹回，即 \( v_1' = v_1 \)，又因为井壁光滑，所以无切向力，故反弹后竖直分量不变，即 \( v_2' = v_2 \)。这样，碰撞后的速度 \( v' \) 与碰撞前的速度 \( v \) 对井壁来讲是对称的，因而抛物线的轨迹也是对称的，即碰撞后的抛物线 \( AB' \) 与假设不存在井壁时继续前进的抛物线 \( AB \) 是对称的，以后的碰撞相同。相邻两次碰撞的时间间隔为 \( \dfrac{2R}{v_0} \)，故从开始到第 \( n \) 次碰撞需时 \( n\dfrac{2R}{v_0} \)，这样便可以求得竖直下落的深度为</p>
+          <div class="formula">\[ H = \frac{1}{2}gt^2 = \frac{1}{2}g\left(\frac{2Rn}{v_0}\right)^2 = \frac{2n^2gR^2}{v_0^2} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          小球与井壁发生第 \( n \) 次碰撞处的深度为 \( \dfrac{2n^2gR^2}{v_0^2} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <!-- ================= 例 5 ================= -->
+      <section class="example" id="ex5">
+        <h3><span class="tag">例 5</span>匀强电场中带电小球的摆动</h3>
+        <p class="problem-statement">
+          如图 6-7 所示，一条长为 \( L \) 的细线，上端固定，下端拴一质量为 \( m \) 的带电小球。将它置于一匀强电场中，电场强度大小为 \( E \)，方向是水平的，已知当细线离开竖直位置的偏角为 \( \alpha \) 时，小球处于平衡。求：<br>
+          （1）小球带何种电荷，求出小球所带的电量。<br>
+          （2）如果细线的偏角由 \( \alpha \) 增大到 \( \varphi \)，然后将小球由静止开始释放，则 \( \varphi \) 应为多大，才能使细线到达竖直位置时小球的速度刚好为零。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-7.svg" alt="例5 电场中的带电小球">
+          <figcaption>图 6-7　匀强电场中的带电小球平衡</figcaption>
+        </figure>
+
+
+
+        <figure class="figure">
+          <img src="../assets/img/fig6-8.svg" alt="例5 振幅位置对称于平衡位置">
+          <figcaption>图 6-8　两振幅位置对称于平衡位置</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span><b>（1）</b>小球在重力 \( mg \)、拉力 \( T \) 和电场力 \( F \) 作用下平衡，且电场力方向与场强方向相同，故带正电。因为</p>
+          <div class="formula">\[ \frac{qE}{mg} = \tan\alpha \]</div>
+          <p>所以</p>
+          <div class="formula">\[ q = \frac{mg\tan\alpha}{E} \]</div>
+          <p><b>（2）</b>如图 6-8 所示，小球最初静止的位置 \( O \)，就是小球做振动时的平衡位置。小球通过平衡位置时，速度达到最大值，而在两振幅位置（\( A \) 和 \( A' \)）时，速度均为零。根据两振幅位置对称于平衡位置，即偏离平衡位置的角度相等，且均为 \( \alpha \)，故有</p>
+          <div class="formula">\[ \varphi = 2\alpha \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          小球带正电，电量为 \( \dfrac{mg\tan\alpha}{E} \)；\( \varphi = 2\alpha \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+    </article>
+
+    <nav class="page-nav">
+      <a href="index.html">
+        <span class="dir-label">上一页</span>
+        第六章目录
+      </a>
+      <a class="next" href="s6-2.html">
+        <span class="dir-label">下一节</span>
+        二、巧用弹簧的对称性解题
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

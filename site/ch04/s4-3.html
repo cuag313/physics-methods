@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三、用数列知识求变力的冲量 | 第四章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用数列知识求变力的冲量：力随时间均匀变化时冲量构成等差数列，木棒浮力冲量、弹簧振子变力冲量、钻头阻力冲量。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第四章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="toc-side" aria-label="本节小节目录">
+      <div class="toc-side-title">本节导航</div>
+      <ol>
+        <li><a href="#ex1">例 1　木棒按入水中浮力冲量</a></li>
+        <li><a href="#ex2">例 2　弹簧振子变力冲量</a></li>
+        <li><a href="#ex3">例 3　钻头阻力冲量</a></li>
+      </ol>
+    </nav>
+
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第四章 求解变力冲量问题的四种特殊方法</a><span class="sep">/</span>
+      三、用数列知识求变力的冲量
+    </nav>
+
+    <article>
+      <h1>三、用数列知识求变力的冲量</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>木棒匀速按入水中，浮力的冲量</h3>
+        <p class="problem-statement">
+          将一个粗细均匀的长木棒竖直地匀速按入水中，如果在第 \( 1\,\mathrm{s} \) 内浮力对木棒的冲量为 \( I_0 \)，则在第 \( n\,\mathrm{s} \) 内和 \( n\,\mathrm{s} \) 内浮力对木棒的冲量分别是多少？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>根据阿基米德定律，在木棒按入水中的过程，木棒所受的浮力为</p>
+          <div class="formula">\[ F = \rho_{\text{水}} g V_{\text{排}} = \rho_{\text{水}} g S x \]</div>
+          <p>又 \( x = vt \)</p>
+          <p>所以</p>
+          <div class="formula">\[ F = \rho_{\text{水}} g S v t \]</div>
+          <p>又因为 \( \rho_{\text{水}} \)、\( g \)、\( S \)、\( v \) 均为恒量，故有</p>
+          <div class="formula">\[ F = kt \]</div>
+          <p>其中 \( k = \rho_{\text{水}} g S v \) 是常量，故 \( F \) 与 \( t \) 成正比。</p>
+          <p>作 \( F\text{-}t \) 的图象如图 4-13 所示，其中 \( OA \) 线与时间轴及 \( F \) 轴的平行线所围成的面积表示浮力的冲量大小。</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig4-13.svg" alt="例1 F-t图象">
+            <figcaption>图 4-13　\( F\text{-}t \) 图象：各秒内冲量构成等差数列</figcaption>
+          </figure>
+
+          <p>浮力 \( F \) 在第 \( 1\,\mathrm{s} \) 内、第 \( 2\,\mathrm{s} \) 内……第 \( n\,\mathrm{s} \) 内的冲量的大小可以分别用三角形 \( OA_1 B_1 \) 的面积 \( S_1 \)、梯形 \( B_1 A_1 A_2 B_2 \) 的面积 \( S_2 \)……梯形 \( B_{n-1} A_{n-1} A_n B_n \) 的面积 \( S_n \) 来表示。</p>
+          <p>从图中不难看出：\( S_1 \)、\( S_2 \)……\( S_n \) 的大小是一个等差数列，其公差为</p>
+          <div class="formula">\[ d = \square B_1 A_1 A_2 C \text{的面积} = 2 \times \triangle B_1 A_1 C \text{的面积} = 2 \times \triangle OA_1 B_1 \text{的面积} = 2S_1 \]</div>
+          <p>而 \( \triangle OA_1 B_1 \) 的面积表示浮力在第 \( 1\,\mathrm{s} \) 内的冲量，故有</p>
+          <div class="formula">\[ S_1 = I_0, \quad d = 2I_0 \]</div>
+          <p>由等差数列的通项公式 \( a_n = a_1 + (n - 1)d \) 可知，浮力在第 \( n\,\mathrm{s} \) 内的冲量为</p>
+          <div class="formula">\[ I_n = I_0 + (n - 1) \cdot 2I_0 = (2n - 1)I_0 \]</div>
+          <p>再由等差数列的求和公式 \( S = \dfrac{1}{2}n(a_1 + a_n) \) 得，浮力在 \( n\,\mathrm{s} \) 内的冲量为</p>
+          <div class="formula">\[ I = \frac{1}{2}n[I_0 + (2n - 1)I_0] = n^2 I_0 \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          浮力在第 \( n\,\mathrm{s} \) 内的冲量为 \( (2n - 1)I_0 \)，浮力在 \( n\,\mathrm{s} \) 内的冲量为 \( n^2 I_0 \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <p>以上解法把求变冲量问题通过力—时间的图象化为一个等差数列求任意项和的问题，然后代入等差数列的有关公式，使问题迎刃而解。在求随时间均匀变化的变力（即符合 \( F = kt \)）的冲量问题时，就可考虑用这种方法。</p>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>弹簧振子匀速运动时变力 \( F \) 的冲量</h3>
+        <p class="problem-statement">
+          如图 4-14 所示，有一弹簧振子做简谐振动，当物体自左向右运动到平衡位置 \( O \) 时，加一水平向右的变力 \( F \) 作用于物体上，使物体向右做匀速直线运动。如果力 \( F \) 在第 \( 1\,\mathrm{s} \) 内的冲量为 \( 5\,\mathrm{N \cdot s} \)，那么在弹簧弹性限度内，变力 \( F \) 第 \( 5\,\mathrm{s} \) 内的冲量和 \( 5\,\mathrm{s} \) 内的冲量各是多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig4-14.svg" alt="例2 弹簧振子加变力">
+          <figcaption>图 4-14　弹簧振子在变力 \( F \) 作用下匀速运动</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>当物体自左向右运动到平衡位置时，具有一定的速度 \( v \)，此时加一水平向右的变力 \( F \) 使物体向右做匀速直线运动，故变力 \( F \) 将随弹簧的弹力的增大而增大。且 \( F \) 的大小时刻应与弹力 \( T \) 的大小相等。只要求出弹力的冲量就可知变力 \( F \) 的冲量。而弹簧的弹力在弹性限度内与弹簧的伸长量成正比，故有</p>
+          <div class="formula">\[ T = kx \]</div>
+          <p>又 \( x = vt \)</p>
+          <p>所以</p>
+          <div class="formula">\[ T = kvt = k't \]</div>
+          <p>式中 \( k' = kv \) 为常量，故 \( k' \) 为恒量，所以弹力 \( T \) 与时间 \( t \) 成正比。</p>
+          <p>又 \( F = T \)</p>
+          <p>所以</p>
+          <div class="formula">\[ F = k't \]</div>
+          <p>由例 1 推出的结论可知：变力 \( F \) 在第 \( 1\,\mathrm{s} \) 内的冲量、第 \( 2\,\mathrm{s} \) 内的冲量……第 \( n\,\mathrm{s} \) 内的冲量的大小组成一个等差数列，其公差为</p>
+          <div class="formula">\[ d = 2 \times \text{第 1s 内的冲量} = 2 \times 5\,\mathrm{N \cdot s} = 10\,\mathrm{N \cdot s} \]</div>
+          <p>由等差数列的通项公式 \( a_n = a_1 + (n - 1)d \) 可知，变力 \( F \) 在第 \( 5\,\mathrm{s} \) 内的冲量为</p>
+          <div class="formula">\[ I_5 = I_1 + (5 - 1)d = 5 + 4 \times 10 = 45\,\mathrm{N \cdot s} \]</div>
+          <p>再由等差数列求和公式 \( S_n = \dfrac{1}{2}n(a_1 + a_n) \)，可知变力 \( F \) 在 \( 5\,\mathrm{s} \) 内的冲量为</p>
+          <div class="formula">\[ I = \frac{1}{2} \times 5(5 + 45) = 125\,\mathrm{N \cdot s} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          在弹簧弹性限度内，变力 \( F \) 第 \( 5\,\mathrm{s} \) 内的冲量为 \( 45\,\mathrm{N \cdot s} \)，\( 5\,\mathrm{s} \) 内的冲量为 \( 125\,\mathrm{N \cdot s} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>电钻钻头阻力的冲量</h3>
+        <p class="problem-statement">
+          用电钻给建筑物钻洞时，钻头所受的阻力与深度成正比。若钻头匀速推进时第 \( 1\,\mathrm{s} \) 内的阻力的冲量为 \( 100\,\mathrm{N \cdot s} \)，求第 \( 10\,\mathrm{s} \) 内阻力的冲量和 \( 1\,\mathrm{min} \) 内阻力的冲量。
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>因为钻头所受的阻力 \( f \) 与深度 \( x \) 成正比，所以 \( f = kx \)，又因为钻头匀速推进，所以 \( x = vt \)，故有</p>
+          <div class="formula">\[ f = kx = kvt = k't \]</div>
+          <p>式中 \( k' = kv \) 为常量，故有阻力 \( f \) 与时间 \( t \) 成正比。因此阻力 \( f \) 第 \( 1\,\mathrm{s} \) 内的冲量、第 \( 2\,\mathrm{s} \) 内的冲量……第 \( n\,\mathrm{s} \) 内的冲量的大小组成等差数列。由等差数列知识可知，阻力 \( f \) 在第 \( 10\,\mathrm{s} \) 内的冲量大小为</p>
+          <div class="formula">\[ I_n = (2n - 1)I_1 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ I_{10} = (2 \times 10 - 1) \times 100 = 1900\,\mathrm{N \cdot s} \]</div>
+          <p>阻力 \( f \) 在 \( 1\,\mathrm{min} \) 内的冲量为</p>
+          <div class="formula">\[ I = n^2 I_1 = 60^2 \times 100 = 3.6 \times 10^5\,\mathrm{N \cdot s} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          第 \( 10\,\mathrm{s} \) 内阻力的冲量为 \( 1900\,\mathrm{N \cdot s} \)，阻力在 \( 1\,\mathrm{min} \) 内的冲量为 \( 3.6 \times 10^5\,\mathrm{N \cdot s} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s4-2.html">
+        <span class="dir-label">上一节</span>
+        二、用动量定理求解变力的冲量
+      </a>
+      <a class="next" href="s4-4.html">
+        <span class="dir-label">下一节</span>
+        四、用图象法求变力的冲量
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

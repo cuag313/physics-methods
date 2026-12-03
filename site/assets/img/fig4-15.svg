@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 315" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图4-15 相似三角形 -->
+  <line x1="180" y1="250" x2="180.0" y2="64.8" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="180,60 175.2,53.6 184.8,53.6" fill="#1f2937"/>
+  <line x1="180" y1="250" x2="535.2" y2="250.0" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="540,250 546.4,245.2 546.4,254.8" fill="#1f2937"/>
+  <text x="168" y="55" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">F</text>
+  <text x="545" y="255" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">t</text>
+  <text x="165" y="265" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <line x1="180" y1="250" x2="500" y2="80" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="350" cy="160" r="4" fill="#1f2937"/>
+  <text x="328" y="152" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">A</text>
+  <circle cx="480" cy="95" r="4" fill="#1f2937"/>
+  <text x="458" y="87" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">B</text>
+  <line x1="350" y1="160" x2="350" y2="250" stroke="#9ca3af" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <circle cx="350" cy="250" r="3" fill="#1f2937"/>
+  <text x="350" y="266" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">C</text>
+  <text x="350" y="282" font-size="13" fill="#1f2937" text-anchor="middle" font-style="italic">5</text>
+  <line x1="480" y1="95" x2="480" y2="250" stroke="#9ca3af" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <circle cx="480" cy="250" r="3" fill="#1f2937"/>
+  <text x="480" y="266" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">D</text>
+  <text x="480" y="282" font-size="13" fill="#1f2937" text-anchor="middle" font-style="italic">5+t₀</text>
+  <text x="330" y="295" font-size="14" fill="#6b7280" text-anchor="middle">图 4-15</text>
+</svg>

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一、用二次方程的判别式求解物理极值 | 第五章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用二次方程的判别式求解物理极值：选择适当物理量作未知量，构造一元二次方程，利用判别式求极值。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第五章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第五章 求解物理极值问题的十二种方法</a><span class="sep">/</span>
+      一、用二次方程的判别式求解物理极值
+    </nav>
+
+    <article>
+      <h1>一、用二次方程的判别式求解物理极值</h1>
+
+      <p>应用此方法的关键是要选择适当的物理量作为未知量，通过巧妙的变换使该物理量出现二次项，成为一个一元二次方程，再利用判别式 \(\Delta = b^2 - 4ac \geqslant 0\) 求解。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>水流射过墙顶的最小出口速度</h3>
+        <p class="problem-statement">
+          有一堵竖直的墙高为 \( 4\,\mathrm{m} \)，在离墙脚 \( 3\,\mathrm{m} \) 远处的水平地面上有一喷水口。若要水流射过墙顶，不计空气阻力时，水流的出口速度最小应为多大（该题选于 1988 年全国理科试验班招生考试物理试题）？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-1.svg" alt="例1 水流射过墙顶">
+          <figcaption>图 5-1　喷水口射出的水流越过墙顶</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>建立坐标如图 5-1 所示，以喷水口为原点，设水流初速度为 \( v_0 \)，倾角为 \( \theta \)，水由喷水口射到墙顶的时间为 \( t \)，则它的运动方程为</p>
+          <div class="formula-row">
+            <div class="f-body">\[ s = v_0 \cos\theta \cdot t \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ h = v_0 \sin\theta \cdot t - \frac{1}{2} g t^2 \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>由 ①、② 得</p>
+          <div class="formula">\[ h = s\tan\theta - \frac{g s^2}{2 v_0^2 \cos^2\theta} \]</div>
+          <p>整理得</p>
+          <div class="formula-row">
+            <div class="f-body">\[ g s^2 \tan^2\theta - 2 v_0^2 s \tan\theta + (g s^2 + 2 v_0^2 h) = 0 \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>③ 式是关于 \( \tan\theta \) 的二次方程，其判别式为</p>
+          <div class="formula">\[ \Delta = (-2 v_0^2 s)^2 - 4 g s^2 (g s^2 + 2 v_0^2 h) \geqslant 0 \]</div>
+          <p>求得</p>
+          <div class="formula">\[ v_0^2 \geqslant g\left(h + \sqrt{h^2 + s^2}\right) \]</div>
+          <p>故</p>
+          <div class="formula">\[ v_{0\min} = \sqrt{g\left(h + \sqrt{h^2 + s^2}\right)} = \sqrt{10 \times 4 + 10\sqrt{16 + 9}} = 9.5\,\mathrm{m/s} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>水流的出口速度最小应为 \( 9.5\,\mathrm{m/s} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>电子与原子正碰的最小初动能</h3>
+        <p class="problem-statement">
+          一个质量为 \( m \) 的电子和一个质量为 \( M \)、最初静止的原子进行正碰，碰撞结果是一定量的能量 \( E \) 被贮存到这原子内部。问：电子必须具有的最小初动能是多少？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>设电子碰撞前后的速度为 \( v_0 \)、\( v \)，而原子碰撞后的速度为 \( V \)，根据动量守恒定律和能量守恒定律有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ m v_0 = m v + M V \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ \frac{1}{2} m v_0^2 = \frac{1}{2} m v^2 + \frac{1}{2} M V^2 + E \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>由 ① 式得</p>
+          <div class="formula-row">
+            <div class="f-body">\[ V = \frac{m}{M}(v_0 - v) \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>将 ③ 式代入 ② 式得</p>
+          <div class="formula">\[ \frac{1}{2} m v_0^2 = \frac{1}{2} m v^2 + \frac{1}{2} M \cdot \frac{m^2}{M^2}(v_0 - v)^2 + E \]</div>
+          <p>整理后得到关于 \( v \) 的二次方程</p>
+          <div class="formula">\[ (M + m) v^2 - 2 m v_0 v + (2 E M + (m - M) v_0^2) = 0 \]</div>
+          <p>欲使 \( v \) 有解，则该二次方程的判别式 \( \Delta = b^2 - 4ac \geqslant 0 \)，即</p>
+          <div class="formula">\[ (2 m v_0)^2 - 4(M + m)[2 E M + (m - M) v_0^2] \geqslant 0 \]</div>
+          <p>由此可得</p>
+          <div class="formula">\[ \frac{1}{2} m v_0^2 \geqslant \frac{M + m}{M} E \]</div>
+          <p>所以电子必须具有的最小初动能是 \( \dfrac{M + m}{M} E \)。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>电子必须具有的最小初动能是 \( \dfrac{M + m}{M}\, E \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>杠杆平衡的最小力</h3>
+        <p class="problem-statement">
+          如图 5-2 所示，重量为 \( G \) 的物体，挂在杠杆上离支点距离为 \( a \) 的 \( A \) 处，已知杠杆单位长的重量为 \( \lambda \)。求为保持杠杆平衡，杠杆取多长时，才能使另一端点所加力 \( F \) 最小？最小力为多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-2.svg" alt="例3 杠杆平衡">
+          <figcaption>图 5-2　杠杆平衡示意图</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>杠杆受力分析如图 5-2 所示，设杠杆长为 \( x \)，根据有固定转动轴物体的平衡条件得</p>
+          <div class="formula">\[ F x - \lambda x \cdot \frac{x}{2} - G a = 0 \]</div>
+          <p>整理得</p>
+          <div class="formula">\[ \lambda x^2 - 2 F x + 2 G a = 0 \]</div>
+          <p>上式是关于 \( x \) 的一元二次方程，为使 \( x \) 有实数解，必须有</p>
+          <div class="formula">\[ \Delta = 4 F^2 - 8 \lambda G a \geqslant 0 \]</div>
+          <p>解得</p>
+          <div class="formula">\[ F \geqslant \sqrt{2 \lambda G a} \]</div>
+          <p>故力 \( F \) 的最小值为</p>
+          <div class="formula">\[ F_{\min} = \sqrt{2 \lambda G a} \]</div>
+          <p>当 \( F = \sqrt{2 \lambda G a} \) 时，有</p>
+          <div class="formula">\[ x = \frac{2 F}{2 \lambda} = \frac{F}{\lambda} = \frac{\sqrt{2 \lambda G a}}{\lambda} = \sqrt{\frac{2 G a}{\lambda}} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>当杠杆长为 \( \sqrt{\dfrac{2 G a}{\lambda}} \) 时，杠杆另一端所加的力 \( F \) 最小，且为 \( \sqrt{2 \lambda G a} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>移动木块的最小力</h3>
+        <p class="problem-statement">
+          如图 5-3 所示，质量为 \( m \) 的木块放在地面上，它与地面间的静摩擦因数为 \( \mu \)。一人想用最小的力使木块移动，则此力应为多大？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-3.svg" alt="例4 木块受力">
+          <figcaption>图 5-3　木块放在地面上</figcaption>
+        </figure>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-4.svg" alt="例4 受力分析">
+          <figcaption>图 5-4　木块受力分析</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>木块受力分析如图 5-4 所示，依题意有，使木块移动的条件为</p>
+          <div class="formula-row">
+            <div class="f-body">\[ F \cos\theta = f \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ f = \mu N \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ N = mg - F \sin\theta \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>由 ①、②、③ 式得</p>
+          <div class="formula">\[ F \cos\theta = \mu (mg - F \sin\theta) \]</div>
+          <p>即</p>
+          <div class="formula-row">
+            <div class="f-body">\[ \mu F \sin\theta + F \cos\theta = \mu m g \]</div>
+            <div class="f-tag">④</div>
+          </div>
+          <p>将 ④ 式两边平方可得</p>
+          <div class="formula">\[ \mu^2 F^2 \sin^2\theta + 2 \mu F^2 \sin\theta \cos\theta + F^2 \cos^2\theta = \mu^2 m^2 g^2 \]</div>
+          <p>整理得</p>
+          <div class="formula">\[ (1 + \mu^2) \cos^2\theta - 2 \mu \sin\theta \cos\theta + \mu^2 \sin^2\theta = \frac{\mu^2 m^2 g^2}{F^2} \]</div>
+          <p>④ 式是关于 \( \cos\theta \) 的一元二次方程，为使 \( \cos\theta \) 有实数解，必须有 \( \Delta \geqslant 0 \)，解得</p>
+          <div class="formula">\[ F \geqslant \frac{\mu m g}{\sqrt{1 + \mu^2}} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>作用在木块上的最小力应为 \( \dfrac{\mu m g}{\sqrt{1 + \mu^2}} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <!-- ================= 例 5 ================= -->
+      <section class="example" id="ex5">
+        <h3><span class="tag">例 5</span>带电小球在圆锥面上做圆周运动的最小半径</h3>
+        <p class="problem-statement">
+          如图 5-5 所示，顶角为 \( 2\theta \) 的光滑圆锥置于磁感应强度为 \( B \)、方向竖直向下的匀强磁场中。现有一质量为 \( m \)、带电 \( +q \) 的小球沿圆锥面在水平面内做匀速圆周运动，求小球做圆周运动的最小轨道半径。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-5.svg" alt="例5 圆锥面上的带电小球">
+          <figcaption>图 5-5　带电小球沿圆锥面做圆周运动</figcaption>
+        </figure>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-6.svg" alt="例5 受力分析">
+          <figcaption>图 5-6　小球受力分析</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>小球在运动时受重力 \( mg \)，圆锥面对它的弹力 \( N \) 及洛伦兹力 \( f \) 的作用，如图 5-6 所示。设小球做匀速圆周运动的轨道半径为 \( R \)，速率为 \( v \)，以小球所处的位置为坐标原点，建立坐标系。</p>
+          <p>由 \( F = ma \) 知，在水平方向有：</p>
+          <div class="formula-row">
+            <div class="f-body">\[ N \sin\theta - q v B = m \frac{v^2}{R} \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>在竖直方向有：</p>
+          <div class="formula-row">
+            <div class="f-body">\[ N \cos\theta - mg = 0 \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <div class="formula-row">
+            <div class="f-body">\[ f = q v B \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>将 ②、③ 代入 ① 式整理得</p>
+          <div class="formula">\[ m v^2 - q B R v + m g R \cot\theta = 0 \]</div>
+          <p>上式是关于 \( v \) 的一元二次方程，为使 \( v \) 有实数解，必须有</p>
+          <div class="formula">\[ \Delta = (q B R)^2 - 4 m \cdot m g R \cot\theta \geqslant 0 \]</div>
+          <p>解得</p>
+          <div class="formula">\[ R \geqslant \frac{4 m^2 g \cot\theta}{q^2 B^2} \]</div>
+          <p>则</p>
+          <div class="formula">\[ R_{\min} = \frac{4 m^2 g \cot\theta}{q^2 B^2} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>小球做圆周运动的最小轨道半径为 \( \dfrac{4 m^2 g \cot\theta}{q^2 B^2} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <!-- ================= 例 6 ================= -->
+      <section class="example" id="ex6">
+        <h3><span class="tag">例 6</span>金属棒在磁场中运动的最大速度</h3>
+        <p class="problem-statement">
+          如图 5-7 所示，位于水平面内的两条平行金属导轨，置于匀强磁场中，间距为 \( L \)，电源电动势为 \( \varepsilon \)，内阻不计，电路中导轨电阻也不计。一金属棒 \( AB \)（不计内阻）垂直置于导轨上，它们之间的摩擦力为 \( f \)（定值），电阻为 \( R \)，求金属棒 \( AB \) 运动过程中的最大速度及匀强磁场的磁感应强度。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig5-7.svg" alt="例6 金属棒在导轨上">
+          <figcaption>图 5-7　金属棒 AB 在磁场中运动</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>要使金属棒有最大速度，则棒 \( AB \) 所受的摩擦力和磁场力应相等，即</p>
+          <div class="formula">\[ F_{\text{安}} = f \]</div>
+          <p>设此时电路中的电流强度为 \( I \)，则棒 \( AB \) 所受的磁场力应为</p>
+          <div class="formula-row">
+            <div class="f-body">\[ F = B I L \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>金属棒 \( AB \) 在运动中产生的感应电动势为</p>
+          <div class="formula-row">
+            <div class="f-body">\[ \varepsilon' = B L v \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>由闭合电路的欧姆定律可知</p>
+          <div class="formula">\[ I = \frac{\varepsilon - B L v}{R} \]</div>
+          <p>联立 ①、② 得</p>
+          <div class="formula">\[ f = B \cdot \frac{\varepsilon - B L v}{R} \cdot L \]</div>
+          <p>整理得</p>
+          <div class="formula">\[ B^2 L^2 v - B L \varepsilon + f R = 0 \]</div>
+          <p>上式是关于 \( B \) 的一元二次方程，为使 \( B \) 有实数解，必须有</p>
+          <div class="formula">\[ \Delta = L^2 \varepsilon^2 - 4 L^2 v f R \geqslant 0 \]</div>
+          <p>解得</p>
+          <div class="formula">\[ v \leqslant \frac{\varepsilon^2}{4 f R} \]</div>
+          <p>则</p>
+          <div class="formula">\[ v_{\max} = \frac{\varepsilon^2}{4 f R} \]</div>
+          <p>当 \( \Delta = 0 \) 时，有</p>
+          <div class="formula">\[ B = \frac{2 L \varepsilon}{2 L^2 v_{\max}} = \frac{\varepsilon}{L v_{\max}} = \frac{4 f R}{L \varepsilon} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>金属棒 \( AB \) 在运动过程中的最大速度为 \( \dfrac{\varepsilon^2}{4 f R} \)，匀强磁场的磁感应强度为 \( \dfrac{4 f R}{L \varepsilon} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="index.html">
+        <span class="dir-label">上一页</span>
+        第五章目录
+      </a>
+      <a class="next" href="s5-2.html">
+        <span class="dir-label">下一节</span>
+        二、用二次函数的配方法求解物理极值
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

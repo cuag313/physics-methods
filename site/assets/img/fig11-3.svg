@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <polyline points="127.02885682970026,198.2512886940357 204.97114317029974,153.25128869403574 232.97114317029974,201.7487113059643 155.02885682970026,246.74871130596426 127.02885682970026,198.2512886940357" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="158" y="205" font-size="16" fill="#1f2937" text-anchor="start" font-style="italic">A</text>
+  <line x1="70" y1="262" x2="300" y2="130" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <line x1="127.02885682970026" y1="198.2512886940357" x2="96.8" y2="180.8" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="89.0,176.3 94.9,184.0 98.7,177.5" fill="#dc2626"/>
+  <text x="69.02885682970026" y="170.2512886940357" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">N</text>
+  <line x1="204.97114317029974" y1="153.25128869403574" x2="249.2" y2="127.7" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="257.0,123.3 247.3,124.5 251.1,131.0" fill="#dc2626"/>
+  <text x="244.97114317029974" y="111.25128869403574" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">T_A</text>
+  <line x1="180" y1="200" x2="180.0" y2="263.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="180.0,272.0 183.8,263.0 176.2,263.0" fill="#dc2626"/>
+  <text x="188" y="282" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">Mg</text>
+  <line x1="190" y1="145" x2="145.8" y2="170.5" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="138.0,175.0 147.7,173.8 143.9,167.2" fill="#2563eb"/>
+  <text x="114" y="170" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">a_A</text>
+  <rect x="440" y="150" width="70" height="70" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="462" y="192" font-size="16" fill="#1f2937" text-anchor="start" font-style="italic">B</text>
+  <line x1="475" y1="150" x2="475.0" y2="87.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="475.0,78.0 471.2,87.0 478.8,87.0" fill="#dc2626"/>
+  <text x="484" y="96" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">T_B</text>
+  <line x1="475" y1="220" x2="475.0" y2="283.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="475.0,292.0 478.8,283.0 471.2,283.0" fill="#dc2626"/>
+  <text x="484" y="302" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">mg</text>
+  <line x1="560" y1="220" x2="560.0" y2="159.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="560.0,150.0 556.2,159.0 563.8,159.0" fill="#2563eb"/>
+  <text x="568" y="186" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">a_B</text>
+  <text x="320" y="372" font-size="14" fill="#6b7280" text-anchor="middle">图 11-3</text>
+</svg>

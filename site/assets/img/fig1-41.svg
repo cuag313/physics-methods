@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- ceiling -->
+  <line x1="280" y1="40" x2="420" y2="40" stroke="#4b5563" stroke-width="2.2"/>
+  <line x1="292" y1="40" x2="282" y2="28" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="322" y1="40" x2="312" y2="28" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="352" y1="40" x2="342" y2="28" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="382" y1="40" x2="372" y2="28" stroke="#9ca3af" stroke-width="1.1"/>
+  <!-- ground -->
+  <line x1="150" y1="270" x2="530" y2="270" stroke="#4b5563" stroke-width="2.2"/>
+  <line x1="170" y1="270" x2="160" y2="284" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="210" y1="270" x2="200" y2="284" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="250" y1="270" x2="240" y2="284" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="290" y1="270" x2="280" y2="284" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="330" y1="270" x2="320" y2="284" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="370" y1="270" x2="360" y2="284" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="410" y1="270" x2="400" y2="284" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="450" y1="270" x2="440" y2="284" stroke="#9ca3af" stroke-width="1.1"/>
+  <line x1="490" y1="270" x2="480" y2="284" stroke="#9ca3af" stroke-width="1.1"/>
+  <!-- tilted hemisphere: flat face from P1(392,168) to P2(288,228), arc bulging down-right -->
+  <path d="M 392 168 A 60 60 0 0 1 288 228" fill="none" stroke="#4b5563" stroke-width="2.2"/>
+  <line x1="392" y1="168" x2="288" y2="228" stroke="#4b5563" stroke-width="2.2"/>
+  <!-- string (vertical) from ceiling to P1 -->
+  <line x1="392" y1="40" x2="392" y2="168" stroke="#4b5563" stroke-width="1.8"/>
+  <!-- vertical dashed plumb line through ground contact -->
+  <line x1="370" y1="55" x2="370" y2="285" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <!-- G at center of mass -->
+  <circle cx="351" cy="218" r="2.5" fill="#1f2937"/>
+  <text x="338" y="234" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">G</text>
+  <!-- L1 dimension: horizontal double arrow between string and plumb line -->
+  <line x1="370" y1="80" x2="392" y2="80" stroke="#1f2937" stroke-width="1.2"/>
+  <polygon points="370,80 378,76 378,84" fill="#1f2937"/>
+  <polygon points="392,80 384,76 384,84" fill="#1f2937"/>
+  <text x="381" y="72" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">L₁</text>
+  <!-- L2 dimension: horizontal double arrow between plumb line and G -->
+  <line x1="351" y1="252" x2="370" y2="252" stroke="#1f2937" stroke-width="1.2"/>
+  <polygon points="351,252 359,248 359,256" fill="#1f2937"/>
+  <polygon points="370,252 362,248 362,256" fill="#1f2937"/>
+  <text x="360" y="268" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">L₂</text>
+  <text x="340" y="315" font-size="14" fill="#6b7280" text-anchor="middle">图 1-41</text>
+</svg>

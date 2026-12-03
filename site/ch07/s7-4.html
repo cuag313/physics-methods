@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>四、运用极限思维法检验解题结果 | 第七章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="运用极限思维法检验解题结果：对定量计算进行定性分析，检验方向与结论是否有误。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第七章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第七章 极限思维法及其在解题中的应用</a><span class="sep">/</span>
+      四、运用极限思维法检验解题结果
+    </nav>
+
+    <article>
+      <h1>四、运用极限思维法检验解题结果</h1>
+
+      <p>运用极限思维法对一些定量计算问题进行定性分析，检验其解题方向是否正确，分析过程及结论是否有误，能起到事半功倍的效果。</p>
+
+      <p>同学们在解题中，特别是在考试过程中对结果的检验，由于受思维定势的作用和先入为主的思路影响，往往出现这样的情况：不仅检查不出自己在解题中出现的错误，而且还常常把正确的结果也改错了。如果用极限思维法来进行结果检验，那就不仅不会轻易改错，而且还能迅速发现解题中的错误，提高检验速度。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>弹簧弹出小球在小车上落点</h3>
+        <p class="problem-statement">
+          如图 7-9 所示，在水平光滑的桌面上，放一质量为 \( M \) 的小车，在小车的平台上（小车的一部分）有一质量是可忽略的弹簧，一端固定在平台上，另一端用质量为 \( m \) 的小球将弹簧压缩一定的距离后用细线捆住，用手将小车固定在桌面上，然后烧断细线，小球被弹出，落在小车上的 \( A \) 点，且 \( OA = s \)。如果小车不固定而烧断细线，球将落在车上何处（设小车足够长，球不落在车外）？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig7-9.svg" alt="例1 弹簧小车">
+          <figcaption>图 7-9　小车平台上弹簧压缩后烧断细线，小球弹出</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>当小车固定不动时，设平台高为 \( h \)，小球弹出时的速度大小为 \( v \)，则由平抛运动规律可知</p>
+          <div class="formula-row">
+            <div class="f-body">\[ v^2 = \frac{g\,s^2}{2h} \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>当小车不固定时，设小球弹出时相对地面的速度大小为 \( v' \)，车速的大小 \( V \)，由动量守恒可知：</p>
+          <div class="formula-row">
+            <div class="f-body">\[ m\,v' - M\,V = 0 \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>因为两次的总动能是相同的，所以有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ \frac{1}{2}\,m\,v'^2 + \frac{1}{2}\,M\,V^2 = \frac{1}{2}\,m\,v^2 \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>设小球相对于车的速度为 \( v'' \)，则</p>
+          <div class="formula-row">
+            <div class="f-body">\[ v'' = v' + V \]</div>
+            <div class="f-tag">④</div>
+          </div>
+          <p>设小球落在车上 \( A' \) 处，\( OA' = s' \)，则由平抛运动的规律可知</p>
+          <div class="formula-row">
+            <div class="f-body">\[ s' = v''\,\sqrt{\frac{2h}{g}} \]</div>
+            <div class="f-tag">⑤</div>
+          </div>
+          <p>由 ①、②、③、④、⑤ 联立求解得</p>
+          <div class="formula">\[ s' = s\,\sqrt{\frac{M + m}{M}} \]</div>
+        </div>
+
+        <div class="summary">
+          <span class="label">检验</span>
+          这个结果对不对呢？可运用极限思维法从理想极限的情况下推理核对一下。当 \( m \ll M \) 时，有 \( s' \approx s \)。显而易见，这正是小车固定不动时小球做平抛运动的结果。证明本题的解答完全正确。
+        </div>
+<div class="answer">
+          <span class="label">答</span>
+          小球将落在车上 \( A' \) 处，\( OA' = s\,\sqrt{\dfrac{M + m}{M}} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+
+        
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>升降机中物体对底板的压力</h3>
+        <p class="problem-statement">
+          升降机中有一物体，当升降机以 \( a = 5g \) 的加速度匀减速上升时，物体对底板的压力是多少？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>以物体为研究对象，物体受到向下的重力 \( mg \)，底板对物体向上的支持力 \( N \)，物体的运动状态是向上做匀减速运动，加速度方向向下，根据牛顿第二定律，有</p>
+          <div class="formula">\[ mg - N = ma \]</div>
+          <p>所以</p>
+          <div class="formula">\[ N = mg - ma = mg - 5mg = -4mg \]</div>
+        </div>
+
+        <div class="summary">
+          <span class="label">检验</span>
+          <p>众所周知，当升降机的加速度竖直向下时，升降机中的物体处于失重状态。</p>
+          <p>现用极限思维法来检验：假定上升时升降机向下的加速度达某一临界值 \( a = g \)，此时机中物体完全失重，物体对底板的压力恰好为零。</p>
+          <p>而现在已知升降机的加速度 \( a = 5g \)（方向竖直向下）。显然 \( a > g \)，由此可知，物体已脱离底板，物体对底板的压力当然为零，因此，上述解法是错误的。</p>
+        </div>
+<div class="answer">
+          <span class="label">答</span>
+          物体对底板的压力为物重的 \( 4 \) 倍。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+
+        
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>平行板电容器中带电粒子的侧位移</h3>
+        <p class="problem-statement">
+          一平行板电容器，板间距离为 \( d = 0.1\,\mathrm{mm} \)，板长为 \( L = 100\,\mathrm{mm} \)，一束带电粒子经电压为 \( U_1 = 10\,000\,\mathrm{V} \) 的电场加速后，飞入平行板中央（两板水平放置）。若板间电压为 \( U_2 = 4 \times 10^{-2}\,\mathrm{V} \)，则带电粒子的侧位移是多少？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>设重力对带电粒子的影响不计，根据题意，带电粒子在进入平行板电容器之前的速度大小为</p>
+          <div class="formula-row">
+            <div class="f-body">\[ v = \sqrt{\frac{2qU_1}{m}} \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>式中 \( q \) 为带电粒子的电量，\( m \) 为质量。</p>
+          <p>沿平行板间中心线射入电场后，带电粒子受到与初速度方向垂直的电场力作用，而做类似于平抛运动的运动，故带电粒子的侧位移可表示为</p>
+          <div class="formula-row">
+            <div class="f-body">\[ y = \frac{1}{2}\,a\,t^2 \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>式中加速度 \( a \) 为</p>
+          <div class="formula-row">
+            <div class="f-body">\[ a = \frac{F}{m} = \frac{q\,U_2}{m\,d} \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>经过平行板电容器的时间 \( t \) 为</p>
+          <div class="formula-row">
+            <div class="f-body">\[ t = \frac{L}{v} \]</div>
+            <div class="f-tag">④</div>
+          </div>
+          <p>式中 \( d \) 为板间距离，\( L \) 为板长。联立 ①、②、③、④ 式并代入数据解得</p>
+          <div class="formula">\[ y = \frac{L^2\,U_2}{4\,d\,U_1} = \frac{(0.1)^2 \times 4 \times 10^{-2}}{4 \times 10^{-4} \times 10^4} = 10^{-4}\,\mathrm{m} \]</div>
+        </div>
+
+        <div class="summary">
+          <span class="label">检验</span>
+          <p>这一道题的求解过程与结论似乎无可指责，但只要用极限思维法稍加分析，就可立即发现出错误来。事实上本题的极点是：偏转电压</p>
+          <div class="formula">\[ U_{20} = \frac{2\,d^2\,U_1}{L^2} = 2 \times 10^{-2}\,\mathrm{V} \]</div>
+          <p>侧移</p>
+          <div class="formula">\[ y = \frac{d}{2} = 0.05\,\mathrm{mm} = 0.5 \times 10^{-4}\,\mathrm{m} \]</div>
+          <p>所以，若 \( U_2 \geqslant U_{20} \)，则不论 \( U_1 \) 为何值，其侧移都不可能大于 \( 0.5 \times 10^{-4}\,\mathrm{m} \)。</p>
+        </div>
+<div class="answer">
+          <span class="label">答</span>
+          带电粒子的侧位移为 \( y = 10^{-4}\,\mathrm{m} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+
+        
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>输电线上发热损失的功率</h3>
+        <p class="problem-statement">
+          输电线的电阻共计 \( 1.0\,\Omega \)，输送电的功率为 \( 100\,\mathrm{kW} \)，用 \( 400\,\mathrm{V} \) 的电压输送与用 \( 1 \times 10^4\,\mathrm{V} \) 的高压输送，输电线上发热损失的功率各是多少？
+        </p>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>根据电功率 \( P = \dfrac{U^2}{R} \) 可知，低压送电时，输电线上发热损失的功率为</p>
+          <div class="formula">\[ P_1 = \frac{U_1^2}{R} = \frac{400^2}{1} = 1.6 \times 10^5\,\mathrm{W} \]</div>
+          <p>高压送电，输电线上发热损失的功率为</p>
+          <div class="formula">\[ P_2 = \frac{U_2^2}{R} = \frac{(1 \times 10^4)^2}{1} = 1 \times 10^8\,\mathrm{W} \]</div>
+        </div>
+
+        <div class="summary">
+          <span class="label">检验</span>
+          <p>用极限思维法来检验，很快就可以发现上述解法是错误的。假定输送电压高达无穷大，则当输送功率一定时，其输送电流趋于零。而假定输送电压为零时，则当输出功率一定时，其输送电流趋于无穷大。根据电流的热效应可知，高压送电时输电线上发热损失的功率要小。</p>
+        </div>
+<div class="answer">
+          <span class="label">答</span>
+          低压送电发热损失功率为 \( 1.6 \times 10^5\,\mathrm{W} \)，高压送电发热损失功率为 \( 1 \times 10^8\,\mathrm{W} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+
+        
+        
+      </section>
+
+      <div class="summary" id="summary">
+        <span class="label">归纳</span>
+        <p>极限思维法是一种科学思维方法，不但有助于激发学习情趣，培养思维的灵活性、广阔性和独创性，而且从长远的观点看，更有助于同学们记忆能力、推理能力和创造性思维能力的培养提高。</p>
+        <p>值得指出的是，极限思维法仅是一种科学思维方法，是在所研究的问题发生连续性变化时，存在理想性极限值或临界值情况下的一种分析推理的方法。同学们在处理实际问题时，绝不能不顾条件地套用，否则有可能把本来充满生气和活力的创造性思维变成死的教条。</p>
+      </div>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s7-3.html">
+        <span class="dir-label">上一节</span>
+        三、运用极限思维法寻求解题突破口
+      </a>
+      <a class="next" href="exercise7.html">
+        <span class="dir-label">下一节</span>
+        练习题（七）
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

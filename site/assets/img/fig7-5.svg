@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图7-5 极限值90°：AB自由落体+BC匀速 -->
+  <line x1="40" y1="280" x2="600" y2="280" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="200" y1="60" x2="200" y2="280" stroke="#1f2937" stroke-width="3"/>
+  <circle cx="200" cy="60" r="5" fill="#1f2937"/>
+  <text x="185" y="55" font-size="15" fill="#1f2937" text-anchor="end" font-style="italic">A</text>
+  <circle cx="200" cy="280" r="5" fill="#1f2937"/>
+  <text x="200" y="300" font-size="15" fill="#1f2937" font-style="italic">B</text>
+  <circle cx="480" cy="280" r="5" fill="#1f2937"/>
+  <text x="480" y="300" font-size="15" fill="#1f2937" font-style="italic">C</text>
+  <line x1="200" y1="280" x2="480" y2="280" stroke="#1f2937" stroke-width="3"/>
+  <line x1="140" y1="60" x2="140" y2="280" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="132" y1="60" x2="148" y2="60" stroke="#9ca3af" stroke-width="1.2"/>
+  <line x1="132" y1="280" x2="148" y2="280" stroke="#9ca3af" stroke-width="1.2"/>
+  <text x="125" y="175" font-size="14" fill="#1f2937" text-anchor="end">h</text>
+  <line x1="200" y1="310" x2="480" y2="310" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="200" y1="302" x2="200" y2="318" stroke="#9ca3af" stroke-width="1.2"/>
+  <line x1="480" y1="302" x2="480" y2="318" stroke="#9ca3af" stroke-width="1.2"/>
+  <text x="340" y="328" font-size="14" fill="#1f2937">L−h</text>
+  <line x1="220" y1="280" x2="300.0" y2="280.0" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="310.0,280.0 300.0,275.5 300.0,284.5" fill="#dc2626"/>
+  <text x="315" y="275" font-size="13" fill="#dc2626" text-anchor="start">v=√(2gh)</text>
+  <circle cx="200" cy="60" r="6" fill="#1f2937" stroke="#1f2937" stroke-width="1.5"/>
+</svg>

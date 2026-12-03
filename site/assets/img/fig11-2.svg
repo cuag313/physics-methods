@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <polyline points="60,300 430,300 430,130" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <line x1="40" y1="300" x2="470" y2="300" stroke="#6b7280" stroke-width="2"/>
+  <line x1="40.0" y1="300.0" x2="40.0" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="65.3" y1="300.0" x2="65.3" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="90.6" y1="300.0" x2="90.6" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="115.9" y1="300.0" x2="115.9" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="141.2" y1="300.0" x2="141.2" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="166.5" y1="300.0" x2="166.5" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="191.8" y1="300.0" x2="191.8" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="217.1" y1="300.0" x2="217.1" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="242.4" y1="300.0" x2="242.4" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="267.6" y1="300.0" x2="267.6" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="292.9" y1="300.0" x2="292.9" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="318.2" y1="300.0" x2="318.2" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="343.5" y1="300.0" x2="343.5" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="368.8" y1="300.0" x2="368.8" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="394.1" y1="300.0" x2="394.1" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="419.4" y1="300.0" x2="419.4" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="444.7" y1="300.0" x2="444.7" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="470.0" y1="300.0" x2="470.0" y2="308.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="430.0" y1="130.0" x2="424.0" y2="130.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="430.0" y1="154.3" x2="424.0" y2="154.3" stroke="#6b7280" stroke-width="1"/>
+  <line x1="430.0" y1="178.6" x2="424.0" y2="178.6" stroke="#6b7280" stroke-width="1"/>
+  <line x1="430.0" y1="202.9" x2="424.0" y2="202.9" stroke="#6b7280" stroke-width="1"/>
+  <line x1="430.0" y1="227.1" x2="424.0" y2="227.1" stroke="#6b7280" stroke-width="1"/>
+  <line x1="430.0" y1="251.4" x2="424.0" y2="251.4" stroke="#6b7280" stroke-width="1"/>
+  <line x1="430.0" y1="275.7" x2="424.0" y2="275.7" stroke="#6b7280" stroke-width="1"/>
+  <line x1="430.0" y1="300.0" x2="424.0" y2="300.0" stroke="#6b7280" stroke-width="1"/>
+  <polyline points="210,244 262,210 284,224 232,258" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="218" y="228" font-size="16" fill="#1f2937" text-anchor="start" font-style="italic">A</text>
+  <circle cx="430" cy="130" r="12" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="430" y1="130" x2="430" y2="118" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="273" y1="217" x2="430" y2="130" stroke="#4b5563" stroke-width="1.6"/>
+  <line x1="430" y1="130" x2="430" y2="195" stroke="#4b5563" stroke-width="1.6"/>
+  <rect x="408" y="195" width="44" height="44" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="418" y="224" font-size="16" fill="#1f2937" text-anchor="start" font-style="italic">B</text>
+  <path d="M 99.0 275.6 A 46 46 0 0 0 106.0 300.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="108" y="292" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">α</text>
+  <text x="270" y="372" font-size="14" fill="#6b7280" text-anchor="middle">图 11-2</text>
+</svg>

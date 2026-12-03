@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-21 牵引力图象 -->
+  <line x1="120" y1="330" x2="634.5" y2="330.0" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="640.0,330.0 634.5,335.0 634.5,325.0" fill="#1f2937"/>
+  <text x="650" y="335" font-size="13" fill="#1f2937" text-anchor="start">x(m)×10²</text>
+  <line x1="120" y1="330" x2="120.0" y2="45.5" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="120.0,40.0 125.0,45.5 115.0,45.5" fill="#1f2937"/>
+  <text x="75" y="32" font-size="13" fill="#1f2937" text-anchor="start">F(N)×10⁵</text>
+  <text x="102" y="350" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">O</text>
+  <circle cx="120" cy="250" r="3" fill="#1f2937"/>
+  <circle cx="520" cy="90" r="3" fill="#1f2937"/>
+  <circle cx="520" cy="330" r="3" fill="#1f2937"/>
+  <text x="102" y="255" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">A</text>
+  <text x="525" y="85" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">B</text>
+  <text x="525" y="348" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">D</text>
+  <line x1="120" y1="250" x2="520" y2="90" stroke="#1f2937" stroke-width="2.5"/>
+  <line x1="120" y1="250" x2="520" y2="250" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="520" y1="90" x2="520" y2="330" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="502" y="245" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">C</text>
+  <text x="82" y="255" font-size="12" fill="#1f2937" text-anchor="start">0.5</text>
+  <text x="88" y="175" font-size="12" fill="#1f2937" text-anchor="start">1</text>
+  <text x="82" y="95" font-size="12" fill="#1f2937" text-anchor="start">1.5</text>
+  <text x="512" y="352" font-size="12" fill="#1f2937" text-anchor="start">1</text>
+  <text x="340" y="385" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-21</text>
+</svg>

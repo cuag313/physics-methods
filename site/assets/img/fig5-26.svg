@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="80" y1="340" x2="620" y2="340" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="620,340 611,344 611,336" fill="#1f2937"/>
+  <line x1="80" y1="340" x2="80" y2="60" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="80,60 84,69 76,69" fill="#1f2937"/>
+  <text x="630" y="345" font-size="13" fill="#1f2937" font-style="italic">t(s)</text>
+  <text x="55" y="55" font-size="13" fill="#1f2937" font-style="italic">v(m/s)</text>
+  <line x1="80" y1="280" x2="620" y2="280" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="55" y="285" font-size="12" fill="#6b7280">2.5</text>
+  <line x1="80" y1="220" x2="620" y2="220" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="55" y="225" font-size="12" fill="#6b7280">5</text>
+  <line x1="80" y1="160" x2="620" y2="160" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="55" y="165" font-size="12" fill="#6b7280">7.5</text>
+  <line x1="80" y1="100" x2="620" y2="100" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="55" y="105" font-size="12" fill="#6b7280">10</text>
+  <line x1="80" y1="100" x2="620" y2="100" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="600" y="92" font-size="14" fill="#dc2626">甲</text>
+  <line x1="80" y1="280" x2="620" y2="100" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="600" y="115" font-size="14" fill="#2563eb">乙</text>
+  <circle cx="380" cy="100" r="4" fill="#1f2937"/>
+  <line x1="380" y1="100" x2="380" y2="340" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="365" y="360" font-size="13" fill="#1f2937">20</text>
+  <text x="310" y="378" font-size="14" fill="#6b7280">图 5-26</text>
+</svg>

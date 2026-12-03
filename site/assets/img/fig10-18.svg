@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-18 motion equivalent -->
+  <line x1="80" y1="180" x2="560" y2="180" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="70" y="175" font-size="16" fill="#1f2937" text-anchor="start">A</text>
+  <text x="565" y="175" font-size="16" fill="#1f2937" text-anchor="start">B</text>
+  <circle cx="320" cy="180" r="5" fill="#dc2626"/>
+  <text x="315" y="210" font-size="14" fill="#dc2626" text-anchor="start">C</text>
+  <line x1="100" y1="150" x2="294.0" y2="150.0" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="300,150 308.0,144.0 308.0,156.0" fill="#dc2626"/>
+  <text x="180" y="140" font-size="13" fill="#dc2626" text-anchor="middle">a1</text>
+  <line x1="540" y1="150" x2="346.0" y2="150.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="340,150 332.0,156.0 332.0,144.0" fill="#2563eb"/>
+  <text x="460" y="140" font-size="13" fill="#2563eb" text-anchor="middle">a2</text>
+  <line x1="80" y1="230" x2="320" y2="230" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="320" y1="230" x2="560" y2="230" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="190" y="250" font-size="13" fill="#1f2937" text-anchor="middle">s1</text>
+  <text x="440" y="250" font-size="13" fill="#1f2937" text-anchor="middle">s2</text>
+  <text x="320" y="100" font-size="16" fill="#dc2626" text-anchor="middle" font-style="italic">v</text>
+</svg>

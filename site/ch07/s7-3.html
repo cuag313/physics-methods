@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三、运用极限思维法寻求解题突破口 | 第七章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="运用极限思维法寻求解题突破口：从极限值确定绳速与车速的关系，突破解题难点。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第七章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第七章 极限思维法及其在解题中的应用</a><span class="sep">/</span>
+      三、运用极限思维法寻求解题突破口
+    </nav>
+
+    <article>
+      <h1>三、运用极限思维法寻求解题突破口</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>车通过定滑轮绳提升井中物体做功</h3>
+        <p class="problem-statement">
+          一辆车通过一根跨过定滑轮的绳 \( PQ \)，提升井中质量为 \( m \) 的物体，如图 7-8 所示。绳的 \( P \) 端拴在车后的挂钩上，\( Q \) 端在物体上，设绳的总长不变，绳的质量、定滑轮的质量和尺寸以及滑轮上的摩擦都忽略不计。开始时，车在 \( A \) 点，左右两侧绳都已绷紧，并且是竖直的，左侧绳长为 \( H \)，提升时，车加速向左运动，沿水平方向从 \( A \) 经过 \( B \) 驶向 \( C \)。设 \( A \) 到 \( B \) 的距离也为 \( H \)，车过 \( B \) 点时的速度为 \( v_B \)，求车在由 \( A \) 移到 \( B \) 的过程中，绳端的拉力对物体做的功。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig7-8.svg" alt="例1 车通过定滑轮绳提升井中物体">
+          <figcaption>图 7-8　车从 \( A \) 经 \( B \) 驶向 \( C \)，通过绳 \( PQ \) 提升井中物体 \( m \)</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>此题用动能定理求绳 \( Q \) 端的拉力对物体做的功并不困难，而关键是能否正确求出车到 \( B \) 点时，物体所具有的即时速度大小 \( u \)。</p>
+          <p>学生在解答时，往往出现以下两种错误结果，即</p>
+          <div class="formula">\[ u = v_B \]</div>
+          <div class="formula">\[ u = \frac{v_B}{\cos\theta} \]</div>
+          <p>从图 7-8 可知，绳子速度 \( v \) 从 \( A \) 点经 \( B \) 再往 \( C \) 的过程中，随 \( \theta \) 角的连续变化而变化，我们可以从 \( B \) 点向外推到两个理想性极限值来考察。在 \( A \) 点时，\( \theta = 90° \)，绳速 \( v = 0 \)；当车驶向无穷远处时，\( \theta = 0° \)，此时绳子的速度逐渐从 \( A \) 点的零值增加到等于车速。那么，在从 \( A \) 点到无穷远处整个区间内绳速递增的变化规律应满足关系：\( v = v_B \cos\theta \)。可以验证：在 \( A \) 点，\( v = v_B \cos 90° = 0 \)，在无穷远处，\( v = v_B \cos 0° = v_B \)。所以在 \( B \) 点应有 \( v = v_B \cos\theta \)。由于 \( u = v \)，也就得到了车到达 \( B \) 点时物体的速度 \( u \)。</p>
+          <p>本题的难点一旦突破，绳端的拉力对物体做的功也就不难求了。</p>
+          <p>以物体为研究对象，由动能定理可知</p>
+          <div class="formula">\[ W = \frac{1}{2}\,m\,u^2 + mgH(\sqrt{2} - 1) \]</div>
+          <p>其中 \( u = v_B \cos 45° = \dfrac{v_B}{\sqrt{2}} \)（在 \( B \) 点 \( \theta = 45° \)），代入得</p>
+          <div class="formula">\[ W = \frac{1}{4}\,m\,v_B^2 + (\sqrt{2} - 1)\,mgH \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          在车由 \( A \) 移到 \( B \) 的过程中，绳端的拉力对物体做的功为 \( \dfrac{1}{4}\,m\,v_B^2 + (\sqrt{2} - 1)\,mgH \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+    </article>
+
+    <nav class="page-nav">
+      <a href="s7-2.html">
+        <span class="dir-label">上一节</span>
+        二、运用极限思维法探求解题途径
+      </a>
+      <a class="next" href="s7-4.html">
+        <span class="dir-label">下一节</span>
+        四、运用极限思维法检验解题结果
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

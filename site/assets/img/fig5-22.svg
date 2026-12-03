@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <circle cx="340" cy="200" r="25" stroke="#1f2937" stroke-width="2" fill="#e5e7eb"/>
+  <line x1="340" y1="225" x2="340" y2="330" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="340,330 336,321 344,321" fill="#dc2626"/>
+  <text x="348" y="345" font-size="15" fill="#dc2626" font-style="italic">G</text>
+  <line x1="340" y1="200" x2="430" y2="130" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="430,130 425,139 420,133" fill="#dc2626"/>
+  <text x="435" y="122" font-size="15" fill="#dc2626" font-style="italic">N</text>
+  <line x1="340" y1="200" x2="340" y2="110" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="340" y1="110" x2="430" y2="130" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="310" y="205" font-size="12" fill="#2563eb">G/sinθ</text>
+  <text x="310" y="378" font-size="14" fill="#6b7280">图 5-22</text>
+</svg>

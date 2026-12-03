@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="340" fill="#fff"/>
+<line x1="200" y1="180" x2="560" y2="180" stroke="#1f2937" stroke-width="2"/><polygon points="560.0,180.0 550.9,184.1 550.9,175.9" fill="#1f2937"/>
+<line x1="340" y1="320" x2="340" y2="50" stroke="#1f2937" stroke-width="2"/><polygon points="340.0,50.0 344.1,59.1 335.9,59.1" fill="#1f2937"/>
+<text x="570" y="185" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">x</text>
+<text x="345" y="45" font-size="13" fill="#1f2937" font-style="italic" text-anchor="start">y</text>
+<text x="330" y="195" font-size="13" fill="#1f2937" text-anchor="start">O</text>
+<line x1="220" y1="280" x2="220" y2="240" stroke="#2563eb" stroke-width="1.5"/><polygon points="220.0,240.0 224.1,249.1 215.9,249.1" fill="#2563eb"/>
+<line x1="260" y1="280" x2="260" y2="240" stroke="#2563eb" stroke-width="1.5"/><polygon points="260.0,240.0 264.1,249.1 255.9,249.1" fill="#2563eb"/>
+<line x1="300" y1="280" x2="300" y2="240" stroke="#2563eb" stroke-width="1.5"/><polygon points="300.0,240.0 304.1,249.1 295.9,249.1" fill="#2563eb"/>
+<text x="230" y="235" font-size="11" fill="#2563eb" font-style="italic" text-anchor="start">E</text>
+<text x="210" y="80" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="210" y="135" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="210" y="190" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="210" y="245" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="260" y="80" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="260" y="135" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="260" y="190" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="260" y="245" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="310" y="80" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="310" y="135" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="310" y="190" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="310" y="245" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="360" y="80" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="360" y="135" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="360" y="190" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="360" y="245" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="410" y="80" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="410" y="135" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="410" y="190" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="410" y="245" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="460" y="80" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="460" y="135" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="460" y="190" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="460" y="245" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="510" y="80" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="510" y="135" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="510" y="190" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="510" y="245" font-size="13" fill="#9ca3af" text-anchor="start">×</text>
+<text x="570" y="120" font-size="12" fill="#9ca3af" font-style="italic" text-anchor="start">B</text>
+<circle cx="240" cy="180" r="5" fill="#dc2626"/>
+<text x="225" y="170" font-size="13" fill="#1f2937" text-anchor="start">M</text>
+<line x1="240" y1="180" x2="320" y2="225" stroke="#dc2626" stroke-width="2"/><polygon points="320.0,225.0 310.0,224.1 314.0,217.0" fill="#dc2626"/>
+<text x="325" y="232" font-size="12" fill="#dc2626" font-style="italic" text-anchor="start">v</text>
+<line x1="240" y1="180" x2="320" y2="180" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3,3"/>
+<path d="M 295.0 180.0 A 55 55 0 0 0 287.6 207.5" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<text x="285" y="195" font-size="11" fill="#2563eb" text-anchor="start">α=30°</text>
+<circle cx="440" cy="180" r="5" fill="#dc2626"/>
+<text x="445" y="172" font-size="13" fill="#1f2937" text-anchor="start">N</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-49</text>
+</svg>

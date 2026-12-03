@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>八、用平均值法求解变力做功问题 | 第三章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用平均值法求解变力做功问题：求平均力再代入 W=Fs。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第三章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第三章 求解变力做功问题的八种特殊方法</a><span class="sep">/</span>
+      八、用平均值法求解变力做功问题
+    </nav>
+
+    <article>
+      <h1>八、用平均值法求解变力做功问题</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>金属棒竖立——用平均力求最小功</h3>
+        <p class="problem-statement">
+          把一根水平放置在地面上的长 \( 6\,\mathrm{m} \)、质量为 \( 200\,\mathrm{kg} \) 的粗细均匀的金属棒竖立起来，至少要对它做多少功（设人所施加的力始终垂直于棒）？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig3-23.svg" alt="例1 竖立金属棒">
+          <figcaption>图 3-23　金属棒由水平位置竖立起来</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>如图 3-23 所示，用一始终垂直于棒的力 \( F \) 将棒的一端匀速提起，力 \( F \) 的作用点的位移为 \( s = \dfrac{1}{4} \) 弧长，而力的大小和方向时刻在发生变化，因此力 \( F \) 做的功不能直接用公式 \( W = Fs \) 来求解。如果能求出变力 \( F \) 在棒转动过程中的平均值 \( \bar{F} \)，就可用公式 \( W = \bar{F}s \) 来求解变力 \( F \) 所做的功。下面我们来求变力 \( F \) 的平均值 \( \bar{F} \)。</p>
+          <p>如图 3-23 所示，在棒转动到与地面成 \( \theta \) 角时，以 \( B \) 为转轴，可列力矩平衡方程</p>
+          <div class="formula">\[ FL = G\cdot\frac{L}{2}\cos\theta \]</div>
+          <div class="formula">\[ F = \frac{1}{2}mg\cos\theta \]</div>
+          <p>故 \( F \) 的变化规律为余弦函数。</p>
+          <p>当 \( \theta = 0^\circ \) 时，\( F \) 有最大值，且 \( F_{\max} = \dfrac{1}{2}mg \)；当 \( \theta = 90^\circ \) 时，\( F \) 有最小值，且 \( F_{\min} = 0 \)。</p>
+          <p>由数学知识可知，当 \( \theta \) 由 \( 0^\circ \to 90^\circ \) 的过程中，\( F \) 的平均值为</p>
+          <div class="formula">\[ \bar{F} = \frac{2}{\pi}F_{\max} = \frac{2}{\pi}\cdot\frac{1}{2}mg = \frac{1}{\pi}mg \]</div>
+          <p>因此，变力 \( F \) 做的功为</p>
+          <div class="formula">\[ W = \bar{F}s = \frac{1}{\pi}mg\cdot\frac{1}{4}\cdot 2\pi L = \frac{1}{2}mgL = \frac{1}{2}\times 200\times 10\times 6 = 6\times 10^3\,\mathrm{J} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          将此棒竖直起来的过程中，人至少要做 \( 6\times 10^3\,\mathrm{J} \) 的功。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>铁钉钉入木板——求打击次数</h3>
+        <p class="problem-statement">
+          把长为 \( L \) 的铁钉钉入木板中，每打击一次给予的能量为 \( E_0 \)，已知钉子在木板中遇到的阻力与钉子的深度成正比，比例系数为 \( k \)。问：把此钉子全部打入木板中，需要打击几次？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>在把钉子钉入木板的过程中，钉子把得到的能量用来克服阻力做功，而阻力是变力，因此要求出这个变力的平均值，才可求得变力做的功。</p>
+          <p>钉子是从深度为零处（即钉子在木板表面）被打入到深度为 \( L \) 处，所以钉子在未进入和全部进入木板这两个极端情况下受到的阻力分别是</p>
+          <div class="formula">\[ f_{\min} = 0 \]</div>
+          <div class="formula">\[ f_{\max} = kL \]</div>
+          <p>故钉子在整个打击过程中遇到的平均阻力为</p>
+          <div class="formula">\[ \bar{f} = \frac{f_{\min} + f_{\max}}{2} = \frac{1}{2}kL \]</div>
+          <p>因此钉子在全部进入木板过程中克服阻力所做的功为</p>
+          <div class="formula">\[ W_f = \bar{f}\,s = \frac{1}{2}kL\cdot L = \frac{1}{2}kL^2 \]</div>
+          <p>设共打击 \( n \) 次，则给予钉子的总能量为</p>
+          <div class="formula">\[ E_{\text{总}} = nE_0 \]</div>
+          <p>由功能原理可知</p>
+          <div class="formula">\[ E_{\text{总}} = W_f \]</div>
+          <div class="formula">\[ nE_0 = \frac{1}{2}kL^2 \]</div>
+          <p>得</p>
+          <div class="formula">\[ n = \frac{kL^2}{2E_0} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          共需打击 \( \dfrac{kL^2}{2E_0} \) 次，才能使钉子全部进入木板中。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>拉伸弹簧——拉力做功</h3>
+        <p class="problem-statement">
+          弹簧原来的长度 \( L_0 = 15\,\mathrm{cm} \)，受 \( 400\,\mathrm{N} \) 的拉力作用，伸长到 \( L_1 = 20\,\mathrm{cm} \)，问拉力对弹簧做了多少功？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>本题中的拉力是变力，故属于变力做功的问题，弹簧从 \( 15\,\mathrm{cm} \) 伸长到 \( 20\,\mathrm{cm} \) 的过程中，伸长量为</p>
+          <div class="formula">\[ x = L_1 - L_0 = 5\,\mathrm{cm} \]</div>
+          <p>作用力 \( F \) 从零增加到 \( 400\,\mathrm{N} \)，当拉力是线性变化时，平均作用力为</p>
+          <div class="formula">\[ \bar{F} = \frac{0 + F_{\max}}{2} = 200\,\mathrm{N} \]</div>
+          <p>故拉力对弹簧做的功为</p>
+          <div class="formula">\[ W = \bar{F}\,x = 200\times 0.05 = 10\,\mathrm{J} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>拉力 \( F \) 对弹簧做的功为 \( 10\,\mathrm{J} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4（隐藏） ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>木桩钉入墙——求再进深度</h3>
+        <p class="problem-statement">
+          把木桩钉入墙中，如果木桩受到墙的阻力与进入墙中的深度成正比，每打击木桩时对木桩做的功均相等，在第 1 次打击木桩时，木桩进入墙的深度为 \( 5\,\mathrm{cm} \)，那么第 2 次打击后，木桩再进入墙的深度为多少？
+        </p>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>设木桩受墙的阻力为 \( f \)，进入的深度为 \( x \)，则有</p>
+          <div class="formula">\[ f = kx \]</div>
+          <p>第一次打击时，墙对木桩的平均阻力为</p>
+          <div class="formula">\[ \bar{f}_1 = \frac{0 + f}{2} = \frac{1}{2}kx \]</div>
+          <p>打击时对木桩做的功 \( W \) 等于木桩克服阻力所做的功，即</p>
+          <div class="formula-row">
+            <div class="f-body">\[ W = \bar{f}_1\,x = \frac{1}{2}kx^2 \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>第二次打击后，设木桩再进入墙的深度为 \( x_0 \)，则木桩受到墙的阻力的平均值为</p>
+          <div class="formula">\[ \bar{f}_2 = \frac{kx + k(x + x_0)}{2} = \frac{1}{2}k(2x + x_0) \]</div>
+          <p>故打击时对木桩做的功 \( W \) 等于木桩克服阻力所做的功，即</p>
+          <div class="formula-row">
+            <div class="f-body">\[ W = \bar{f}_2\,x_0 = \frac{1}{2}k(2x + x_0)\,x_0 \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>由①、②两式可得</p>
+          <div class="formula">\[ \frac{1}{2}kx^2 = \frac{1}{2}k(2x + x_0)\,x_0 \]</div>
+          <div class="formula">\[ x_0^2 + 2xx_0 - x^2 = 0 \]</div>
+          <p>因为 \( x = 5\,\mathrm{cm} \)，所以</p>
+          <div class="formula">\[ x_0^2 + 10x_0 - 25 = 0 \]</div>
+          <div class="formula">\[ x_0 = 5(\sqrt{2} - 1)\,\mathrm{cm} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          第二次打击时，木桩再进入墙的深度为 \( 5(\sqrt{2} - 1)\,\mathrm{cm} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <div class="summary" id="summary">
+        <span class="label">归纳</span>
+        <p>在上述的分析和讨论中，我们从不同的角度，用不同的方法，系统而又全面地阐述了在中学阶段求解变力做功的问题。掌握这八种求解变力做功问题的方法，有利于提高灵活运用所学知识解决实际问题的能力，锻炼自己的创造性思维能力和开拓解题的新思路。</p>
+      </div>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s3-7.html">
+        <span class="dir-label">上一节</span>
+        七、用图象法求解变力做功问题
+      </a>
+      <a class="next" href="exercise3.html">
+        <span class="dir-label">下一节</span>
+        练习题（三）
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

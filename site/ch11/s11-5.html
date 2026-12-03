@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>五、物理现象的假设 | 第十一章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="物理现象的假设：假设凸透镜可以成像，用成像公式讨论能否在屏上得到清晰的像。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十一章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十一章 假设法解题技巧</a><span class="sep">/</span>
+      五、物理现象的假设
+    </nav>
+
+    <article>
+      <h1>五、物理现象的假设</h1>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>凸透镜在光源与屏之间移动能否成清晰的像</h3>
+        <p class="problem-statement">
+          已知点光源与屏之间的距离为 \( L=100\,\mathrm{cm} \)。现将一焦距 \( f=25\,\mathrm{cm} \) 的凸透镜在该光源和屏之间移动。问：能否在屏上得到点光源清晰的像？
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>能否成像或成几次像是属于物理现象问题，为了便于运用透镜成像公式进行讨论，必须假设可以在屏上得到点光源清晰的像。且设像距为 \( v \)，那么物距 \( u=L-v \)，根据凸透镜成像公式，可得</p>
+          <div class="formula-row">
+            <div class="f-body">\[ \frac{1}{L-v}+\frac{1}{v}=\frac{1}{f} \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>经整理后得</p>
+          <div class="formula-row">
+            <div class="f-body">\[ v^2-Lv+Lf=0 \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>解得</p>
+          <div class="formula-row">
+            <div class="f-body">\[ v=\frac{L\pm\sqrt{L(L-4f)}}{2} \]</div>
+            <div class="f-tag">③</div>
+          </div>
+          <p>显然，成像情况取决于 \( (L-4f) \) 之值。将已知的 \( L \) 和 \( f \) 的值代入可得</p>
+          <div class="formula">\[ L-4f=100-4\times25=0 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ v=\frac{L}{2}=\frac{100}{2}=50\,\mathrm{cm} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          可见，\( v \) 之值是唯一的，只有将凸透镜置于点光源与光屏之间的中点时，才能得到一次清晰的像。<br>
+          如果得出 \( L-4f>0 \)，由③式可知，像距 \( v \) 将有两个实数值，则说明可找到两个不同位置先后在屏上得到清晰的像，这就是所谓共轭成像。<br>
+          如果得出 \( L-4f&lt;0 \)，由③式可知，\( v \) 为虚数值。这表明无论怎样移动凸透镜的位置均不能在屏上得到清晰的像。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s11-4.html">
+        <span class="dir-label">上一节</span>
+        四、气体状态的假设
+      </a>
+      <a class="next" href="s11-6.html">
+        <span class="dir-label">下一节</span>
+        六、假设法作图技巧
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

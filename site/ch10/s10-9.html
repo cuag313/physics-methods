@@ -1,0 +1,202 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>九、等效电阻 | 第十章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="等效电阻：复杂电阻网络的等效变换、对称电路化简、无穷网络的等效电阻。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十章 等效法解题技巧</a><span class="sep">/</span>
+      九、等效电阻
+    </nav>
+
+    <article>
+      <h1>九、等效电阻</h1>
+          <p>等效电路的变换是中学电学中最常见的等效方法，这种方法既可以简化电路，又便于分析和计算。</p>
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>复杂电阻网络的端电压</h3>
+                  <p class="problem-statement">
+          在图 10-34 所示的电路中，求 \( U_{AB} \)。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-34.svg" alt="例1 电阻网络">
+          <figcaption>图 10-34　复杂电阻网络</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>如果要求 \( A \)、\( B \) 两点间的电压 \( U_{AB} \)，也要求 \( A \)、\( B \) 间的电阻 \( R_{AB} \)，因此就需要将看起来似乎很复杂的电阻网络等效为一个电阻 \( R_{AB} \)，如图 10-35 所示。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-35.svg" alt="例1 等效电阻">
+          <figcaption>图 10-35　等效为 \( R_{AB} \)</figcaption>
+        </figure>
+          <p>等效变换时将图 10-34 中的原网络中跨接于 \( A \)、\( B \) 两点间的电阻整理一下，即得图 10-36。可以看出这是一个平衡电路，\( C \)、\( D \) 两点电势相等，某些电阻中没有电流通过，失去作用，取出这些电阻得到等效电路图 10-37。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-36.svg" alt="例1 整理后的电路">
+          <figcaption>图 10-36　整理后的网络</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="../assets/img/fig10-37.svg" alt="例1 最终等效">
+          <figcaption>图 10-37　最终等效电路</figcaption>
+        </figure>
+          <p>由图 10-37 可得</p>
+          <div class="formula">\\[ R_{AB} = 1.25R \]</div>
+          <p>又根据图 10-35 可知</p>
+          <div class="formula">\\[ U_{AB} = \frac{R_{AB}}{R_{AB} + r}\,\varepsilon = \frac{1.25R}{1.25R + r}\,\varepsilon \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          \( R_{AB} = 1.25R \)，\( U_{AB} = \dfrac{1.25R}{1.25R + r}\,\varepsilon \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>对称电阻网络的等效电阻</h3>
+                  <p class="problem-statement">
+          如图 10-38 所示，\( R_1 = R_2 = R_3 = 4\,\Omega \)，\( R_4 = R_5 = R_6 = 2\,\Omega \)，\( R_7 = R_8 = 1\,\Omega \)，求 \( AB \) 间的电阻。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-38.svg" alt="例2 对称网络">
+          <figcaption>图 10-38　对称电阻网络</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>先将图 10-38 所示电路变成图 10-39 所示的串、并联形式。由于对称性，\( a \)、\( c \) 为等势点，故图 10-39 所示的电路可以等效变换为图 10-40 所示的电路。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-39.svg" alt="例2 串并联形式">
+          <figcaption>图 10-39　化为串并联形式</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="../assets/img/fig10-40.svg" alt="例2 最终等效">
+          <figcaption>图 10-40　最终等效电路</figcaption>
+        </figure>
+          <p>所以</p>
+          <div class="formula">\\[ R_{AB} = 2\\,\\Omega \]</div>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          \( R_{AB} = 2\,\Omega \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>无穷电阻网络的等效电阻</h3>
+                  <p class="problem-statement">
+          如图 10-41 所示的电路是一个无穷网络，每个电阻的阻值均为 \( r \)，试求 \( A \)、\( B \) 间的电阻。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-41.svg" alt="例3 无穷网络">
+          <figcaption>图 10-41　无穷电阻网络</figcaption>
+        </figure>
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>可以设想把图 10-41 电路中的左边三个电阻取掉，由于是无穷电阻网络，取走这三个电阻对整个电路无影响，即剩余部分仍为无穷网络。设所有的总电阻为 \( R \)，则把这个无穷网络变成一个有限网络，如图 10-42 所示。</p>
+        <figure class="figure">
+          <img src="../assets/img/fig10-42.svg" alt="例3 有限等效网络">
+          <figcaption>图 10-42　化为有限网络</figcaption>
+        </figure>
+          <p>由于</p>
+          <div class="formula">\\[ R = r + \frac{rR}{r + R} \]</div>
+          <p>即</p>
+          <div class="formula">\\[ R(r + R) = r(r + R) + rR \]</div>
+          <div class="formula">\\[ R^2 - 2rR - r^2 = 0 \]</div>
+          <p>因为 \( R > 0 \)，所以</p>
+          <div class="formula">\\[ R = (\sqrt{3} + 1)\,r \]</div>
+          <p>这种方法是从无穷网络的特点入手，利用等效变换，化无穷网络为有限网络，从而化难为易。</p>
+        </div>
+        <div class="answer">
+          <span class="label">答</span>
+          \( R_{AB} = (\sqrt{3} + 1)\,r \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+﻿
+    </article>
+
+    <nav class="page-nav">
+      <a href="s10-8.html">
+        <span class="dir-label">上一节</span>
+        八、等效电源
+      </a>
+      <a class="next" href="s10-10.html">
+        <span class="dir-label">下一节</span>
+        十、感应电荷的等效计算法
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

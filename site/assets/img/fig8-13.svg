@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="380" fill="#fff"/>
+<polyline points="80.0,330.0 560.0,330.0 80.0,50.0" fill="none" stroke="#4b5563" stroke-width="2.5"/>
+<path d="M 160.0 330.0 A 80 80 0 0 0 149.3 290.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<text x="130" y="310" font-size="13" fill="#2563eb" text-anchor="start">30°</text>
+<rect x="290" y="145" width="60" height="50" fill="none" stroke="#1f2937" stroke-width="2.5" transform="rotate(-30,320,170)"/>
+<line x1="320" y1="170" x2="420" y2="112" stroke="#dc2626" stroke-width="2.5"/><polygon points="420.0,112.0 414.1,120.1 410.1,113.1" fill="#dc2626"/>
+<text x="425" y="110" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">F</text>
+<line x1="320" y1="170" x2="320" y2="250" stroke="#dc2626" stroke-width="2.5"/><polygon points="320.0,250.0 315.9,240.9 324.1,240.9" fill="#dc2626"/>
+<text x="328" y="248" font-size="14" fill="#dc2626" font-style="italic" text-anchor="start">G</text>
+<text x="250" y="280" font-size="12" fill="#6b7280" text-anchor="start">物体与斜面间 μ = √3/3</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-13</text>
+</svg>

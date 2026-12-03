@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <polyline points="60,180 60,290 260,290 260,180" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="60" y1="180" x2="260" y2="180" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="68" y1="180" x2="76" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="84" y1="180" x2="92" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="100" y1="180" x2="108" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="116" y1="180" x2="124" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="132" y1="180" x2="140" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="148" y1="180" x2="156" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="164" y1="180" x2="172" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="180" y1="180" x2="188" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="196" y1="180" x2="204" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="212" y1="180" x2="220" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="228" y1="180" x2="236" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="244" y1="180" x2="252" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <polyline points="145,40 145,250 195,250 195,40" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <path d="M 145.0 40.0 A 25 25 0 0 0 195.0 40.0" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="147" y1="108" x2="193" y2="116" stroke="#6b7280" stroke-width="1"/>
+  <line x1="147" y1="118" x2="193" y2="126" stroke="#6b7280" stroke-width="1"/>
+  <line x1="147" y1="128" x2="193" y2="136" stroke="#6b7280" stroke-width="1"/>
+  <line x1="147" y1="138" x2="193" y2="146" stroke="#6b7280" stroke-width="1"/>
+  <line x1="147" y1="188" x2="193" y2="196" stroke="#6b7280" stroke-width="1"/>
+  <line x1="147" y1="198" x2="193" y2="206" stroke="#6b7280" stroke-width="1"/>
+  <line x1="147" y1="208" x2="193" y2="216" stroke="#6b7280" stroke-width="1"/>
+  <line x1="147" y1="218" x2="193" y2="226" stroke="#6b7280" stroke-width="1"/>
+  <line x1="147" y1="228" x2="193" y2="236" stroke="#6b7280" stroke-width="1"/>
+  <line x1="147" y1="238" x2="193" y2="246" stroke="#6b7280" stroke-width="1"/>
+  <text x="115" y="80" font-size="14" fill="#2563eb" text-anchor="start" font-style="italic">l₁</text>
+  <line x1="123" y1="46" x2="123" y2="104" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="203" y="80" font-size="14" fill="#2563eb" text-anchor="start" font-style="italic">l₂</text>
+  <line x1="199" y1="46" x2="199" y2="104" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="207" y="128" font-size="13" fill="#6b7280" text-anchor="start" font-style="italic">h₁</text>
+  <text x="207" y="222" font-size="13" fill="#6b7280" text-anchor="start" font-style="italic">h₂</text>
+  <polyline points="360,180 360,290 560,290 560,180" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="360" y1="180" x2="560" y2="180" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="368" y1="180" x2="376" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="384" y1="180" x2="392" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="400" y1="180" x2="408" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="416" y1="180" x2="424" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="432" y1="180" x2="440" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="448" y1="180" x2="456" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="464" y1="180" x2="472" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="480" y1="180" x2="488" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="496" y1="180" x2="504" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="512" y1="180" x2="520" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="528" y1="180" x2="536" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <line x1="544" y1="180" x2="552" y2="192" stroke="#6b7280" stroke-width="1"/>
+  <polyline points="445,40 445,250 495,250 495,40" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <path d="M 445.0 40.0 A 25 25 0 0 0 495.0 40.0" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="447" y1="168" x2="493" y2="176" stroke="#6b7280" stroke-width="1"/>
+  <line x1="447" y1="178" x2="493" y2="186" stroke="#6b7280" stroke-width="1"/>
+  <line x1="447" y1="188" x2="493" y2="196" stroke="#6b7280" stroke-width="1"/>
+  <line x1="447" y1="198" x2="493" y2="206" stroke="#6b7280" stroke-width="1"/>
+  <line x1="447" y1="208" x2="493" y2="216" stroke="#6b7280" stroke-width="1"/>
+  <line x1="447" y1="218" x2="493" y2="226" stroke="#6b7280" stroke-width="1"/>
+  <line x1="447" y1="228" x2="493" y2="236" stroke="#6b7280" stroke-width="1"/>
+  <line x1="447" y1="238" x2="493" y2="246" stroke="#6b7280" stroke-width="1"/>
+  <text x="421" y="110" font-size="14" fill="#2563eb" text-anchor="start" font-style="italic">l′</text>
+  <line x1="427" y1="46" x2="427" y2="164" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="320" y="348" font-size="14" fill="#6b7280" text-anchor="middle">图 11-15</text>
+</svg>

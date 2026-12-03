@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="60" y1="300" x2="580" y2="300" stroke="#6b7280" stroke-width="1.6"/>
+  <line x1="60.0" y1="300.0" x2="55.6" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="97.14285714285714" y1="300.0" x2="92.74285714285713" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="134.28571428571428" y1="300.0" x2="129.88571428571427" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="171.42857142857144" y1="300.0" x2="167.02857142857144" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="208.57142857142858" y1="300.0" x2="204.17142857142858" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="245.71428571428572" y1="300.0" x2="241.31428571428572" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="282.8571428571429" y1="300.0" x2="278.4571428571429" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="320.0" y1="300.0" x2="315.6" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="357.14285714285717" y1="300.0" x2="352.7428571428572" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="394.28571428571433" y1="300.0" x2="389.88571428571436" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="431.42857142857144" y1="300.0" x2="427.02857142857147" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="468.5714285714286" y1="300.0" x2="464.17142857142863" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="505.7142857142858" y1="300.0" x2="501.3142857142858" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="542.8571428571429" y1="300.0" x2="538.4571428571429" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="580.0" y1="300.0" x2="575.6" y2="308.0" stroke="#6b7280" stroke-width="1.1"/>
+  <polyline points="120.0,300.0 120.0,160.0 480.0,300.0 120.0,300.0" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+  <text x="135" y="280" font-size="15" fill="#1f2937" text-anchor="start">B</text>
+  <polyline points="283.9,202.3 330.5,220.4 339.2,198.1 292.6,179.9 283.9,202.3" fill="#fef3c7" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="313.0480654015781" y="196.44783182451334" font-size="15" fill="#1f2937" text-anchor="middle">A</text>
+  <text x="270.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="start">m</text>
+  <path d="M 156 300 A 36 36 0 0 0 153.6 287.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="168" y="292" font-size="13" fill="#2563eb" text-anchor="start">α</text>
+</svg>

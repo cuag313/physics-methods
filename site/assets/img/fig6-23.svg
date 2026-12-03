@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="420" fill="#fff"/>
+
+<circle cx="170.0" cy="330.0" r="4" fill="#1f2937"/><text x="158.0" y="346.0" font-size="13" text-anchor="middle" fill="#1f2937" >S</text>
+<path d="M 215 310 Q 245 330 245 360" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text x="232.0" y="372.0" font-size="12" text-anchor="middle" fill="#1f2937" >D</text>
+<line x1="195.0" y1="300.0" x2="245.0" y2="265.0" stroke="#1f2937" stroke-width="2.4"/>
+<line x1="195.0" y1="300.0" x2="189.0" y2="310.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="207.0" y1="291.5" x2="201.0" y2="301.5" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="219.0" y1="283.0" x2="213.0" y2="293.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="231.0" y1="274.5" x2="225.0" y2="284.5" stroke="#1f2937" stroke-width="1.1"/>
+<text x="178.0" y="288.0" font-size="12" text-anchor="middle" fill="#1f2937" >L<tspan font-style="italic" font-size="11">1</tspan></text>
+<line x1="250.0" y1="255.0" x2="430.0" y2="255.0" stroke="#1f2937" stroke-width="2.4"/>
+<line x1="258.0" y1="255.0" x2="264.0" y2="266.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="274.0" y1="255.0" x2="280.0" y2="266.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="290.0" y1="255.0" x2="296.0" y2="266.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="306.0" y1="255.0" x2="312.0" y2="266.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="322.0" y1="255.0" x2="328.0" y2="266.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="338.0" y1="255.0" x2="344.0" y2="266.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="354.0" y1="255.0" x2="360.0" y2="266.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="370.0" y1="255.0" x2="376.0" y2="266.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="386.0" y1="255.0" x2="392.0" y2="266.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="402.0" y1="255.0" x2="408.0" y2="266.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="418.0" y1="255.0" x2="424.0" y2="266.0" stroke="#1f2937" stroke-width="1.1"/>
+<text x="330.0" y="244.0" font-size="12" text-anchor="middle" fill="#1f2937" >L<tspan font-style="italic" font-size="11">2</tspan></text>
+<line x1="435.0" y1="255.0" x2="520.0" y2="330.0" stroke="#1f2937" stroke-width="2.4"/>
+<line x1="438.0" y1="258.0" x2="428.0" y2="264.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="454.0" y1="272.0" x2="444.0" y2="278.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="470.0" y1="286.0" x2="460.0" y2="292.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="486.0" y1="300.0" x2="476.0" y2="306.0" stroke="#1f2937" stroke-width="1.1"/>
+<line x1="502.0" y1="314.0" x2="492.0" y2="320.0" stroke="#1f2937" stroke-width="1.1"/>
+<text x="520.0" y="320.0" font-size="12" text-anchor="middle" fill="#1f2937" >L<tspan font-style="italic" font-size="11">3</tspan></text>
+<line x1="170.0" y1="330.0" x2="218.0" y2="285.0" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="218.0" y1="285.0" x2="300.0" y2="255.0" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="300.0" y1="255.0" x2="452.0" y2="272.0" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="452.0" y1="272.0" x2="540.0" y2="380.0" stroke="#dc2626" stroke-width="1.6"/>
+<text x="206.0" y="279.0" font-size="12" text-anchor="middle" fill="#1f2937" >A</text>
+<text x="294.0" y="243.0" font-size="12" text-anchor="middle" fill="#1f2937" >B</text>
+<text x="458.0" y="264.0" font-size="12" text-anchor="middle" fill="#1f2937" >C</text>
+<circle cx="540.0" cy="380.0" r="3.5" fill="#1f2937"/><text x="548.0" y="386.0" font-size="12" text-anchor="middle" fill="#1f2937" >P</text>
+<circle cx="245.0" cy="200.0" r="3" fill="#1f2937"/><text x="223.0" y="200.0" font-size="12" text-anchor="middle" fill="#1f2937" >S<tspan font-style="italic" font-size="11">1</tspan></text>
+<circle cx="430.0" cy="180.0" r="3" fill="#1f2937"/><text x="408.0" y="180.0" font-size="12" text-anchor="middle" fill="#1f2937" >S<tspan font-style="italic" font-size="11">2</tspan></text>
+<circle cx="560.0" cy="120.0" r="3" fill="#1f2937"/><text x="550.0" y="108.0" font-size="12" text-anchor="middle" fill="#1f2937" >S<tspan font-style="italic" font-size="11">3</tspan></text>
+<line x1="218.0" y1="285.0" x2="245.0" y2="200.0" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="4 3"/>
+<line x1="300.0" y1="255.0" x2="430.0" y2="180.0" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="4 3"/>
+<line x1="452.0" y1="272.0" x2="560.0" y2="120.0" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="4 3"/>
+<line x1="560.0" y1="120.0" x2="540.0" y2="380.0" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="5 4"/>
+</svg>

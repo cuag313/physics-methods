@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图9-24 例2 等压线 -->
+  <line x1="100" y1="300" x2="500" y2="300" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="508,300 498,295 498,305" fill="#1f2937"/>
+  <line x1="100" y1="300" x2="100" y2="80" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="100,72 95,82 105,82" fill="#1f2937"/>
+  <text x="514" y="305" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">T (K)</text>
+  <text x="86" y="68" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">V(升)</text>
+  <line x1="100" y1="300" x2="330" y2="146.66666666666666" stroke="#2563eb" stroke-width="2"/>
+  <line x1="100" y1="300" x2="450" y2="98.4848484848485" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="250" cy="200" r="4" fill="#1f2937"/>
+  <circle cx="430" cy="110" r="4" fill="#1f2937"/>
+  <text x="244" y="190" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">1</text>
+  <text x="436" y="104" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">2</text>
+  <text x="290" y="159.33333333333331" font-size="14" fill="#2563eb" text-anchor="start" font-style="italic">O1</text>
+  <text x="378" y="128.54545454545453" font-size="14" fill="#dc2626" text-anchor="start" font-style="italic">O2</text>
+  <text x="78" y="305" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <text x="320" y="375" font-size="14" fill="#6b7280" text-anchor="middle">图 9-24</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图9-13 例5 v-t 图象 -->
+  <line x1="100" y1="300" x2="500" y2="300" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="508,300 498,295 498,305" fill="#1f2937"/>
+  <line x1="100" y1="300" x2="100" y2="80" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="100,72 95,82 105,82" fill="#1f2937"/>
+  <text x="516" y="305" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">t</text>
+  <text x="90" y="66" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">v</text>
+  <line x1="100" y1="120" x2="400" y2="210" stroke="#1f2937" stroke-width="2.2"/>
+  <line x1="100" y1="300" x2="400" y2="210" stroke="#2563eb" stroke-width="2.2"/>
+  <circle cx="400" cy="210" r="4" fill="#dc2626"/>
+  <text x="410" y="202" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">P</text>
+  <text x="68" y="125" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">v₀</text>
+  <line x1="400" y1="210" x2="400" y2="300" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <line x1="100" y1="210" x2="400" y2="210" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <text x="400" y="320" font-size="13" fill="#6b7280" text-anchor="middle" font-style="italic">t₀</text>
+  <text x="180" y="80" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">A</text>
+  <text x="280" y="260" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">B</text>
+  <text x="76" y="305" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <text x="320" y="375" font-size="14" fill="#6b7280" text-anchor="middle">图 9-13</text>
+</svg>

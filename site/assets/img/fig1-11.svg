@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图1-11 例2：放 m 后木板恰好水平（按原书图1-11重画；∠AOB=90°，C 为 O 正下方垂足=板中点） -->
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#1f2937" stroke-width="1.3"/>
+    </pattern>
+  </defs>
+  <!-- 天花板 -->
+  <line x1="150" y1="40" x2="530" y2="40" stroke="#4b5563" stroke-width="2.5"/>
+  <g stroke="#9ca3af" stroke-width="1.2">
+    <line x1="160" y1="40" x2="152" y2="28"/><line x1="180" y1="40" x2="172" y2="28"/>
+    <line x1="200" y1="40" x2="192" y2="28"/><line x1="220" y1="40" x2="212" y2="28"/>
+    <line x1="240" y1="40" x2="232" y2="28"/><line x1="260" y1="40" x2="252" y2="28"/>
+    <line x1="280" y1="40" x2="272" y2="28"/><line x1="300" y1="40" x2="292" y2="28"/>
+    <line x1="320" y1="40" x2="312" y2="28"/><line x1="360" y1="40" x2="352" y2="28"/>
+    <line x1="380" y1="40" x2="372" y2="28"/><line x1="400" y1="40" x2="392" y2="28"/>
+    <line x1="420" y1="40" x2="412" y2="28"/><line x1="440" y1="40" x2="432" y2="28"/>
+    <line x1="460" y1="40" x2="452" y2="28"/><line x1="480" y1="40" x2="472" y2="28"/>
+    <line x1="500" y1="40" x2="492" y2="28"/><line x1="520" y1="40" x2="512" y2="28"/>
+  </g>
+  <!-- O 悬点（在天花板上） -->
+  <circle cx="340" cy="40" r="3.5" fill="#1f2937"/>
+  <text x="340" y="28" font-size="15" fill="#1f2937" font-style="italic" text-anchor="middle">O</text>
+  <!-- 等长绳 OA、OB（∠AOB=90°，木板水平 ⟹ 绳与竖直成 45°） -->
+  <line x1="340" y1="40" x2="198.6" y2="181.4" stroke="#4b5563" stroke-width="2"/>
+  <line x1="340" y1="40" x2="481.4" y2="181.4" stroke="#4b5563" stroke-width="2"/>
+  <!-- ∠AOB 直角标 -->
+  <path d="M 332.2 47.8 L 340 55.6 L 347.8 47.8" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+  <!-- 辅助线：O→C（竖直，合力 F 作用线） -->
+  <line x1="340" y1="40" x2="340" y2="174" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <!-- 木板 AB（水平） -->
+  <rect x="198.6" y="176.9" width="282.8" height="9" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+  <!-- 重物 m（距 A 端 L/4），剖面线填充 -->
+  <rect x="249.3" y="144.9" width="40" height="32" fill="url(#hatch)" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="269" y="140" font-size="14" fill="#1f2937" font-style="italic" text-anchor="middle">m</text>
+  <!-- C（O 正下方=板中点，合力 F 作用点）、D（木板重心）刻度 -->
+  <line x1="340" y1="174" x2="340" y2="189" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="421.7" y1="174" x2="421.7" y2="189" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="352" y="168" font-size="14" fill="#1f2937" font-style="italic">C</text>
+  <text x="433" y="168" font-size="14" fill="#1f2937" font-style="italic">D</text>
+  <!-- mg（重物）、F（合力，过 O）、Mg（木板重力） -->
+  <line x1="269.3" y1="186" x2="269.3" y2="248" stroke="#dc2626" stroke-width="2.3"/>
+  <polygon points="269.3,249 273.8,238 264.8,238" fill="#dc2626"/>
+  <text x="269" y="268" font-size="15" fill="#dc2626" font-style="italic" text-anchor="middle">mg</text>
+  <line x1="340" y1="186" x2="340" y2="272" stroke="#dc2626" stroke-width="2.3"/>
+  <polygon points="340,273 344.5,262 335.5,262" fill="#dc2626"/>
+  <text x="340" y="292" font-size="15" fill="#dc2626" font-style="italic" text-anchor="middle">F</text>
+  <line x1="421.7" y1="186" x2="421.7" y2="248" stroke="#dc2626" stroke-width="2.3"/>
+  <polygon points="421.7,249 426.2,238 417.2,238" fill="#dc2626"/>
+  <text x="422" y="268" font-size="15" fill="#dc2626" font-style="italic" text-anchor="middle">Mg</text>
+  <!-- F₁ 沿 AO（A 处指向 O） -->
+  <line x1="198.6" y1="181.4" x2="237.5" y2="142.5" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="237.5,142.5 232.9,153.5 226.5,147.1" fill="#dc2626"/>
+  <text x="208" y="148" font-size="15" fill="#dc2626" font-style="italic" text-anchor="end">F₁</text>
+  <!-- F₂ 沿 BO（B 处指向 O） -->
+  <line x1="481.4" y1="181.4" x2="442.5" y2="142.5" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="442.5,142.5 453.5,147.1 447.1,153.5" fill="#dc2626"/>
+  <text x="472" y="148" font-size="15" fill="#dc2626" font-style="italic">F₂</text>
+  <!-- A、B 端点 -->
+  <circle cx="198.6" cy="181.4" r="3.5" fill="#1f2937"/>
+  <text x="186" y="186" font-size="15" fill="#1f2937" font-style="italic" text-anchor="end">A</text>
+  <circle cx="481.4" cy="181.4" r="3.5" fill="#1f2937"/>
+  <text x="495" y="186" font-size="15" fill="#1f2937" font-style="italic">B</text>
+  <text x="340" y="318" font-size="14" fill="#6b7280" text-anchor="middle">图 1-11</text>
+</svg>

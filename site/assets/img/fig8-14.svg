@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="320" fill="#fff"/>
+<line x1="200" y1="100" x2="200" y2="250" stroke="#dc2626" stroke-width="2.5"/><polygon points="200.0,250.0 195.9,240.9 204.1,240.9" fill="#dc2626"/>
+<text x="208" y="245" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">G</text>
+<line x1="200" y1="100" x2="320" y2="30" stroke="#2563eb" stroke-width="2.2"/><polygon points="320.0,30.0 314.2,38.1 310.1,31.1" fill="#2563eb"/>
+<text x="325" y="28" font-size="13" fill="#2563eb" text-anchor="start">Gsin30°</text>
+<line x1="200" y1="100" x2="130" y2="-20" stroke="#2563eb" stroke-width="2.2"/><polygon points="130.0,-20.0 138.1,-14.2 131.1,-10.1" fill="#2563eb"/>
+<text x="65" y="-22" font-size="13" fill="#2563eb" text-anchor="start">Gcos30°</text>
+<line x1="50" y1="187" x2="350" y2="13" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="113" y1="-50" x2="287" y2="250" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text x="250" y="290" font-size="13" fill="#6b7280" text-anchor="start">Gsin30° = G/2，Gcos30° = √3G/2</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-14</text>
+</svg>

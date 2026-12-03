@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>四、用图象法求变力的冲量 | 第四章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用图象法求变力的冲量：力—时间图象面积即冲量，利用相似三角形求解。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第四章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="toc-side" aria-label="本节小节目录">
+      <div class="toc-side-title">本节导航</div>
+      <ol>
+        <li><a href="#ex1">例 1　图象法重解木棒浮力冲量</a></li>
+        <li><a href="#ex2">例 2　冲量加倍所需时间</a></li>
+      </ol>
+    </nav>
+
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第四章 求解变力冲量问题的四种特殊方法</a><span class="sep">/</span>
+      四、用图象法求变力的冲量
+    </nav>
+
+    <article>
+      <h1>四、用图象法求变力的冲量</h1>
+
+      <p>如果力随时间线性变化时，也可用图象直接求出变力的冲量。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>用图象法求解方法（三）中的例 1</h3>
+        <p class="problem-statement">
+          用图象法求解方法（三）中的例 1。
+        </p>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>如图 4-13 所示，第 \( n\,\mathrm{s} \) 内浮力的冲量为</p>
+          <div class="formula">\[ I_n = \text{梯形}\, B_{n-1} A_{n-1} A_n B_n\, \text{的面积} \]</div>
+          <div class="formula">\[ = \frac{1}{2} \times B_{n-1} B_n (A_{n-1} B_{n-1} + A_n B_n) \]</div>
+          <div class="formula">\[ = \frac{1}{2} \times 1 \times [(n - 1)k + nk] = \frac{1}{2}k(2n - 1) \]</div>
+          <p>又</p>
+          <div class="formula">\[ I_0 = \triangle OA_1 B_1\, \text{的面积} = \frac{1}{2}k \]</div>
+          <p>所以</p>
+          <div class="formula">\[ I_n = (2n - 1)I_0 \]</div>
+          <p>\( n\,\mathrm{s} \) 内力 \( F \) 的冲量大小为 \( \triangle OA_n B_n \) 的面积，所以有</p>
+          <div class="formula">\[ I = \frac{1}{2} \times OB_n \times A_n B_n = \frac{1}{2} \times n \times nk = n^2 \cdot \frac{1}{2}k = n^2 I_0 \]</div>
+          <p>可见用图象直接求解变力的冲量也是比较方便的。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          第 \( n\,\mathrm{s} \) 内浮力的冲量为 \( (2n - 1)I_0 \)，\( n\,\mathrm{s} \) 内浮力的冲量为 \( n^2 I_0 \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>冲量加倍需要再经过多长时间</h3>
+        <p class="problem-statement">
+          某物体受到一个方向不变，大小与时间成正比的力 \( F \) 的作用，在头 \( 5\,\mathrm{s} \) 内力 \( F \) 的冲量为一定值。问再经过多长时间变力 \( F \) 的冲量加倍？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig4-15.svg" alt="例2 F-t图象相似三角形">
+          <figcaption>图 4-15　\( F\text{-}t \) 图象与相似三角形</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>力 \( F \) 与时间的关系为 \( F = kt \)，其函数关系图象如图 4-15 所示。设再经过 \( t_0\,\mathrm{s} \) 变力 \( F \) 的冲量加倍。头 \( 5\,\mathrm{s} \) 内力 \( F \) 的冲量等于 \( \triangle OAC \) 的面积，在 \( 5 + t_0\,\mathrm{s} \) 内力 \( F \) 的冲量等于 \( \triangle OBD \) 的面积。由题意知</p>
+          <div class="formula">\[ S_{\triangle OBD} = 2S_{\triangle OAC} \]</div>
+          <p>又 \( \triangle OAC \backsim \triangle OBD \)</p>
+          <p>由相似三角形的性质可知</p>
+          <div class="formula">\[ \frac{S_{\triangle OAC}}{S_{\triangle OBD}} = \frac{OC^2}{OD^2} \]</div>
+          <div class="formula">\[ \frac{1}{2} = \frac{5^2}{(5 + t_0)^2} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ t_0 = 5(\sqrt{2} - 1)\,\mathrm{s} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          再经过 \( 5(\sqrt{2} - 1)\,\mathrm{s} \)，变力 \( F \) 的冲量加倍。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s4-3.html">
+        <span class="dir-label">上一节</span>
+        三、用数列知识求变力的冲量
+      </a>
+      <a class="next" href="exercise4.html">
+        <span class="dir-label">下一节</span>
+        练习题（四）
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

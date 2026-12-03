@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-6 半球内表面 -->
+  <path d="M 190.0 140.0 A 150 150 0 0 0 490.0 140.0" fill="none" stroke="#1f2937" stroke-width="3"/>
+  <line x1="190" y1="140" x2="490" y2="140" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <circle cx="340" cy="140" r="4" fill="#1f2937"/>
+  <text x="328" y="130" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">O</text>
+  <circle cx="190" cy="140" r="4" fill="#1f2937"/>
+  <text x="172" y="132" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">A</text>
+  <circle cx="490" cy="140" r="4" fill="#1f2937"/>
+  <text x="498" y="132" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">B</text>
+  <circle cx="340" cy="290" r="4" fill="#1f2937"/>
+  <text x="334" y="312" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">C</text>
+  <line x1="340" y1="140" x2="470" y2="195" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="405" y="180" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">R</text>
+  <rect x="248" y="253" width="24" height="24" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <line x1="340" y1="140" x2="260" y2="265" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="340" y1="140" x2="340" y2="290" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M 340.0 185.0 A 45 45 0 0 1 314.2 176.9" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="285" y="205" font-size="14" fill="#2563eb" font-style="italic" text-anchor="start">θ</text>
+  <line x1="260" y1="279" x2="260.0" y2="329.5" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="260.0,335.0 255.0,329.5 265.0,329.5" fill="#dc2626"/>
+  <text x="268" y="347" font-size="14" fill="#dc2626" font-style="italic" text-anchor="start">mg</text>
+  <text x="340" y="360" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-6</text>
+</svg>

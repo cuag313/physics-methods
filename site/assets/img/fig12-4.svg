@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="80" y1="280" x2="560" y2="280" stroke="#6b7280" stroke-width="1.6"/>
+  <line x1="80.0" y1="280.0" x2="75.6" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="114.28571428571428" y1="280.0" x2="109.88571428571427" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="148.57142857142856" y1="280.0" x2="144.17142857142855" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="182.85714285714286" y1="280.0" x2="178.45714285714286" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="217.14285714285714" y1="280.0" x2="212.74285714285713" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="251.42857142857142" y1="280.0" x2="247.0285714285714" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="285.7142857142857" y1="280.0" x2="281.31428571428575" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="320.0" y1="280.0" x2="315.6" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="354.2857142857143" y1="280.0" x2="349.8857142857143" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="388.57142857142856" y1="280.0" x2="384.1714285714286" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="422.85714285714283" y1="280.0" x2="418.45714285714286" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="457.1428571428571" y1="280.0" x2="452.74285714285713" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="491.42857142857144" y1="280.0" x2="487.02857142857147" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="525.7142857142858" y1="280.0" x2="521.3142857142858" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="560.0" y1="280.0" x2="555.6" y2="288.0" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="160" y1="280" x2="341.8653347947321" y2="175.0" stroke="#1f2937" stroke-width="2"/>
+  <path d="M 160.0 175.0 A 105 105 0 0 0 341.9 280.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <line x1="480" y1="280" x2="298.1346652052679" y2="175.0" stroke="#1f2937" stroke-width="2"/>
+  <path d="M 480.0 175.0 A 105 105 0 0 0 298.1 280.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <line x1="160" y1="265" x2="160.0" y2="194.0" stroke="#dc2626" stroke-width="2.4"/>
+  <polygon points="160.0,185.0 156.2,194.0 163.8,194.0" fill="#dc2626"/>
+  <text x="130" y="185" font-size="14" fill="#dc2626" text-anchor="start">N_A</text>
+  <line x1="480" y1="265" x2="480.0" y2="194.0" stroke="#dc2626" stroke-width="2.4"/>
+  <polygon points="480.0,185.0 476.2,194.0 483.8,194.0" fill="#dc2626"/>
+  <text x="492" y="185" font-size="14" fill="#dc2626" text-anchor="start">N_B</text>
+  <line x1="273.2143594302314" y1="188.90697732047457" x2="273.2" y2="249.9" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="273.2,258.9 277.0,249.9 269.4,249.9" fill="#dc2626"/>
+  <text x="245.2143594302314" y="258.90697732047454" font-size="14" fill="#dc2626" text-anchor="start">Q</text>
+  <line x1="366.7856405697686" y1="188.90697732047457" x2="366.8" y2="249.9" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="366.8,258.9 370.6,249.9 363.0,249.9" fill="#dc2626"/>
+  <text x="378.7856405697686" y="258.90697732047454" font-size="14" fill="#dc2626" text-anchor="start">Q</text>
+  <text x="150" y="300" font-size="14" fill="#1f2937" text-anchor="middle">A</text>
+  <text x="490" y="300" font-size="14" fill="#1f2937" text-anchor="middle">B</text>
+</svg>

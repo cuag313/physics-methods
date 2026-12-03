@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-1 two spheres hung from O -->
+  <circle cx="320" cy="60" r="4" fill="#1f2937"/>
+  <text x="302" y="62" font-size="15" fill="#1f2937" text-anchor="start">O</text>
+  <line x1="320" y1="60" x2="199.79184719828692" y2="180.20815280171308" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <line x1="320" y1="60" x2="391.8451044959189" y2="214.07232379623048" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="199.79184719828692" cy="180.20815280171308" r="38" fill="#f8fafc" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="391.8451044959189" cy="214.07232379623048" r="38" fill="#f8fafc" stroke="#1f2937" stroke-width="2"/>
+  <text x="189.79184719828692" y="172.20815280171308" font-size="15" fill="#1f2937" text-anchor="start">A</text>
+  <text x="399.8451044959189" y="206.07232379623048" font-size="15" fill="#1f2937" text-anchor="start">B</text>
+  <text x="183.79184719828692" y="236.20815280171308" font-size="14" fill="#dc2626" text-anchor="middle">P</text>
+  <text x="407.8451044959189" y="270.0723237962305" font-size="14" fill="#dc2626" text-anchor="middle">Q</text>
+  <line x1="320" y1="60" x2="320" y2="310" stroke="#2563eb" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+  <path d="M 320.0 136.0 A 36 36 0 0 1 294.5 125.5" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="268" y="130" font-size="13" fill="#2563eb" text-anchor="start">45°</text>
+  <text x="300" y="300" font-size="14" fill="#6b7280" text-anchor="middle">(a)</text>
+</svg>

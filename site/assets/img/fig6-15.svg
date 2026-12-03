@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="420" fill="#fff"/>
+
+<line x1="200.0" y1="90.0" x2="480.0" y2="90.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="200.0" y1="150.0" x2="480.0" y2="150.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="200.0" y1="210.0" x2="480.0" y2="210.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="200.0" y1="270.0" x2="480.0" y2="270.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="200.0" y1="330.0" x2="480.0" y2="330.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="200.0" y1="90.0" x2="200.0" y2="330.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="270.0" y1="90.0" x2="270.0" y2="330.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="340.0" y1="90.0" x2="340.0" y2="330.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="410.0" y1="90.0" x2="410.0" y2="330.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="480.0" y1="90.0" x2="480.0" y2="330.0" stroke="#1f2937" stroke-width="1.4"/>
+<circle cx="270.0" cy="210.0" r="4" fill="#1f2937"/><text x="258.0" y="196.0" font-size="13" text-anchor="middle" fill="#1f2937" >A</text>
+<circle cx="340.0" cy="210.0" r="4" fill="#1f2937"/><text x="352.0" y="196.0" font-size="13" text-anchor="middle" fill="#1f2937" >B</text>
+</svg>

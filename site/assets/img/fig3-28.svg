@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图3-28 缓慢移动 -->
+  <line x1="180" y1="55" x2="280" y2="55" stroke="#4b5563" stroke-width="2"/>
+  <line x1="188.33333333333334" y1="55" x2="182.33333333333334" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="205.0" y1="55" x2="199.0" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="221.66666666666669" y1="55" x2="215.66666666666669" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="238.33333333333334" y1="55" x2="232.33333333333334" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="255.0" y1="55" x2="249.0" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <line x1="271.6666666666667" y1="55" x2="265.6666666666667" y2="63" stroke="#4b5563" stroke-width="1"/>
+  <circle cx="230" cy="75" r="5" fill="#1f2937"/>
+  <text x="212" y="68" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">O</text>
+  <line x1="230" y1="75" x2="230" y2="290" stroke="#1f2937" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="230" cy="290" r="9" fill="white" stroke="#1f2937" stroke-width="2"/>
+  <text x="212" y="310" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">P</text>
+  <line x1="230" y1="75" x2="368.19933608260595" y2="239.69955527058028" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="368.19933608260595" cy="239.69955527058028" r="9" fill="white" stroke="#1f2937" stroke-width="2"/>
+  <text x="373.19933608260595" y="244.69955527058028" font-size="15" fill="#1f2937" font-style="italic" text-anchor="start">Q</text>
+  <path d="M 230.0 115.0 A 40 40 0 0 0 255.7 105.6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="245" y="125" font-size="14" fill="#2563eb" font-style="italic" text-anchor="start">θ</text>
+  <line x1="378.19933608260595" y1="239.69955527058028" x2="437.7" y2="239.7" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="443.2,239.7 437.7,244.7 437.7,234.7" fill="#dc2626"/>
+  <text x="433.19933608260595" y="227.69955527058028" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">F</text>
+  <text x="265" y="195" font-size="14" fill="#1f2937" font-style="italic" text-anchor="start">l</text>
+  <text x="310" y="355" font-size="14" fill="#9ca3af" text-anchor="middle">图 3-28</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="320" fill="#fff"/>
+<rect x="180" y="80" width="280" height="200" fill="#dbeafe" fill-opacity="0.2" stroke="#4b5563" stroke-width="2.5"/>
+<text x="170" y="75" font-size="13" fill="#1f2937" text-anchor="start">A</text>
+<text x="465" y="75" font-size="13" fill="#1f2937" text-anchor="start">B</text>
+<text x="170" y="295" font-size="13" fill="#1f2937" text-anchor="start">D</text>
+<text x="465" y="295" font-size="13" fill="#1f2937" text-anchor="start">C</text>
+<line x1="280" y1="20" x2="320" y2="80" stroke="#dc2626" stroke-width="2"/>
+<text x="265" y="15" font-size="11" fill="#dc2626" text-anchor="start">入射光 i</text>
+<line x1="320" y1="80" x2="380" y2="180" stroke="#dc2626" stroke-width="2"/>
+<line x1="380" y1="180" x2="420" y2="280" stroke="#dc2626" stroke-width="2"/>
+<line x1="320" y1="80" x2="320" y2="30" stroke="#2563eb" stroke-width="1.2"/>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-79</text>
+</svg>

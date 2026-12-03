@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- fig10-8 pendulum on incline -->
+  <line x1="80" y1="280" x2="560" y2="120" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="80.0" y1="280.0" x2="78.3" y2="289.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="110.0" y1="270.0" x2="108.3" y2="279.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="140.0" y1="260.0" x2="138.3" y2="269.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="170.0" y1="250.0" x2="168.3" y2="259.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="200.0" y1="240.0" x2="198.3" y2="249.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="230.0" y1="230.0" x2="228.3" y2="239.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="260.0" y1="220.0" x2="258.3" y2="229.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="290.0" y1="210.0" x2="288.3" y2="219.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="320.0" y1="200.0" x2="318.3" y2="209.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="350.0" y1="190.0" x2="348.3" y2="199.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="380.0" y1="180.0" x2="378.3" y2="189.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="410.0" y1="170.0" x2="408.3" y2="179.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="440.0" y1="160.0" x2="438.3" y2="169.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="470.0" y1="150.0" x2="468.3" y2="159.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="500.0" y1="140.0" x2="498.3" y2="149.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="530.0" y1="130.0" x2="528.3" y2="139.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="560.0" y1="120.0" x2="558.3" y2="129.8" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="80" y1="280" x2="560" y2="280" stroke="#9ca3af" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <path d="M 130.0 280.0 A 50 50 0 0 0 127.0 262.9" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="140" y="268" font-size="14" fill="#2563eb" text-anchor="start">θ</text>
+  <circle cx="300" cy="188" r="3" fill="#1f2937"/>
+  <line x1="300" y1="188" x2="270" y2="293" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="270" cy="293" r="14" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/>
+  <text x="288" y="293" font-size="13" fill="#1f2937" text-anchor="start" font-style="italic">m</text>
+  <line x1="270" y1="293" x2="270.0" y2="342.0" stroke="#dc2626" stroke-width="2.2"/>
+  <polygon points="270,348 276.0,356.0 264.0,356.0" fill="#dc2626"/>
+  <text x="278" y="343" font-size="12" fill="#dc2626" text-anchor="start">mg</text>
+</svg>

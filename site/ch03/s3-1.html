@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一、将变力做功转化为恒力做功 | 第三章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="将变力做功转化为恒力做功：等效替换与微元法，例题配有 SVG 插图。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第三章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第三章 求解变力做功问题的八种特殊方法</a><span class="sep">/</span>
+      一、将变力做功转化为恒力做功
+    </nav>
+
+    <article>
+      <h1>一、将变力做功转化为恒力做功</h1>
+
+      <p>我们知道变力做功不能直接用公式 \( W = Fs\cos\alpha \) 来计算，但在某些特殊情况下，将变力做功转换成恒力做功，就可以用求功公式直接求解。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>绳拉物体——拉力 \(F\) 大小不变、方向变化</h3>
+        <p class="problem-statement">
+          如图 3-1 所示，某人用大小不变的力 \( F \) 拉着放在光滑平面上的物体，开始时与物体相连的绳和水平面间的夹角是 \( \alpha \)，当拉力 \( F \) 作用一段时间后，绳与水平面间的夹角为 \( \beta \)。已知图中的高度是 \( h \)。求绳的拉力 \( T \) 对物体所做的功，假定绳的质量、滑轮质量及绳与滑轮间的摩擦不计。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig3-1.svg" alt="例1 绳拉物体示意图">
+          <figcaption>图 3-1　绳拉物体，夹角由 \( \alpha \) 变到 \( \beta \)</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>设绳对物体的拉力为 \( T \)，显然人对绳的拉力 \( F \) 等于 \( T \)。由于 \( T \) 在对物体做功的过程中，大小不变，但 \( T \) 的方向时刻在改变，因此上述问题是个变力做功问题。但是在绳的质量、滑轮的质量及滑轮与绳间的摩擦不计的情况下，人对绳的拉力 \( F \) 对绳做的功就等于绳的拉力 \( T \) 对物体做的功。而 \( F \) 的大小和方向都不变，因此只要计算恒力 \( F \) 对绳做的功就能解决问题。</p>
+          <p>设绳的拉力 \( T \) 对物体做的功为 \( W_T \)，人的拉力 \( F \) 对绳做的功为 \( W_F \)。由图 3-1 可知，在绳与水平面的夹角由 \( \alpha \) 变到 \( \beta \) 的过程中，拉力 \( F \) 的作用点的位移大小为</p>
+          <div class="formula">\[ \Delta s = s_1 - s_2 \]</div>
+          <p>由 \( W = Fs \) 可知</p>
+          <div class="formula">\[ W_T = W_F = F\Delta s = F(s_1 - s_2) = Fh\!\left(\frac{1}{\sin\alpha} - \frac{1}{\sin\beta}\right) \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          绳子的拉力 \( T \) 对物体做的功为 \( Fh\!\left(\dfrac{1}{\sin\alpha} - \dfrac{1}{\sin\beta}\right) \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>撬杠——力 \(F\) 始终垂直于撬杠</h3>
+        <p class="problem-statement">
+          某人用一根自重不计的撬杠将 \( 2000\,\mathrm{N} \) 的物体撬起，他作用在撬杠上 \( B \) 点的力 \( F \) 始终垂直于撬杠。当撬杠绕 \( O \) 点缓慢转过 \( 30^\circ \) 角时，刚好停在水平位置，如图 3-2 所示，求力 \( F \) 做的功（已知 \( OA = \dfrac{1}{4}\,\mathrm{m} \)，不计摩擦）。
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig3-2.svg" alt="例2 撬杠示意图">
+          <figcaption>图 3-2　撬杠绕 \( O \) 点转过 \( 30^\circ \)</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>因为力 \( F \) 始终垂直于撬杠，在杠转动的过程中，力 \( F \) 的大小和方向时刻发生变化，因而本题也属于变力做功问题。在不计摩擦的情况下，力 \( F \) 对撬杠做的功等于撬杠对物体做的功。设力 \( F \) 做的功为 \( W_F \)，撬杠对物体做的功为 \( W_T \)，则有</p>
+          <div class="formula">\[ W_F = W_T \]</div>
+          <p>而</p>
+          <div class="formula">\[ W_T = Gh \]</div>
+          <p>又</p>
+          <div class="formula">\[ h = OA\sin\alpha = \frac{1}{4}\times\sin 30^\circ = \frac{1}{8}\,\mathrm{m} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ W_F = Gh = 2000\times\frac{1}{8} = 250\,\mathrm{J} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>力 \( F \) 做的功为 \( 250\,\mathrm{J} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>摆球——空气阻力大小不变、方向变化</h3>
+        <p class="problem-statement">
+          如图 3-3 所示，摆球质量为 \( m \)，悬线的长为 \( L \)，把悬线拉到水平位置后放手。设在摆动过程中空气阻力 \( f \) 的大小不变。求摆球从 \( A \) 运动到竖直位置 \( B \) 时，重力 \( mg \)、绳的拉力 \( T \)、空气阻力 \( f \) 各做了多少功？
+        </p>
+        <figure class="figure">
+          <img src="../assets/img/fig3-3.svg" alt="例3 摆球">
+          <figcaption>图 3-3　摆球从水平位置 \( A \) 摆到竖直位置 \( B \)</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>因为拉力 \( T \) 在运动过程中，始终与运动方向垂直，故不做功，即 \( W_T = 0 \)。</p>
+          <p>重力在整个运动过程中，始终不变，小球在重力方向上的位移为 \( AB \) 在竖直方向上的投影 \( OB \)，且 \( OB = L \)，所以 \( W_G = mgL \)。</p>
+          <p>空气阻力虽然大小不变，但方向不断改变，且任何时刻都与运动方向相反，即沿圆弧的切线方向。因此本题属于变力做功问题。如果将 \( AB \) 分成许多小弧段，使每一小弧段小到可以看成是直线，在每一小弧段上 \( f \) 的大小、方向可以认为不变（即为恒力），这样就把变力做功问题转化为恒力做功的问题，如图 3-4 所示。因此 \( f \) 所做的总功就等于每个小弧段上 \( f \) 所做功的代数和，即</p>
+          <div class="formula">\[ W_f = -(f\Delta s_1 + f\Delta s_2 + \cdots\cdots) = -f\cdot\frac{2\pi L}{4} = -\frac{1}{2}f\pi L \]</div>
+          <figure class="figure">
+            <img src="../assets/img/fig3-4.svg" alt="例3 圆弧分段">
+            <figcaption>图 3-4　将圆弧分成小弧段，每段上 \( f \) 视为恒力</figcaption>
+          </figure>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          重力 \( mg \) 做的功为 \( mgL \)，绳子拉力做功为零，空气阻力所做的功为 \( -\dfrac{1}{2}f\pi L \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+    </article>
+
+    <nav class="page-nav">
+      <a href="index.html">
+        <span class="dir-label">上一页</span>
+        第三章目录
+      </a>
+      <a class="next" href="s3-2.html">
+        <span class="dir-label">下一节</span>
+        二、用动能定理求解变力做功问题
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

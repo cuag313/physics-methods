@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- groove: circular arc centered at O -->
+  <path d="M 505 52 A 168 168 0 1 1 175 52" fill="none" stroke="#4b5563" stroke-width="2.2"/>
+  <!-- O with axis -->
+  <line x1="340" y1="35" x2="340" y2="80" stroke="#4b5563" stroke-width="2"/>
+  <line x1="340" y1="80" x2="340" y2="270" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <circle cx="340" cy="80" r="3.5" fill="#1f2937"/>
+  <text x="326" y="72" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">O</text>
+  <!-- circles A, B (empty) -->
+  <circle cx="284" cy="177" r="56" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <text x="284" y="183" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">B</text>
+  <circle cx="396" cy="177" r="56" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <text x="396" y="183" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">A</text>
+  <!-- dashed construction lines -->
+  <line x1="340" y1="80" x2="284" y2="177" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <line x1="340" y1="80" x2="396" y2="177" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <line x1="284" y1="177" x2="396" y2="177" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <!-- angle alpha at O -->
+  <path d="M 320 114.6 A 40 40 0 0 1 360 114.6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="340" y="138" font-size="13" fill="#1f2937" text-anchor="middle" font-style="italic">α</text>
+  <text x="340" y="310" font-size="14" fill="#6b7280" text-anchor="middle">图 1-36</text>
+</svg>

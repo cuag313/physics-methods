@@ -1,0 +1,271 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>二、在动力学中的应用 | 第十二章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="整体法在动力学中的应用：动量定理、动量守恒与机械能守恒的整体运用，配合四道例题。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第十二章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第十二章 整体法解题技巧</a><span class="sep">/</span>
+      二、在动力学中的应用
+    </nav>
+
+    <article>
+      <h1>二、在动力学中的应用</h1>
+
+      <p>在动力学问题中，把相互作用的若干物体视为一个整体后，物体间的相互作用力为内力，不改变系统的运动状态。此时可以对整体运用动量定理、动量守恒定律或机械能守恒定律，往往能简化解题过程、减少中间变量。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>水中下沉的金属块与木块，细线断后求金属块速度</h3>
+        <p class="problem-statement">
+          如图 12-5 所示，质量分别为 \( M \) 和 \( m \) 的金属块和木块，通过细线连接在一起，从静止开始以恒定的加速度 \( a \) 在足够深的水中下沉。经过时间 \( t_1 \)，细线断了，金属块和木块分开，再经过时间 \( t_2 \)，木块停止下沉，求此时金属块的速度。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig12-5.svg" alt="例1 水中下沉的金属块与木块">
+          <figcaption>图 12-5　金属块 \( M \) 与木块 \( m \) 用细线连接在水中下沉</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>细绳断开前后，所受的合外力（即重力与浮力）不变，若采用「整体法」，则绳的弹力作为内力，不改变系统的运动状态，可不必考虑。设合外力为 \( F \)，有</p>
+          <div class="formula">\[ F = (M + m)a \]</div>
+          <p>以整体为研究对象，设木块停止下沉时，金属块的速度为 \( v \)，由动量定理有</p>
+          <div class="formula">\[ F t_2 = \Delta p = \Delta p_{\text{金}} + \Delta p_{\text{木}} \]</div>
+          <p>所以</p>
+          <div class="formula">\[ (M+m) a t_2 = M(v - at_1) + m(0 - at_1) \]</div>
+          <p>解得</p>
+          <div class="formula">\[ v = \frac{(m+M)(t_1 + t_2)\,a}{M} \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>此时金属块的速度为 \( \dfrac{(m+M)(t_1+t_2)\,a}{M} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>斜面小车上的连接体，求地面对小车的摩擦力</h3>
+        <p class="problem-statement">
+          如图 12-6 所示，倾角为 \( \theta \) 的斜面小车，始终相对地面静止。质量为 \( m_2 \) 和 \( m_1 \) 的两木块，通过细绳、定滑轮跨接在小车上，且 \( m_2 \) 以加速度 \( a \) 沿不光滑的斜面下滑，求地面对小车的摩擦力。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig12-6.svg" alt="例2 斜面小车连接体">
+          <figcaption>图 12-6　斜面小车上的连接体，\( m_2 \) 沿斜面下滑</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>以 \( m_1 \)、\( m_2 \)、\( m \) 为整体进行受力分析如图 12-7 所示。</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig12-7.svg" alt="例2 整体受力分析">
+            <figcaption>图 12-7　整体的受力分析图</figcaption>
+          </figure>
+
+          <p>在水平方向上整体只受地面的摩擦力 \( f \)，将 \( m_2 \) 的加速度分解成水平方向的 \( a_x \) 和竖直方向的 \( a_y \)，且</p>
+          <div class="formula">\[ a_x = a\cos\theta \]</div>
+          <p>因为 \( m_2 \) 在水平方向的加速度应由整体在水平方向的合外力提供，所以</p>
+          <div class="formula">\[ f = m_2 a \cos\theta \]</div>
+          <p>故地面对小车的摩擦力为 \( f = m_2 a \cos\theta \)。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>地面对小车的摩擦力为 \( m_2 a \cos\theta \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>\( n \) 个等质量小球的弹性碰撞，求最后速度</h3>
+        <p class="problem-statement">
+          有 \( n \) 个大小相同、质量相等的小球 \( A_1 \)、\( A_2 \)、\( \cdots \)、\( A_n \)，现成一直线排列，如图 12-8 所示，设它们的初速度分别为 \( v_1 \)、\( v_2 \)、\( \cdots \)、\( v_n \)，且有 \( v_1 &gt; v_2 &gt; v_3 &gt; \cdots &gt; v_n \)，若各小球的碰撞为弹性碰撞，则各小球的最后速度各为多少（设平面是光滑的）？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig12-8.svg" alt="例3 n个小球直线排列">
+          <figcaption>图 12-8　\( n \) 个等质量小球成一直线排列</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>小球间的碰撞经历了多个过程，涉及的物理量也较多。但小球的碰撞皆为弹性碰撞，若取 \( A_1 \)、\( A_2 \)、\( \cdots \)、\( A_n \) 这 \( n \) 个球构成的整体为研究对象，则系统的总动量守恒。</p>
+          <p>设 \( A_1 \)、\( A_2 \)、\( \cdots \)、\( A_n \) 通过一系列的碰撞后，处于稳定状态、再不发生碰撞时的速度分别为 \( v_1' \)、\( v_2' \)、\( \cdots \)、\( v_n' \)，显然有</p>
+          <div class="formula-row">
+            <div class="f-body">\[ mv_1 + mv_2 + \cdots + mv_n = mv_1' + mv_2' + \cdots + mv_n' \]</div>
+            <div class="f-tag">①</div>
+          </div>
+          <p>小球碰后速度互换，所以，最终各小球的速度 \( v_i' \) 只能在 \( v_i \) 中取值。要系统再无碰撞，必须使在运动方向上前面的小球的速度大于后面的小球的速度，即</p>
+          <div class="formula-row">
+            <div class="f-body">\[ v_1' &lt; v_2' &lt; v_3' &lt; \cdots &lt; v_n' \]</div>
+            <div class="f-tag">②</div>
+          </div>
+          <p>要使小球最后的速度同时满足 ①、② 两式，必须使 \( A_1 \)、\( A_2 \)、\( \cdots \)、\( A_n \) 最后的速度依次为</p>
+          <div class="formula">\[ v_n,\ v_{n-1},\ \cdots,\ v_3,\ v_2,\ v_1 \]</div>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>各小球的最后速度依次为 \( v_n \)、\( v_{n-1} \)、\( \cdots \)、\( v_2 \)、\( v_1 \)（速度大小的顺序恰好倒过来）。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4 ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>光滑平台上的半圆形轨道与三物体</h3>
+        <p class="problem-statement">
+          如图 12-9 所示，长为 \( L \) 的光滑平台，固定在地面上，平台中央放有一小物体 \( A \) 和 \( B \)，两者彼此接触，物 \( A \) 的上表面是半径为 \( R \) 的半圆形轨道，且 \( R \ll L \)。轨道顶端距台面的高度为 \( h \) 处，有一小物 \( C \)，\( A \)、\( B \)、\( C \) 的质量均为 \( m \)，现物 \( C \) 从静止状态沿轨道下滑，已知在运动过程中，\( A \)、\( C \) 始终保持接触，试求：<br>
+          （1）物 \( A \) 和 \( B \) 刚分离时，物 \( B \) 的速度；<br>
+          （2）物 \( A \) 和 \( B \) 分离后，物 \( C \) 所能达到的距台面的最大高度；<br>
+          （3）判断物 \( A \) 从平台左边还是右边落地，并粗略估计物体 \( A \) 与 \( B \) 分离后到离开平台面所经历的时间。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig12-9.svg" alt="例4 平台上的A、B与半圆形轨道">
+          <figcaption>图 12-9　光滑平台上 \( A \)、\( B \) 接触，\( A \) 上有半圆形轨道，\( C \) 在轨道顶端</figcaption>
+        </figure>
+
+
+          <p><b>分析</b>\( C \) 下滑过程中，弹力 \( N \) 与轨道垂直，\( C \) 到最低点前，\( N \) 的反作用力 \( N' \) 的水平分量向右，推 \( A \)、\( B \) 向右加速运动。\( C \) 滑过最低点后，\( N' \) 的水平分量向左，\( A \) 开始减速。在此之前，\( A \)、\( B \) 一起加速到最大速度，在 \( C \) 达到最低点以后，\( A \)、\( B \) 分离，\( B \) 以速度 \( v_B \) 匀速向右运动。由于在 \( C \) 滑动过程中，\( N \)、\( N' \) 的大小和方向时刻在发生变化，若用「隔离法」讨论，无法由牛顿第二定律和运动学规律解答此题，故只能用整体法进行分析和讨论。</p>
+
+                  <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+            <p><span class="label">解</span>（1）以 \( A \)、\( B \)、\( C \) 整体为研究对象，设 \( C \) 在最低点向左速度为 \( v_C \)，整体水平方向上合外力为零，由动量守恒，则有</p>
+            <div class="formula-row">
+              <div class="f-body">\[ (m + m)v_B - m v_C = 0 \]</div>
+              <div class="f-tag">①</div>
+            </div>
+            <p>整体只有重力做功，由机械能守恒，则有</p>
+            <div class="formula-row">
+              <div class="f-body">\[ mgh = \frac{1}{2}(m+m)v_B^2 + \frac{1}{2}mv_C^2 \]</div>
+              <div class="f-tag">②</div>
+            </div>
+            <p>由 ①、② 两式得</p>
+            <div class="formula">\[ v_B = \sqrt{\frac{gh}{3}} \]</div>
+
+            <p>（2）\( A \)、\( B \) 分离后，\( C \) 沿弧线向上运动，\( C \) 到达最高点时，\( A \)、\( C \) 水平速度一定相同（若此时 \( A \)、\( C \) 水平速度不同，\( A \)、\( C \) 会分离）。\( C \) 到达最高点时，以 \( A \)、\( C \) 为整体的末状态。由动量守恒定律有</p>
+            <div class="formula">\[ m v_B = (m + m)v \]</div>
+            <p>此时，\( A \)、\( C \) 共同速度为</p>
+            <div class="formula">\[ v = \frac{v_B}{2} \]</div>
+            <p>设此时 \( C \) 距平台高 \( H \)，由机械能守恒定律</p>
+            <div class="formula">\[ mgh + 0 = \frac{1}{2}(m+m)v^2 + \frac{1}{2}mv_B^2 + mgH \]</div>
+            <p>所以</p>
+            <div class="formula">\[ H = h - \frac{3v_B^2}{4g} = \frac{3}{4}h \]</div>
+
+            <p>（3）此后，\( C \) 在轨道上往返运动，\( A \) 也往返运动，但由于台面光滑，\( A \)、\( C \) 的质心会按其初速向左匀速运动。由于 \( R \ll L \)，粗略估算可以把 \( A \)、\( C \) 一起看作一个质点，具有共同的速度 \( \dfrac{v_B}{2} \)，从中央开始向左边运动，从平台左端落地。这一过程中所经历的时间为</p>
+            <div class="formula">\[ t = \frac{0.5L}{v_B / 2} = \frac{L}{v_B} = L\sqrt{\frac{3}{gh}} \]</div>
+          </div>
+
+          <div class="answer">
+            <span class="label">答</span>
+            （1）物 \( B \) 的速度为 \( \sqrt{\dfrac{gh}{3}} \)。<br>
+            （2）物 \( C \) 所能达到的距台面的最大高度为 \( \dfrac{3}{4}h \)。<br>
+            （3）物 \( A \) 从平台左边落地，经历的时间约为 \( L\sqrt{\dfrac{3}{gh}} \)。
+          </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+
+      <div class="summary" id="summary">
+        <span class="label">归纳</span>
+        <p>在动力学问题中，对整体运用动量定理、动量守恒定律或机械能守恒定律时，内力（物体间的相互作用力）不改变系统的总动量或总机械能，因而可以不予考虑，从而简化解题过程、减少中间变量。</p>
+      </div>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s12-1.html">
+        <span class="dir-label">上一节</span>
+        一、在静力学中的应用
+      </a>
+      <a class="next" href="s12-3.html">
+        <span class="dir-label">下一节</span>
+        三、在热学中的应用
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+    <p>交互演示由 GeoGebra 驱动 · <a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>二、用动量定理求解变力的冲量 | 第四章 | 高中物理解题方法与技巧</title>
+  <meta name="description" content="用动量定理求变力的冲量：单摆张力冲量、竖直圆周运动绳拉力冲量、曲面支持力冲量。">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-logo" href="../index.html">高中物理解题方法与技巧</a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="current">第四章</a>
+        <a href="../index.html#toc">章节目录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="toc-side" aria-label="本节小节目录">
+      <div class="toc-side-title">本节导航</div>
+      <ol>
+        <li><a href="#ex1">例 1　单摆张力冲量</a></li>
+        <li><a href="#summary">归纳</a></li>
+        <li><a href="#ex2">例 2　竖直圆周运动绳拉力冲量</a></li>
+        <li><a href="#ex3">例 3　曲面支持力冲量</a></li>
+        <li><a href="#ex4">例 4　半球面支持力冲量</a></li>
+      </ol>
+    </nav>
+
+    <nav class="breadcrumb">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">第四章 求解变力冲量问题的四种特殊方法</a><span class="sep">/</span>
+      二、用动量定理求解变力的冲量
+    </nav>
+
+    <article>
+      <h1>二、用动量定理求解变力的冲量</h1>
+
+      <p>我们知道，动量定理的内容是：物体所受的合外力的冲量等于物体动量的变化量。它的表达式为：\( \sum Ft = \Delta p \)。而 \( \sum Ft \) 是指物体受到的所有外力的冲量的矢量和，\( \Delta p \) 是物体动量的增量。如果我们所研究的对象所受的外力中只有一个是变力，而其余的都是恒力，而且这些恒力的冲量比较容易计算，研究对象本身的动量的增量也比较容易计算时，用动量定理求解变力的冲量是比较简便的。</p>
+
+      <!-- ================= 例 1 ================= -->
+      <section class="example" id="ex1">
+        <h3><span class="tag">例 1</span>单摆在半个周期和一个周期内摆线张力的冲量</h3>
+        <p class="problem-statement">
+          如图 4-3 所示，有一个摆锤质量为 \( m \)，摆长为 \( L \) 的单摆，最大摆角为 \( \theta \)。求从平衡位置开始计时，经过半个周期和一个周期内，摆线张力的冲量分别是多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig4-3.svg" alt="例1 单摆">
+          <figcaption>图 4-3　单摆，最大摆角 \( \theta \)，摆长 \( L \)</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>单摆在摆动过程中，受重力 \( mg \) 和摆线的拉力 \( T \) 的作用。且拉力 \( T \) 是一个变力，但重力的冲量及摆锤动量的变化量都能计算，故用动量定理来求这个变力 \( T \) 的冲量。</p>
+          <p>设摆锤经过平衡位置时速度为 \( v \)，由机械能守恒定律可知</p>
+          <div class="formula">\[ \frac{1}{2}mv^2 = mgh \]</div>
+          <p>又 \( h = L(1 - \cos\theta) \)</p>
+          <p>所以</p>
+          <div class="formula">\[ v = \sqrt{2gh} = \sqrt{2gL(1 - \cos\theta)} \]</div>
+          <p>单摆的周期为</p>
+          <div class="formula">\[ T = 2\pi\sqrt{\frac{L}{g}} \]</div>
+          <p>在 \( O \to A \to O \) 的半个周期里，所经历的时间为</p>
+          <div class="formula">\[ \Delta t = \frac{T}{2} = \pi\sqrt{\frac{L}{g}} \]</div>
+          <p>摆锤的动量变化量为</p>
+          <div class="formula">\[ \Delta p = mv - m(-v) = 2mv \]</div>
+          <p>方向水平向左。重力的冲量为</p>
+          <div class="formula">\[ I_G = mg\Delta t = \pi m\sqrt{gL} \]</div>
+          <p>方向竖直向下。设摆线拉力的冲量为 \( I_T \)，由动量定理有</p>
+          <div class="formula">\[ I_T + I_G = \Delta p \]</div>
+          <p>作 \( I_T \)、\( I_G \)、\( \Delta p \) 的矢量合成图如图 4-4 所示，故有</p>
+          <div class="formula">\[ I_T^2 = I_G^2 + \Delta p^2 = \pi^2 m^2 gL + 4m^2 v^2 \]</div>
+          <div class="formula">\[ = \pi^2 m^2 gL + 4m^2[2gL(1 - \cos\theta)] = m^2 gL(\pi^2 + 8 - 8\cos\theta) \]</div>
+          <p>所以</p>
+          <div class="formula">\[ I_T = m\sqrt{gL(\pi^2 + 8 - 8\cos\theta)} \]</div>
+          <div class="formula">\[ \tan\alpha = \frac{I_G}{\Delta p} = \frac{mg\pi\sqrt{\dfrac{L}{g}}}{2m\sqrt{2gL(1 - \cos\theta)}} = \frac{\pi}{\sqrt{8(1 - \cos\theta)}} \]</div>
+          <div class="formula">\[ \alpha = \arctan\frac{\pi}{\sqrt{8(1 - \cos\theta)}} \]</div>
+
+          <figure class="figure">
+            <img src="../assets/img/fig4-4.svg" alt="例1 矢量合成图">
+            <figcaption>图 4-4　\( I_T \)、\( I_G \)、\( \Delta p \) 的矢量合成</figcaption>
+          </figure>
+
+          <p>在一个周期内，\( \Delta p = 0 \)，故有</p>
+          <div class="formula">\[ I_G + I_T = 0 \]</div>
+          <div class="formula">\[ I_T = I_G = mgT = 2\pi m\sqrt{gL} \]</div>
+          <p>方向竖直向上。</p>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          在 \( O \to A \to O \) 的半个周期里，摆线张力 \( T \) 的冲量大小为 \( m\sqrt{gL(\pi^2 + 8 - 8\cos\theta)} \)，方向与水平方向的夹角为 \( \arctan\dfrac{\pi}{\sqrt{8(1 - \cos\theta)}} \)；在一个周期里摆线张力的冲量大小为 \( 2\pi m\sqrt{gL} \)，方向竖直向上。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <div class="summary" id="summary">
+        <span class="label">归纳</span>
+        在用动量定理求变力的冲量时，要注意冲量的矢量性，否则很容易弄错。
+      </div>
+
+      <!-- ================= 例 2 ================= -->
+      <section class="example" id="ex2">
+        <h3><span class="tag">例 2</span>小球从最高点到最低点细绳拉力的冲量</h3>
+        <p class="problem-statement">
+          用细绳系住质量为 \( m \) 的小球在竖直平面内做圆周运动，周期为 \( t \)，已知小球通过最高点的速度为 \( v_0 \)，圆半径为 \( R \)，如图 4-5 所示。求小球从最高点运动到最低点的过程中，细绳拉力的冲量。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig4-5.svg" alt="例2 竖直圆周运动">
+          <figcaption>图 4-5　竖直平面内的圆周运动</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>小球在竖直平面内做变速圆周运动，受细绳的拉力 \( T \) 和重力 \( mg \) 作用，但细绳的拉力 \( T \) 的大小和方向均在不断变化，因此不能直接用公式 \( I = Ft \) 来求变力 \( T \) 的冲量。但重力的冲量是可以求出的，且小球的动量的增量也可求，故可用动量定理来求变力 \( T \) 的冲量。</p>
+          <p>设小球通过最低点的速度为 \( v \)，由机械能守恒定律可知</p>
+          <div class="formula">\[ \frac{1}{2}mv_0^2 + mg \cdot 2R = \frac{1}{2}mv^2 \]</div>
+          <p>所以</p>
+          <div class="formula">\[ v = \sqrt{v_0^2 + 4gR} \]</div>
+          <p>在小球从最高点运动到最低点的过程中，小球动量的增量为</p>
+          <div class="formula">\[ \Delta p = mv - m(-v_0) = m(v + v_0) = m(v_0 + \sqrt{v_0^2 + 4gR}) \]</div>
+          <p>方向水平向左。重力的冲量为</p>
+          <div class="formula">\[ I_G = mg\frac{t}{2} = \frac{1}{2}mgt \]</div>
+          <p>方向竖直向下。</p>
+          <p>设细绳的拉力 \( T \) 的冲量为 \( I_T \)，由动量定理可知</p>
+          <div class="formula">\[ I_T + I_G = \Delta p \]</div>
+          <p>作 \( I_T \)、\( I_G \)、\( \Delta p \) 的矢量合成图如图 4-6 所示。故有</p>
+          <div class="formula">\[ I_T^2 = I_G^2 + \Delta p^2 = \left(\frac{1}{2}mgt\right)^2 + m^2(v_0 + \sqrt{v_0^2 + 4gR})^2 \]</div>
+          <div class="formula">\[ = \frac{1}{4}m^2\left[g^2 t^2 + 4(v_0 + \sqrt{v_0^2 + 4gR})^2\right] \]</div>
+          <p>所以</p>
+          <div class="formula">\[ I_T = \frac{1}{2}m\sqrt{g^2 t^2 + 4(v_0 + \sqrt{v_0^2 + 4gR})^2} \]</div>
+          <div class="formula">\[ \tan\alpha = \frac{I_G}{\Delta p} = \frac{\dfrac{1}{2}mgt}{m(v_0 + \sqrt{v_0^2 + 4gR})} = \frac{gt}{2(v_0 + \sqrt{v_0^2 + 4gR})} \]</div>
+          <div class="formula">\[ \alpha = \arctan\frac{gt}{2(v_0 + \sqrt{v_0^2 + 4gR})} \]</div>
+
+          <figure class="figure">
+            <img src="../assets/img/fig4-6.svg" alt="例2 矢量合成图">
+            <figcaption>图 4-6　\( I_T \)、\( I_G \)、\( \Delta p \) 的矢量合成</figcaption>
+          </figure>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          小球从最高点运动到最低点的过程中，细绳的拉力的冲量为 \( \dfrac{1}{2}m\sqrt{g^2 t^2 + 4(v_0 + \sqrt{v_0^2 + 4gR})^2} \)，方向与水平向左的方向成 \( \arctan\dfrac{gt}{2(v_0 + \sqrt{v_0^2 + 4gR})} \) 的夹角。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 3 ================= -->
+      <section class="example" id="ex3">
+        <h3><span class="tag">例 3</span>物体沿光滑弯曲面滑下，支持力的冲量</h3>
+        <p class="problem-statement">
+          如图 4-7 所示，有一质量为 \( m \) 的物体，沿光滑的弯曲面从高为 \( h \) 处的 \( A \) 点由静止释放，经时间 \( t \) 运动到水平面上的 \( B \) 点。求物体由 \( A \) 到 \( B \) 的过程中弯曲面对物体支持力的冲量。
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig4-7.svg" alt="例3 沿弯曲面滑下的物体">
+          <figcaption>图 4-7　物体沿光滑弯曲面从 \( A \) 滑到 \( B \)</figcaption>
+        </figure>
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>物体在由 \( A \) 到 \( B \) 的过程中，受重力 \( mg \)、支持力 \( N \) 的作用，但支持力 \( N \) 的大小和方向均在不断变化，故不能直接用公式 \( I = Nt \) 来求变力 \( N \) 的冲量。但物体重力的冲量可求出，且物体动量的增量也能求出，故可用动量定理求变力 \( N \) 的冲量。</p>
+          <p>设物体运动到 \( B \) 点的速度为 \( v \)，则由机械能守恒定律可知</p>
+          <div class="formula">\[ \frac{1}{2}mv^2 = mgh \]</div>
+          <p>得</p>
+          <div class="formula">\[ v = \sqrt{2gh} \]</div>
+          <p>物体由 \( A \) 到 \( B \) 的过程中的动量的增量为</p>
+          <div class="formula">\[ \Delta p = mv - 0 = m\sqrt{2gh} \]</div>
+          <p>方向水平向右。重力 \( mg \) 的冲量为</p>
+          <div class="formula">\[ I_G = mgt \]</div>
+          <p>方向竖直向下。</p>
+          <p>设支持力的冲量为 \( I_N \)，由动量定理可知</p>
+          <div class="formula">\[ I_N + I_G = \Delta p \]</div>
+          <p>作 \( I_N \)、\( I_G \)、\( \Delta p \) 的矢量合成图如图 4-8 所示。故有</p>
+          <div class="formula">\[ I_N^2 = I_G^2 + \Delta p^2 = m^2 g^2 t^2 + 2m^2 gh = m^2(g^2 t^2 + 2gh) \]</div>
+          <p>所以</p>
+          <div class="formula">\[ I_N = m\sqrt{g^2 t^2 + 2gh} \]</div>
+          <div class="formula">\[ \tan\alpha = \frac{I_G}{\Delta p} = \frac{mgt}{m\sqrt{2gh}} = \frac{t}{2h}\sqrt{2gh} \]</div>
+          <p>解得</p>
+          <div class="formula">\[ \alpha = \arctan\frac{t}{2h}\sqrt{2gh} \]</div>
+
+          <figure class="figure">
+            <img src="../assets/img/fig4-8.svg" alt="例3 矢量合成图">
+            <figcaption>图 4-8　\( I_N \)、\( I_G \)、\( \Delta p \) 的矢量合成</figcaption>
+          </figure>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          物体由 \( A \) 到 \( B \) 的过程中，支持力的冲量为 \( m\sqrt{g^2 t^2 + 2gh} \)，方向与水平向右的方向成夹角为 \( \arctan\dfrac{t}{2h}\sqrt{2gh} \)。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+      </section>
+
+      <!-- ================= 例 4（隐藏） ================= -->
+      <section class="example" id="ex4">
+        <h3><span class="tag">例 4</span>半球面上滑动，支持力的冲量</h3>
+        <p class="problem-statement">
+          如图 4-9 所示，一半径为 \( R \) 的光滑半球面固定在地面上，一质量为 \( m \) 的物体从 \( A \) 点以初速度 \( v_0 \) 开始滑动，物体由 \( A \) 滑到 \( C \) 的时间为 \( t \)。求物体由 \( A \) 到 \( B \) 和由 \( A \) 到 \( C \) 的过程中支持力 \( N \) 的冲量分别为多少？
+        </p>
+
+        <figure class="figure">
+          <img src="../assets/img/fig4-9.svg" alt="例4 半球面上滑动">
+          <figcaption>图 4-9　光滑半球面上的滑动</figcaption>
+        </figure>
+
+
+                <div class="ggb-card static-card">
+          <div class="ggb-tabs">
+            <button type="button" class="active">解析</button>
+            <button type="button">解题演示</button>
+            <button type="button">看讲解</button>
+          </div>
+          <div class="ggb-solution visible">
+<div class="solution">
+          <p><span class="label">解</span>物体在滑动过程中，受重力 \( mg \)、支持力 \( N \) 的作用，且支持力 \( N \) 的大小和方向均在不断变化，因此不能直接用公式 \( I = Nt \) 来求变力 \( N \) 的冲量，但重力的冲量和物体动量的增量都可求出，故可用动量定理来求解变力 \( N \) 的冲量。</p>
+          <p><b>由 \( A \) 到 \( B \)：</b>设物体滑至 \( B \) 点的速度为 \( v \)，由机械能守恒定律可知</p>
+          <div class="formula">\[ \frac{1}{2}mv^2 = \frac{1}{2}mv_0^2 + mgR \]</div>
+          <p>得</p>
+          <div class="formula">\[ v = \sqrt{v_0^2 + 2gR} \]</div>
+          <p>物体由 \( A \) 滑到 \( B \) 的过程中，动量的增量为</p>
+          <div class="formula">\[ \Delta p = p_2 - p_1 = mv - mv_0 \]</div>
+          <p>作 \( p_1 \)、\( p_2 \)、\( \Delta p \) 的矢量合成图如图 4-10 所示，故有</p>
+          <div class="formula">\[ \Delta p^2 = m^2 v_0^2 + m^2 v^2 = 2m^2 v_0^2 + 2m^2 gR = 2m^2(v_0^2 + gR) \]</div>
+          <p>所以</p>
+          <div class="formula">\[ \Delta p = m\sqrt{2(v_0^2 + gR)} \]</div>
+          <div class="formula">\[ \tan\theta = \frac{mv_0}{mv} = \frac{v_0}{\sqrt{v_0^2 + 2gR}} \]</div>
+
+          <figure class="figure">
+            <img src="../assets/img/fig4-10.svg" alt="例4 动量矢量图">
+            <figcaption>图 4-10　\( p_1 \)、\( p_2 \)、\( \Delta p \) 的矢量合成</figcaption>
+          </figure>
+
+          <p>重力的冲量为</p>
+          <div class="formula">\[ I_G = mg\frac{t}{2} = \frac{1}{2}mgt \]</div>
+          <p>方向竖直向下。设支持力的冲量为 \( I_N \)，由动量定理可知</p>
+          <div class="formula">\[ I_N + I_G = \Delta p \]</div>
+          <p>作 \( I_G \)、\( I_N \)、\( \Delta p \) 的矢量合成图如图 4-11 所示，将 \( \Delta p \) 分解为竖直方向的分量 \( \Delta p_y \) 和水平方向的分量 \( \Delta p_x \)，则</p>
+          <div class="formula">\[ \Delta p_x = mv,\; \Delta p_y = mv_0 \]</div>
+          <p>由图 4-11 可知</p>
+          <div class="formula">\[ I_N^2 = (I_G + \Delta p_y)^2 + \Delta p_x^2 = \left(\frac{1}{2}mgt + mv_0\right)^2 + (m\sqrt{v_0^2 + 2gR})^2 \]</div>
+          <div class="formula">\[ = m^2\left[\left(\frac{1}{2}gt + v_0\right)^2 + v_0^2 + 2gR\right] \]</div>
+          <div class="formula">\[ I_N = m\sqrt{v_0^2 + 2gR + \left(v_0 + \frac{1}{2}gt\right)^2} \]</div>
+
+          <figure class="figure">
+            <img src="../assets/img/fig4-11.svg" alt="例4 冲量矢量图">
+            <figcaption>图 4-11　\( I_G \)、\( I_N \)、\( \Delta p \) 的矢量合成</figcaption>
+          </figure>
+
+          <div class="formula">\[ \tan\alpha = \frac{mv}{mv_0 + I_G} = \frac{2\sqrt{v_0^2 + 2gR}}{2v_0 + gt} \]</div>
+          <p>得</p>
+          <div class="formula">\[ \alpha = \arctan\frac{2\sqrt{v_0^2 + 2gR}}{2v_0 + gt} \]</div>
+
+          <p><b>由 \( A \) 到 \( C \)：</b>在物体由 \( A \) 到 \( C \) 的过程中，由机械能守恒定律可知：物体在 \( C \) 点的速度为 \( v_0 \)，但方向竖直向上，故物体的动量的增量为</p>
+          <div class="formula">\[ \Delta p = mv_0 - m(-v_0) = 2mv_0 \]</div>
+          <p>方向竖直向上。重力的冲量为</p>
+          <div class="formula">\[ I_G = mgt \]</div>
+          <p>方向竖直向下。</p>
+          <p>设支持力的冲量为 \( I_N \)，则由动量定理可知</p>
+          <div class="formula">\[ I_N + I_G = \Delta p \]</div>
+          <p>作 \( I_N \)、\( I_G \)、\( \Delta p \) 的矢量合成图如 4-12 所示，故有</p>
+          <div class="formula">\[ I_N = \Delta p - I_G \]</div>
+          <p>所以</p>
+          <div class="formula">\[ I_N = I_G + \Delta p = mgt + 2mv_0 = m(gt + 2v_0) \]</div>
+          <p>方向竖直向上。</p>
+
+          <figure class="figure">
+            <img src="../assets/img/fig4-12.svg" alt="例4 竖直方向冲量">
+            <figcaption>图 4-12　\( I_N \)、\( I_G \)、\( \Delta p \) 沿竖直方向</figcaption>
+          </figure>
+        </div>
+
+        <div class="answer">
+          <span class="label">答</span>
+          物体在由 \( A \) 运动到 \( B \) 的过程中，支持力 \( N \) 的冲量为 \( m\sqrt{v_0^2 + 2gR + \left(v_0 + \dfrac{1}{2}gt\right)^2} \)，方向与竖直方向所成夹角为 \( \arctan\dfrac{2\sqrt{v_0^2 + 2gR}}{2v_0 + gt} \)。物体在由 \( A \) 到 \( C \) 的过程中支持力 \( N \) 的冲量的大小为 \( m(gt + 2v_0) \)，方向竖直向上。
+        </div>
+          </div>
+        <div class="ggb-empty" data-for="steps">本题暂无交互演示，请查看「解析」中的书面解答。</div>
+        <div class="ggb-empty" data-for="narrate">本题暂无语音讲解，请查看「解析」中的书面解答。</div>
+        </div>
+
+        
+      </section>
+    </article>
+
+    <nav class="page-nav">
+      <a href="s4-1.html">
+        <span class="dir-label">上一节</span>
+        一、用 \( I = \bar{F}t \) 求解变力的冲量
+      </a>
+      <a class="next" href="s4-3.html">
+        <span class="dir-label">下一节</span>
+        三、用数列知识求变力的冲量
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>《高中物理解题方法与技巧》交互版 · 主编：徐辉、江楚桥、龚霞玲、郑建雄 · 仅供教学学习使用</p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$', right: '$', display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+  <script src="../js/site.js?v=20261203"></script>
+</body>
+</html>

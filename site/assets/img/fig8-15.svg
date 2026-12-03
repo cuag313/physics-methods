@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="680" height="320" fill="#fff"/>
+<line x1="340" y1="160" x2="460" y2="90" stroke="#dc2626" stroke-width="2.5"/><polygon points="460.0,90.0 454.2,98.1 450.1,91.1" fill="#dc2626"/>
+<text x="465" y="88" font-size="15" fill="#dc2626" font-style="italic" text-anchor="start">F′</text>
+<line x1="340" y1="160" x2="240" y2="218" stroke="#dc2626" stroke-width="2.5"/><polygon points="240.0,218.0 245.9,209.9 249.9,216.9" fill="#dc2626"/>
+<text x="210" y="230" font-size="13" fill="#dc2626" text-anchor="start">Gsin30°</text>
+<line x1="340" y1="160" x2="260" y2="114" stroke="#2563eb" stroke-width="2.5"/><polygon points="260.0,114.0 269.9,115.0 265.9,122.1" fill="#2563eb"/>
+<text x="235" y="108" font-size="15" fill="#2563eb" font-style="italic" text-anchor="start">f</text>
+<text x="100" y="290" font-size="13" fill="#6b7280" text-anchor="start">F′ 与 Gsin30° 的合力不超过最大静摩擦力 f_m</text>
+<text x="320" y="408" font-size="13" fill="#6b7280">图 8-15</text>
+</svg>

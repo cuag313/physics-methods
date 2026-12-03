@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 图4-3 单摆 -->
+  <line x1="220" y1="40" x2="380" y2="40" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="220.0" y1="40.0" x2="225.0" y2="31.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="240.0" y1="40.0" x2="245.0" y2="31.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="260.0" y1="40.0" x2="265.0" y2="31.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="280.0" y1="40.0" x2="285.0" y2="31.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="300.0" y1="40.0" x2="305.0" y2="31.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="320.0" y1="40.0" x2="325.0" y2="31.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="340.0" y1="40.0" x2="345.0" y2="31.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="360.0" y1="40.0" x2="365.0" y2="31.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="380.0" y1="40.0" x2="385.0" y2="31.3" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="300" y1="40" x2="300" y2="230" stroke="#9ca3af" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <path d="M 220.0 178.6 A 160 160 0 0 1 380.0 178.6" fill="none" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="300" y1="40" x2="380.0" y2="178.5640646055102" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+  <line x1="300" y1="40" x2="220.0" y2="178.5640646055102" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <circle cx="380.0" cy="178.5640646055102" r="8" fill="#1f2937"/>
+  <text x="392.0" y="183.5640646055102" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">A</text>
+  <circle cx="220.0" cy="178.5640646055102" r="8" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="195.0" y="183.5640646055102" font-size="15" fill="#9ca3af" text-anchor="start" font-style="italic">B</text>
+  <circle cx="300" cy="200" r="3" fill="#1f2937"/>
+  <text x="282" y="212" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <path d="M 317.5 70.3 A 35 35 0 0 1 300.0 75.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="308" y="70" font-size="14" fill="#2563eb" text-anchor="start" font-style="italic">θ</text>
+  <text x="325.0" y="101.2820323027551" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">L</text>
+  <line x1="355.0" y1="133.5640646055102" x2="372.5" y2="162.5" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="375.0,166.5640646055102 382.4,169.6 374.2,174.5" fill="#2563eb"/>
+  <text x="342.0" y="128.5640646055102" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">T</text>
+  <line x1="380.0" y1="190.5640646055102" x2="380.0" y2="228.2" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="380.0,233.5640646055102 385.4,240.8 374.6,240.8" fill="#dc2626"/>
+  <text x="386.0" y="240.5640646055102" font-size="15" fill="#dc2626" text-anchor="start" font-style="italic">mg</text>
+  <line x1="440" y1="178.5640646055102" x2="440" y2="200" stroke="#2563eb" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <line x1="385" y1="200" x2="455" y2="200" stroke="#2563eb" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <line x1="385" y1="178.5640646055102" x2="455" y2="178.5640646055102" stroke="#2563eb" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <text x="448" y="194.2820323027551" font-size="15" fill="#2563eb" text-anchor="start" font-style="italic">h</text>
+  <text x="310" y="290" font-size="14" fill="#6b7280" text-anchor="middle">图 4-3</text>
+</svg>

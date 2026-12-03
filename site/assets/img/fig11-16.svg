@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <line x1="70" y1="190" x2="610" y2="190" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="60" y="182" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">M</text>
+  <text x="618" y="182" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">N</text>
+  <line x1="340" y1="80" x2="340" y2="300" stroke="#1f2937" stroke-width="2.2"/>
+  <line x1="340" y1="80" x2="340.0" y2="72.0" stroke="#1f2937" stroke-width="2.2"/>
+  <polygon points="340.0,64.0 336.6,72.0 343.4,72.0" fill="#1f2937"/>
+  <line x1="340" y1="300" x2="340.0" y2="308.0" stroke="#1f2937" stroke-width="2.2"/>
+  <polygon points="340.0,316.0 343.4,308.0 336.6,308.0" fill="#1f2937"/>
+  <text x="318" y="70" font-size="16" fill="#1f2937" text-anchor="start" font-style="italic">L</text>
+  <circle cx="340" cy="190" r="3.5" fill="#1f2937"/>
+  <text x="348" y="212" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">O</text>
+  <circle cx="230" cy="190" r="3.5" fill="#1f2937"/>
+  <text x="222" y="178" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">F</text>
+  <circle cx="450" cy="190" r="3.5" fill="#1f2937"/>
+  <text x="448" y="178" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">F′</text>
+  <circle cx="130" cy="95" r="3.5" fill="#1f2937"/>
+  <text x="112" y="87" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">S</text>
+  <line x1="130" y1="95" x2="333.2" y2="269.1" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="340.0,275.0 335.6,266.3 330.7,272.0" fill="#dc2626"/>
+  <circle cx="340" cy="275" r="3" fill="#1f2937"/>
+  <text x="318" y="297" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">A</text>
+  <text x="320" y="360" font-size="14" fill="#6b7280" text-anchor="middle">图 11-16</text>
+</svg>
