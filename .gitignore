@@ -8,3 +8,6 @@ _*.py
 # OS / editor
 Thumbs.db
 .DS_Store
+_voice_sample.wav
+录音.m4a
+*.mp3.bak
