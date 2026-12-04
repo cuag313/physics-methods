@@ -429,7 +429,9 @@
   InteractiveCard.prototype._scheduleMarks = function (marks) {
     var self = this;
     this._markTimers = this._markTimers || [];
+    this._markNames = this._markNames || [];
     (marks || []).forEach(function (m) {
+      self._markNames.push(m.name);
       var t = setTimeout(function () {
         try { self.api.setVisible(m.name, true); } catch (e) { }
       }, m.delay || 500);
@@ -444,6 +446,7 @@
     (this._markNames || []).forEach(function (n) {
       try { self.api.setVisible(n, false); } catch (e) { }
     });
+    this._markNames = [];
   };
 
   InteractiveCard.prototype._fallbackTimer = function (text) {
