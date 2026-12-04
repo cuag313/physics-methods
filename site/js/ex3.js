@@ -78,7 +78,7 @@
       'tN1 = Text("N₁", A + (k G / tan(th) + 0.1, 0.16))',
       'tN2 = Text("N₂", B + (0.14, k G + 0.06))',
       'tf = Text("f", B + (-k G / tan(th) - 0.32, -0.06))',
-      'tF = Text("F", B + (-k G / tan(th) - 0.62, k G + 0.14))',
+      'tF = Text("F", B + (-k G / tan(th) - 0.18, k G + 0.22))',
       'tTri = Text("力三角形", Q0 + (-0.55, 0.55))',
       'info = Text("tanθ = OD/DB = 2h/s = " + round(2 h / s, 2) + "　　N₁ = G/tanθ = " + round(G / tan(th), 1) + " N　　F = " + round(sqrt(G^2 + (G / tan(th))^2), 1) + " N", (-1.05, -1.62))',
     ]);
