@@ -57,6 +57,18 @@
       'Fv = Vector(B, B + (-k G / tan(th), k G))',                // 合成 F
     ]);
 
+    /* ---------- 三力平移到 O：坐标系受力图（列方程前） ---------- */
+    GGB.run(api, [
+      'kO = 0.0022',                                              // O 点力图比例（略小，避免顶到视图顶）
+      'Ox = Segment(O + (-1.55, 0), O + (2.15, 0))',              // x 轴
+      'Oy = Segment(O + (0, -1.55), O + (0, 1.15))',              // y 轴
+      'On1v = Vector(O, O + (kO G / tan(th), 0))',                // N₁ 沿 +x
+      'Ogv = Vector(O, O + (0, -kO G))',                          // G 沿 −y
+      'OFv = Vector(O, O + (-kO G / tan(th), kO G))',             // F 在第二象限
+      'uf = UnitVector((-kO G / tan(th), kO G))',
+      'Oarc = CircularArc(O, O + (-1.05, 0), O + 1.05 uf)',      // θ：F 与 −x 夹角
+    ]);
+
     /* ---------- 矢量三角形（右上角） ---------- */
     GGB.run(api, [
       'Q0 = (3.55, 3.15)',
@@ -80,6 +92,12 @@
       'tf = Text("f", B + (-k G / tan(th) - 0.32, -0.06))',
       'tF = Text("F", B + (-k G / tan(th) - 0.18, k G + 0.22))',
       'tTri = Text("力三角形", Q0 + (-0.55, 0.55))',
+      'OtF = Text("F", O + (-kO G / tan(th) - 0.28, kO G + 0.18))',
+      'OtN = Text("N₁", O + (kO G / tan(th) + 0.16, 0.16))',
+      'OtG = Text("G", O + (0.18, -kO G - 0.12))',
+      'Otx = Text("x", O + (2.25, -0.22))',
+      'Oty = Text("y", O + (0.14, 1.22))',
+      'Oth = Text("θ", O + (-0.72, 0.3))',
       'info = Text("tanθ = OD/DB = 2h/s = " + round(2 h / s, 2) + "　　N₁ = G/tanθ = " + round(G / tan(th), 1) + " N　　F = " + round(sqrt(G^2 + (G / tan(th))^2), 1) + " N", (-1.05, -1.62))',
     ]);
 
@@ -89,6 +107,10 @@
     GGB.thick(api, 'ground', 4); GGB.color(api, 'ground', 2);
     ['gv', 'q1'].forEach(function (n) { GGB.color(api, n, 10); GGB.thick(api, n, 4); });
     ['n1v', 'n2v', 'fv', 'Fv', 'q2', 'q3'].forEach(function (n) { GGB.color(api, n, 4); GGB.thick(api, n, 4); });
+    ['On1v', 'OFv'].forEach(function (n) { GGB.color(api, n, 4); GGB.thick(api, n, 4); });
+    GGB.color(api, 'Ogv', 10); GGB.thick(api, 'Ogv', 4);
+    GGB.color(api, 'Ox', 8); GGB.color(api, 'Oy', 8); GGB.thick(api, 'Ox', 2); GGB.thick(api, 'Oy', 2);
+    GGB.color(api, 'Oarc', 4); GGB.thick(api, 'Oarc', 2);
     ['lnN1', 'lnG', 'lnF'].forEach(function (n) { GGB.color(api, n, 8); GGB.thick(api, n, 1); });
     GGB.color(api, 'triO', 13);
     try {
@@ -98,8 +120,9 @@
     ['A', 'B', 'Cc', 'O', 'D', 'Gpt', 'Q0', 'Q1', 'Q2', 'W1', 'W2', 'Gr1', 'Gr2'].forEach(function (n) {
       try { api.setLabelVisible(n, false); } catch (e) { }
     });
-    GGB.hide(api, ['L', 'th', 'N1', 'Fm', 'k', 'h', 'Cc', 'Gpt', 'D', 'Q0', 'Q1', 'Q2',
-      'W1', 'W2', 'Gr1', 'Gr2', 's', 'G']);
+    GGB.hide(api, ['L', 'th', 'N1', 'Fm', 'k', 'h', 'kO', 'uf', 'Cc', 'Gpt', 'D', 'Q0', 'Q1', 'Q2',
+      'W1', 'W2', 'Gr1', 'Gr2', 's', 'G',
+      'Ox', 'Oy', 'On1v', 'Ogv', 'OFv', 'Oarc', 'OtF', 'OtN', 'OtG', 'Otx', 'Oty', 'Oth']);
 
     /* ---------- 讲解公式栏：右侧独立栏，不压图形；逐步切换 ---------- */
     GGB.run(api, [
@@ -107,13 +130,16 @@
       'mk1 = Text("① 受力分析", (6.05, 3.85))',
       'mk2 = Text("② 合成 · 共点", (6.05, 3.85))',
       'mk3 = Text("③ 几何关系", (6.05, 3.85))',
-      'mk4 = Text("④ 平衡方程", (6.05, 3.85))',
-      'mk5 = Text("⑤ 力三角形", (6.05, 3.85))',
+      'mk3b = Text("④ 平移到 O", (6.05, 3.85))',
+      'mk4 = Text("⑤ 平衡方程", (6.05, 3.85))',
+      'mk5 = Text("⑥ 力三角形", (6.05, 3.85))',
       'eq1 = Text("四力：G（中点）、N₁（水平）、N₂、f", (6.05, 3.35))',
       'eq2 = Text("合成：F = f + N₂", (6.05, 3.35))',
       'eq2b = Text("共点：G、F、N₁ 交于 O", (6.05, 2.95))',
       'eq3 = Text("tanθ = OD/DB = h/(s/2) = 2h/s", (6.05, 3.35))',
       'eq3b = Text("= 2×3.6/1.5 = 4.8", (6.05, 2.95))',
+      'eq3c = Text("三力平移到 O，建坐标系", (6.05, 3.35))',
+      'eq3d = Text("N₁ 沿 +x，G 沿 −y，F 与 −x 成 θ", (6.05, 2.95))',
       'eq4a = Text("ΣFx = 0：N₁ = G/tanθ = 75 N", (6.05, 3.35))',
       'eq4b = Text("ΣFy = 0：F = G/sinθ = 367.7 N", (6.05, 2.95))',
       'eq5 = Text("G + N₁ + F = 0", (6.05, 3.35))',
@@ -125,14 +151,14 @@
       api.setFilling('eqbg', 0.10);
       api.setFixed('eqbg', true, true);
     } catch (e) { }
-    ['mk1', 'mk2', 'mk3', 'mk4', 'mk5'].forEach(function (n) {
+    ['mk1', 'mk2', 'mk3', 'mk3b', 'mk4', 'mk5'].forEach(function (n) {
       GGB.color(api, n, 4);
       try { api.setVisible(n, false); } catch (e) { }
       try { api.setLabelVisible(n, false); } catch (e) { }
       try { api.setFontSize(n, 15); } catch (e) { }
       try { api.setFixed(n, true, false); } catch (e) { }
     });
-    ['eq1', 'eq2', 'eq2b', 'eq3', 'eq3b', 'eq4a', 'eq4b', 'eq5', 'eq5b'].forEach(function (n) {
+    ['eq1', 'eq2', 'eq2b', 'eq3', 'eq3b', 'eq3c', 'eq3d', 'eq4a', 'eq4b', 'eq5', 'eq5b'].forEach(function (n) {
       GGB.color(api, n, 2);
       try { api.setVisible(n, false); } catch (e) { }
       try { api.setLabelVisible(n, false); } catch (e) { }
@@ -177,8 +203,17 @@
       marks: [{ name: 'eqbg', delay: 200 }, { name: 'mk3', delay: 500 }, { name: 'eq3', delay: 1000 }, { name: 'eq3b', delay: 1500 }],
     },
     {
+      label: '三力平移到 O',
+      show: ['wall', 'ground', 'ladder', 'O', 'Ox', 'Oy', 'On1v', 'Ogv', 'OFv', 'Oarc', 'OtF', 'OtN', 'OtG', 'Otx', 'Oty', 'Oth', 'info'],
+      caption: '把 G、N₁、F 平移到共点 O，建立坐标系：N₁ 沿 +x，G 沿 −y，F 与 −x 轴成 θ 角。',
+      narration: '把三个力平移到共点O。建立直角坐标系：N1沿x轴正向，G沿y轴负向，F与x轴负向成西塔角。这样就可以列平衡方程了。',
+      audio: '../assets/audio/ex3-4b.mp3',
+      key: '三力平移到 O：N₁ 沿 +x，G 沿 −y，F 与 −x 成 θ',
+      marks: [{ name: 'eqbg', delay: 200 }, { name: 'mk3b', delay: 500 }, { name: 'eq3c', delay: 1000 }, { name: 'eq3d', delay: 1500 }],
+    },
+    {
       label: '平衡方程',
-      show: ['wall', 'ground', 'ladder', 'gv', 'n1v', 'Fv', 'tA', 'tB', 'tG', 'tN1', 'tF', 'info'],
+      show: ['wall', 'ground', 'ladder', 'O', 'Ox', 'Oy', 'On1v', 'Ogv', 'OFv', 'Oarc', 'OtF', 'OtN', 'OtG', 'Oth', 'info'],
       caption: 'ΣFx = 0 → N₁ = G/tanθ = 75 N；ΣFy = 0 → F = √(G²+N₁²) = 367.7 N。',
       narration: '列平衡方程：水平方向，N1等于F的水平分量；竖直方向，F的竖直分量等于G。解得N1等于75牛，F等于367.7牛。',
       audio: '../assets/audio/ex3-4.mp3',
