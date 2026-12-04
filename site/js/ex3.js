@@ -59,7 +59,7 @@
 
     /* ---------- 矢量三角形（右上角） ---------- */
     GGB.run(api, [
-      'Q0 = (3.9, 3.5)',
+      'Q0 = (3.55, 3.15)',
       'Q1 = Q0 + (0, -k G)',
       'Q2 = Q1 + (-k G / tan(th), k G)',
       'q1 = Vector(Q0, Q1)',
@@ -69,18 +69,18 @@
 
     /* ---------- 标注 ---------- */
     GGB.run(api, [
-      'tA = Text("A", A + (-0.3, 0.12))',
-      'tB = Text("B", B + (0.12, -0.12))',
-      'tC = Text("C", Cc + (-0.3, -0.15))',
-      'tO = Text("O", O + (0.1, 0.15))',
-      'tD = Text("D", D + (0.05, -0.28))',
-      'tG = Text("G", Gpt + (0.12, -k G - 0.1))',
-      'tN1 = Text("N₁", A + (k G / tan(th) + 0.08, 0.15))',
-      'tN2 = Text("N₂", B + (0.12, k G + 0.05))',
-      'tf = Text("f", B + (-k G / tan(th) - 0.3, -0.05))',
-      'tF = Text("F", B + (-k G / tan(th) - 0.6, k G + 0.12))',
-      'tTri = Text("力三角形", Q0 + (-0.6, 0.45))',
-      'info = Text("tanθ = OD/DB = 2h/s = " + round(2 h / s, 2) + "   N₁ = G/tanθ = " + round(G / tan(th), 1) + " N   F = " + round(sqrt(G^2 + (G / tan(th))^2), 1) + " N", (-0.5, -0.75))',
+      'tA = Text("A", A + (-0.32, 0.1))',
+      'tB = Text("B", B + (0.12, -0.14))',
+      'tC = Text("C", Cc + (-0.32, -0.16))',
+      'tO = Text("O", O + (0.12, 0.14))',
+      'tD = Text("D", D + (0.05, -0.3))',
+      'tG = Text("G", Gpt + (0.14, -k G - 0.12))',
+      'tN1 = Text("N₁", A + (k G / tan(th) + 0.1, 0.16))',
+      'tN2 = Text("N₂", B + (0.14, k G + 0.06))',
+      'tf = Text("f", B + (-k G / tan(th) - 0.32, -0.06))',
+      'tF = Text("F", B + (-k G / tan(th) - 0.62, k G + 0.14))',
+      'tTri = Text("力三角形", Q0 + (-0.55, 0.55))',
+      'info = Text("tanθ = OD/DB = 2h/s = " + round(2 h / s, 2) + "　　N₁ = G/tanθ = " + round(G / tan(th), 1) + " N　　F = " + round(sqrt(G^2 + (G / tan(th))^2), 1) + " N", (-1.05, -1.62))',
     ]);
 
     /* ---------- 样式 ---------- */
@@ -101,39 +101,50 @@
     GGB.hide(api, ['L', 'th', 'N1', 'Fm', 'k', 'h', 'Cc', 'Gpt', 'D', 'Q0', 'Q1', 'Q2',
       'W1', 'W2', 'Gr1', 'Gr2', 's', 'G']);
 
-    /* ---------- 画布要点标注（讲解时按时间出现） + 公式 ---------- */
+    /* ---------- 讲解公式栏：右侧独立栏，不压图形；逐步切换 ---------- */
     GGB.run(api, [
-      'mk1 = Text("四力：G、N₁、N₂、f", (-1.05, 4.3))',
-      'mk2 = Text("f+N₂ 合成 F，三力共点", (1.5, 4.3))',
-      'mk3 = Text("tanθ = OD/DB = 2h/s", (5.7, 2.5))',
-      'mk4 = Text("N₁ = G/tanθ = 75 N", (5.6, -1.5))',
-      'mk5 = Text("力三角形闭合", (2.55, 3.1))',
-      // 讲解公式（与口播同步出现）
-      'eq1 = Text("四力：G（中点）、N₁（水平）、N₂、f", (-1.05, 3.85))',
-      'eq2 = Text("合成：F = f + N₂　　三力共点：G、F、N₁ 交于 O", (1.5, 3.85))',
-      'eq3 = Text("tanθ = OD/DB = h/(s/2) = 2h/s = 4.8", (5.7, 2.05))',
-      'eq4a = Text("ΣFx = 0：N₁ = F cosθ = G/tanθ = 75 N", (5.6, -1.05))',
-      'eq4b = Text("ΣFy = 0：F sinθ = G　⇒　F = G/sinθ = 367.7 N", (5.6, -1.35))',
-      'eq5 = Text("力三角形：G + N₁ + F = 0（首尾相接、封闭）", (2.55, 2.65))',
+      'eqbg = Polygon((5.85, 1.35), (9.55, 1.35), (9.55, 4.15), (5.85, 4.15))',
+      'mk1 = Text("① 受力分析", (6.05, 3.85))',
+      'mk2 = Text("② 合成 · 共点", (6.05, 3.85))',
+      'mk3 = Text("③ 几何关系", (6.05, 3.85))',
+      'mk4 = Text("④ 平衡方程", (6.05, 3.85))',
+      'mk5 = Text("⑤ 力三角形", (6.05, 3.85))',
+      'eq1 = Text("四力：G（中点）、N₁（水平）、N₂、f", (6.05, 3.35))',
+      'eq2 = Text("合成：F = f + N₂", (6.05, 3.35))',
+      'eq2b = Text("共点：G、F、N₁ 交于 O", (6.05, 2.95))',
+      'eq3 = Text("tanθ = OD/DB = h/(s/2) = 2h/s", (6.05, 3.35))',
+      'eq3b = Text("= 2×3.6/1.5 = 4.8", (6.05, 2.95))',
+      'eq4a = Text("ΣFx = 0：N₁ = G/tanθ = 75 N", (6.05, 3.35))',
+      'eq4b = Text("ΣFy = 0：F = G/sinθ = 367.7 N", (6.05, 2.95))',
+      'eq5 = Text("G + N₁ + F = 0", (6.05, 3.35))',
+      'eq5b = Text("（首尾相接、封闭）", (6.05, 2.95))',
     ]);
+    try {
+      GGB.color(api, 'eqbg', 8);
+      api.setLineThickness('eqbg', 1);
+      api.setFilling('eqbg', 0.10);
+      api.setFixed('eqbg', true, true);
+    } catch (e) { }
     ['mk1', 'mk2', 'mk3', 'mk4', 'mk5'].forEach(function (n) {
-      GGB.color(api, n, 13);
-      try { api.setVisible(n, false); } catch (e) { }
-      try { api.setLabelVisible(n, false); } catch (e) { }
-      try { api.setFontSize(n, 14); } catch (e) { }
-    });
-    ['eq1', 'eq2', 'eq3', 'eq4a', 'eq4b', 'eq5'].forEach(function (n) {
-      GGB.color(api, n, 2);
+      GGB.color(api, n, 4);
       try { api.setVisible(n, false); } catch (e) { }
       try { api.setLabelVisible(n, false); } catch (e) { }
       try { api.setFontSize(n, 15); } catch (e) { }
       try { api.setFixed(n, true, false); } catch (e) { }
     });
+    ['eq1', 'eq2', 'eq2b', 'eq3', 'eq3b', 'eq4a', 'eq4b', 'eq5', 'eq5b'].forEach(function (n) {
+      GGB.color(api, n, 2);
+      try { api.setVisible(n, false); } catch (e) { }
+      try { api.setLabelVisible(n, false); } catch (e) { }
+      try { api.setFontSize(n, 14); } catch (e) { }
+      try { api.setFixed(n, true, false); } catch (e) { }
+    });
+    try { api.setVisible('eqbg', false); } catch (e) { }
 
-    GGB.view(api, -1.2, 9.2, -1.7, 4.7);
+    GGB.view(api, -1.35, 9.8, -1.95, 4.85);
     try {
-      api.setCoords('s', 5.4, 4.3);
-      api.setCoords('G', 5.4, 3.7);
+      api.setCoords('s', 8.6, 4.55);
+      api.setCoords('G', 8.6, 4.1);
     } catch (e) { }
   }
 
@@ -145,7 +156,7 @@
       narration: '对梯子做受力分析：重力G，作用在中点；墙的支持力N1，水平向右；地面有支持力N2和摩擦力f。一共四个力。',
       audio: '../assets/audio/ex3-1.mp3',
       key: '四力：G（中点）、N₁（水平）、N₂、f',
-      marks: [{ name: 'mk1', delay: 400 }, { name: 'eq1', delay: 900 }],
+      marks: [{ name: 'eqbg', delay: 200 }, { name: 'mk1', delay: 500 }, { name: 'eq1', delay: 1000 }],
     },
     {
       label: '合成 f、N₂ 定共点 O',
@@ -154,7 +165,7 @@
       narration: '把摩擦力f和支持力N2合成为地面的作用力F。这样梯子只受三个力，必定共点。F的作用线，一定通过N1与G作用线的交点O。',
       audio: '../assets/audio/ex3-2.mp3',
       key: '合成：F = f + N₂　｜　三力共点：G、F、N₁ 交于 O',
-      marks: [{ name: 'mk2', delay: 400 }, { name: 'eq2', delay: 900 }],
+      marks: [{ name: 'eqbg', delay: 200 }, { name: 'mk2', delay: 500 }, { name: 'eq2', delay: 1000 }, { name: 'eq2b', delay: 1500 }],
     },
     {
       label: '几何求 tanθ',
@@ -163,7 +174,7 @@
       narration: '看三角形ODB：OD是梯高3.6米，DB是0.75米，所以tan西塔等于4.8。这个西塔，就是地面作用力F与水平方向的夹角。',
       audio: '../assets/audio/ex3-3.mp3',
       key: 'tanθ = OD/DB = h/(s/2) = 2h/s = 4.8',
-      marks: [{ name: 'mk3', delay: 400 }, { name: 'eq3', delay: 900 }],
+      marks: [{ name: 'eqbg', delay: 200 }, { name: 'mk3', delay: 500 }, { name: 'eq3', delay: 1000 }, { name: 'eq3b', delay: 1500 }],
     },
     {
       label: '平衡方程',
@@ -172,7 +183,7 @@
       narration: '列平衡方程：水平方向，N1等于F的水平分量；竖直方向，F的竖直分量等于G。解得N1等于75牛，F等于367.7牛。',
       audio: '../assets/audio/ex3-4.mp3',
       key: 'ΣFx = 0：N₁ = G/tanθ = 75 N　｜　ΣFy = 0：F = G/sinθ = 367.7 N',
-      marks: [{ name: 'mk4', delay: 400 }, { name: 'eq4a', delay: 900 }, { name: 'eq4b', delay: 1400 }],
+      marks: [{ name: 'eqbg', delay: 200 }, { name: 'mk4', delay: 500 }, { name: 'eq4a', delay: 1000 }, { name: 'eq4b', delay: 1500 }],
         anim: { slider: 's', from: 0.9, to: 2.2, duration: 2600 },
     },
     {
@@ -182,7 +193,7 @@
       narration: '把G、N1和F首尾相接，构成封闭的力三角形。答案就是：墙的作用力75牛，地面的作用力367.7牛。',
       audio: '../assets/audio/ex3-5.mp3',
       key: '力三角形：G + N₁ + F = 0（首尾相接、封闭）',
-      marks: [{ name: 'mk5', delay: 400 }, { name: 'eq5', delay: 900 }],
+      marks: [{ name: 'eqbg', delay: 200 }, { name: 'mk5', delay: 500 }, { name: 'eq5', delay: 1000 }, { name: 'eq5b', delay: 1500 }],
     }
   ];
 
